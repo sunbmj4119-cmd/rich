@@ -1,34 +1,34 @@
 {
- "made": "2026-11-27",
+ "made": "2026-11-30",
  "model": "S:MOM:10:BAND:none",
  "orders": [
   {
    "side": "sell",
-   "code": "DHR",
-   "qty": 3.1298,
-   "est_price": 228.89,
+   "code": "KO",
+   "qty": 8.1216,
+   "est_price": 95.94,
    "sleeve": "us"
   },
   {
    "side": "buy",
-   "code": "MA",
-   "usd": 724.72,
-   "est_price": 667.04,
+   "code": "V",
+   "usd": 719.62,
+   "est_price": 428.75,
    "sleeve": "us"
   }
  ],
- "equity_usd": 7247.2,
+ "equity_usd": 7196.25,
  "target": [
   "ABBV",
   "AMGN",
   "BRK-B",
   "DIS",
   "GILD",
-  "KO",
   "MA",
   "MDT",
   "PG",
-  "TGT"
+  "TGT",
+  "V"
  ],
  "risk": {
   "state": "ACTIVE",
@@ -37,34 +37,34 @@
   ],
   "sleeves": {
    "us": {
-    "days": 21,
-    "sr_star": 0.521,
+    "days": 22,
+    "sr_star": 0.522,
     "vol_star": 0.1849,
     "review": false,
     "action": "ACTIVE",
     "size": 1.0,
     "why": [
-     "정상 — 감쇠 누적 11% (100% 면 경보) · 낙폭 -6.0% (경고선 -9.9%)"
+     "정상 — 감쇠 누적 13% (100% 면 경보) · 낙폭 -6.0% (경고선 -9.9%)"
     ],
     "cusum": {
-     "S": 0.1231,
-     "h": 1.0842,
-     "level": 0.114,
+     "S": 0.1438,
+     "h": 1.0859,
+     "level": 0.132,
      "alarms": 0,
      "last_alarm_idx": null,
-     "detect_days_if_zero": 831,
+     "detect_days_if_zero": 830,
      "false_alarm_years": 7.0
     },
     "dd": {
      "now": -0.0605,
-     "p95": -0.0992,
-     "p99": -0.1299
+     "p95": -0.0993,
+     "p99": -0.1342
     },
     "expect": {
-     "sr_bt": 1.043,
+     "sr_bt": 1.044,
      "vol": 0.1849,
      "src": "미국 추세 상위 10 2016~",
-     "sr_star": 0.521
+     "sr_star": 0.522
     }
    }
   },
