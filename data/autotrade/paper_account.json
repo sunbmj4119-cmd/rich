@@ -1,51 +1,43 @@
 {
- "cash": 8743592.174999999,
+ "cash": 6907742.5249999985,
  "positions": {
   "005830": {
    "shares": 5,
    "avg": 162944.05
+  },
+  "001450": {
+   "shares": 26,
+   "avg": 35403.025
+  },
+  "375500": {
+   "shares": 20,
+   "avg": 45768.55
   }
  },
  "pending": [
   {
    "side": "buy",
-   "code": "001450",
-   "qty": 26,
-   "kind": "limit",
-   "limit": 35700,
-   "date": "2026-11-30"
-  },
-  {
-   "side": "buy",
    "code": "088350",
-   "qty": 253,
+   "qty": 247,
    "kind": "limit",
-   "limit": 3770,
-   "date": "2026-11-30"
-  },
-  {
-   "side": "buy",
-   "code": "267250",
-   "qty": 7,
-   "kind": "limit",
-   "limit": 127400,
-   "date": "2026-11-30"
+   "limit": 3865,
+   "date": "2026-12-01"
   },
   {
    "side": "buy",
    "code": "402340",
    "qty": 1,
    "kind": "limit",
-   "limit": 785000,
-   "date": "2026-11-30"
+   "limit": 817000,
+   "date": "2026-12-01"
   },
   {
    "side": "buy",
-   "code": "375500",
-   "qty": 20,
+   "code": "267250",
+   "qty": 7,
    "kind": "limit",
-   "limit": 46500,
-   "date": "2026-11-30"
+   "limit": 130200,
+   "date": "2026-12-01"
   }
  ],
  "fills": [
@@ -247,6 +239,58 @@
    "date": "2026-11-27",
    "status": "미체결(지정가 초과)",
    "fill": null
+  },
+  {
+   "side": "buy",
+   "code": "001450",
+   "qty": 26,
+   "kind": "limit",
+   "limit": 35700,
+   "date": "2026-11-30",
+   "status": "체결",
+   "fill": 35350.0,
+   "fill_date": "2026-12-01"
+  },
+  {
+   "side": "buy",
+   "code": "088350",
+   "qty": 253,
+   "kind": "limit",
+   "limit": 3770,
+   "date": "2026-11-30",
+   "status": "미체결(지정가 초과)",
+   "fill": null
+  },
+  {
+   "side": "buy",
+   "code": "267250",
+   "qty": 7,
+   "kind": "limit",
+   "limit": 127400,
+   "date": "2026-11-30",
+   "status": "미체결(지정가 초과)",
+   "fill": null
+  },
+  {
+   "side": "buy",
+   "code": "402340",
+   "qty": 1,
+   "kind": "limit",
+   "limit": 785000,
+   "date": "2026-11-30",
+   "status": "미체결(지정가 초과)",
+   "fill": null
+  },
+  {
+   "side": "buy",
+   "code": "375500",
+   "qty": 20,
+   "kind": "limit",
+   "limit": 46500,
+   "date": "2026-11-30",
+   "status": "체결",
+   "fill": 45700.0,
+   "fill_date": "2026-12-01"
   }
  ]
 }

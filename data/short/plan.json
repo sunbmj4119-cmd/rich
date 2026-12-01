@@ -1,10 +1,76 @@
 {
- "made": "2026-11-30",
+ "made": "2026-12-01",
  "model": "S:REV3_LV:5:H5:crash",
  "model_desc": "3일반전+저변동 · 5종목 · 5일 보유 · 급락장 제외",
- "orders": [],
- "notes": [],
- "equity_est": 1927546,
+ "orders": [
+  {
+   "session": "open",
+   "kind": "stock",
+   "code": "000100",
+   "name": "유한양행",
+   "side": "sell",
+   "qty": 4,
+   "est_price": 80900.0
+  },
+  {
+   "session": "open",
+   "kind": "stock",
+   "code": "012750",
+   "name": "에스원",
+   "side": "sell",
+   "qty": 3,
+   "est_price": 103600.0
+  },
+  {
+   "session": "open",
+   "kind": "stock",
+   "code": "030200",
+   "name": "KT",
+   "side": "sell",
+   "qty": 8,
+   "est_price": 43500.0
+  },
+  {
+   "session": "open",
+   "kind": "stock",
+   "code": "138930",
+   "name": "BNK금융지주",
+   "side": "sell",
+   "qty": 30,
+   "est_price": 12780.0
+  },
+  {
+   "session": "open",
+   "kind": "stock",
+   "code": "024110",
+   "name": "기업은행",
+   "side": "buy",
+   "qty": 19,
+   "est_price": 18860.0
+  },
+  {
+   "session": "open",
+   "kind": "stock",
+   "code": "033780",
+   "name": "KT&G",
+   "side": "buy",
+   "qty": 2,
+   "est_price": 170900.0
+  },
+  {
+   "session": "open",
+   "kind": "stock",
+   "code": "316140",
+   "name": "우리금융지주",
+   "side": "buy",
+   "qty": 12,
+   "est_price": 31100.0
+  }
+ ],
+ "notes": [
+  "삼성바이오로직스: 1주 가격(1,307,000원)이 한 종목 몫(384,249원)보다 커서 건너뜀"
+ ],
+ "equity_est": 1921246,
  "aw": {
   "regime": "급락",
   "target": [
@@ -80,21 +146,21 @@
    "153130": 0.5,
    "148070": 0.5
   },
-  "rebalance": true,
+  "rebalance": false,
   "card": "DM:2",
   "px": {
-   "069500": 81665.0,
-   "114800": 1269.0,
-   "122630": 55950.0,
-   "252670": 110.0,
-   "229200": 12370.0,
+   "069500": 84290.0,
+   "114800": 1229.0,
+   "122630": 59905.0,
+   "252670": 102.0,
+   "229200": 12400.0,
    "153130": 113335.0,
-   "114260": 62830.0,
-   "148070": 109710.0,
-   "261240": 13805.0,
-   "132030": 20405.0,
-   "143850": 73580.0,
-   "133690": 158870.0
+   "114260": 62765.0,
+   "148070": 109590.0,
+   "261240": 13780.0,
+   "132030": 20280.0,
+   "143850": 73545.0,
+   "133690": 158910.0
   }
  },
  "risk": {
@@ -104,19 +170,19 @@
   ],
   "sleeves": {
    "live": {
-    "days": 25,
+    "days": 26,
     "sr_star": 0.419,
     "vol_star": 0.2871,
     "review": false,
     "action": "ACTIVE",
     "size": 1.0,
     "why": [
-     "정상 — 감쇠 누적 4% (100% 면 경보) · 낙폭 -4.2% (경고선 -16.2%)"
+     "정상 — 감쇠 누적 4% (100% 면 경보) · 낙폭 -4.2% (경고선 -16.8%)"
     ],
     "cusum": {
-     "S": 0.0353,
+     "S": 0.0404,
      "h": 0.9057,
-     "level": 0.039,
+     "level": 0.045,
      "alarms": 0,
      "last_alarm_idx": null,
      "detect_days_if_zero": 942,
@@ -124,8 +190,8 @@
     },
     "dd": {
      "now": -0.042,
-     "p95": -0.1625,
-     "p99": -0.2095
+     "p95": -0.1675,
+     "p99": -0.2237
     },
     "expect": {
      "sr_bt": 0.839,
@@ -135,41 +201,41 @@
     }
    },
    "aw": {
-    "days": 25,
-    "sr_star": 0.566,
+    "days": 26,
+    "sr_star": 0.569,
     "vol_star": 0.0585,
     "review": false,
     "action": "ACTIVE",
     "size": 1.0,
     "why": [
-     "정상 — 감쇠 누적 9% (100% 면 경보) · 낙폭 -1.7% (경고선 -3.4%)"
+     "정상 — 감쇠 누적 10% (100% 면 경보) · 낙폭 -1.7% (경고선 -3.5%)"
     ],
     "cusum": {
-     "S": 0.1082,
-     "h": 1.1589,
-     "level": 0.093,
+     "S": 0.1127,
+     "h": 1.1638,
+     "level": 0.097,
      "alarms": 0,
      "last_alarm_idx": null,
-     "detect_days_if_zero": 789,
+     "detect_days_if_zero": 786,
      "false_alarm_years": 7.0
     },
     "dd": {
      "now": -0.0165,
-     "p95": -0.0341,
-     "p99": -0.0445
+     "p95": -0.0353,
+     "p99": -0.048
     },
     "expect": {
-     "sr_bt": 1.131,
+     "sr_bt": 1.138,
      "vol": 0.0585,
      "src": "전천후 혼합 2016~",
      "sr_oos": 0.985,
-     "sr_star": 0.566
+     "sr_star": 0.569
     }
    }
   },
   "log": [],
-  "orders_before": 0,
-  "orders_after": 0,
+  "orders_before": 7,
+  "orders_after": 7,
   "limits": {
    "decay_action": "alert",
    "drawdown_action": "alert",

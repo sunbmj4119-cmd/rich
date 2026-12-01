@@ -40,12 +40,20 @@
  },
  "pending": [
   {
+   "side": "sell",
+   "code": "034730",
+   "qty": 1,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-01"
+  },
+  {
    "side": "buy",
    "code": "402340",
    "qty": 1,
    "kind": "limit",
-   "limit": 785000,
-   "date": "2026-11-30"
+   "limit": 817000,
+   "date": "2026-12-01"
   }
  ],
  "fills": [
@@ -705,6 +713,16 @@
    "date": "2026-11-27",
    "status": "미체결(지정가 초과)",
    "fill": null
+  },
+  {
+   "side": "buy",
+   "code": "402340",
+   "qty": 1,
+   "kind": "limit",
+   "limit": 785000,
+   "date": "2026-11-30",
+   "status": "미체결(지정가 초과)",
+   "fill": null
   }
  ],
  "start": "2026-10-29",
@@ -800,6 +818,10 @@
   {
    "date": "2026-11-30",
    "equity": 9341735
+  },
+  {
+   "date": "2026-12-01",
+   "equity": 9446880
   }
  ]
 }
