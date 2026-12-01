@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29 23:37",
+ "generated": "2026-12-01 08:14",
  "oos_end": "2013-12-31",
  "assumptions": {
   "div": 0.015,
@@ -2538,43 +2538,43 @@
  "kr_attr": [
   {
    "sector": "건설·건자재",
-   "trades": 2627,
-   "avg_bp": 152.6,
+   "trades": 2628,
+   "avg_bp": 152.7,
    "win": 0.476
   },
   {
-   "sector": "운송·물류",
-   "trades": 2265,
-   "avg_bp": 86.2,
-   "win": 0.456
-  },
-  {
    "sector": "IT·전자",
-   "trades": 5758,
-   "avg_bp": 84.9,
+   "trades": 5784,
+   "avg_bp": 86.4,
    "win": 0.523
   },
   {
+   "sector": "운송·물류",
+   "trades": 2268,
+   "avg_bp": 86.4,
+   "win": 0.456
+  },
+  {
    "sector": "조선·기계·방산",
-   "trades": 5737,
-   "avg_bp": 69.8,
+   "trades": 5738,
+   "avg_bp": 69.9,
    "win": 0.484
   },
   {
    "sector": "반도체",
-   "trades": 7489,
-   "avg_bp": 68.1,
+   "trades": 7505,
+   "avg_bp": 67.6,
    "win": 0.491
   },
   {
    "sector": "배터리·2차전지",
-   "trades": 3043,
-   "avg_bp": 46.5,
-   "win": 0.493
+   "trades": 3045,
+   "avg_bp": 46.6,
+   "win": 0.494
   },
   {
    "sector": "바이오·제약",
-   "trades": 7923,
+   "trades": 7924,
    "avg_bp": 28.4,
    "win": 0.465
   },
@@ -2586,38 +2586,38 @@
   },
   {
    "sector": "소비·유통",
-   "trades": 11509,
-   "avg_bp": 2.7,
-   "win": 0.453
-  },
-  {
-   "sector": "화학·에너지",
-   "trades": 13734,
-   "avg_bp": -5.6,
+   "trades": 11519,
+   "avg_bp": 2.9,
    "win": 0.453
   },
   {
    "sector": "지주",
-   "trades": 10535,
-   "avg_bp": -7.0,
+   "trades": 10555,
+   "avg_bp": -5.4,
    "win": 0.475
   },
   {
+   "sector": "화학·에너지",
+   "trades": 13743,
+   "avg_bp": -6.0,
+   "win": 0.453
+  },
+  {
    "sector": "통신·인터넷",
-   "trades": 8165,
-   "avg_bp": -14.8,
+   "trades": 8174,
+   "avg_bp": -14.7,
    "win": 0.454
   },
   {
    "sector": "철강·금속",
-   "trades": 2398,
-   "avg_bp": -33.4,
-   "win": 0.411
+   "trades": 2400,
+   "avg_bp": -32.3,
+   "win": 0.412
   },
   {
    "sector": "금융",
-   "trades": 6465,
-   "avg_bp": -38.3,
+   "trades": 6470,
+   "avg_bp": -37.8,
    "win": 0.445
   },
   {
