@@ -30,6 +30,14 @@
    "kind": "limit",
    "limit": 840000,
    "date": "2026-12-02"
+  },
+  {
+   "side": "buy",
+   "code": "002380",
+   "qty": 2,
+   "kind": "limit",
+   "limit": 369500,
+   "date": "2026-12-02"
   }
  ],
  "fills": [

@@ -50,6 +50,14 @@
    "kind": "limit",
    "limit": 269000,
    "date": "2026-12-02"
+  },
+  {
+   "side": "buy",
+   "code": "402340",
+   "qty": 1,
+   "kind": "limit",
+   "limit": 840000,
+   "date": "2026-12-02"
   }
  ],
  "fills": [
