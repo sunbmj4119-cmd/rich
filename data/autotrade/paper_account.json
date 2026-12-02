@@ -1,5 +1,5 @@
 {
- "cash": 6907742.5249999985,
+ "cash": 5048002.092499998,
  "positions": {
   "005830": {
    "shares": 5,
@@ -12,32 +12,24 @@
   "375500": {
    "shares": 20,
    "avg": 45768.55
+  },
+  "088350": {
+   "shares": 247,
+   "avg": 3870.7975
+  },
+  "267250": {
+   "shares": 7,
+   "avg": 129093.35
   }
  },
  "pending": [
   {
    "side": "buy",
-   "code": "088350",
-   "qty": 247,
-   "kind": "limit",
-   "limit": 3865,
-   "date": "2026-12-01"
-  },
-  {
-   "side": "buy",
    "code": "402340",
    "qty": 1,
    "kind": "limit",
-   "limit": 817000,
-   "date": "2026-12-01"
-  },
-  {
-   "side": "buy",
-   "code": "267250",
-   "qty": 7,
-   "kind": "limit",
-   "limit": 130200,
-   "date": "2026-12-01"
+   "limit": 840000,
+   "date": "2026-12-02"
   }
  ],
  "fills": [
@@ -291,6 +283,38 @@
    "status": "체결",
    "fill": 45700.0,
    "fill_date": "2026-12-01"
+  },
+  {
+   "side": "buy",
+   "code": "088350",
+   "qty": 247,
+   "kind": "limit",
+   "limit": 3865,
+   "date": "2026-12-01",
+   "status": "체결",
+   "fill": 3865.0,
+   "fill_date": "2026-12-02"
+  },
+  {
+   "side": "buy",
+   "code": "402340",
+   "qty": 1,
+   "kind": "limit",
+   "limit": 817000,
+   "date": "2026-12-01",
+   "status": "미체결(지정가 초과)",
+   "fill": null
+  },
+  {
+   "side": "buy",
+   "code": "267250",
+   "qty": 7,
+   "kind": "limit",
+   "limit": 130200,
+   "date": "2026-12-01",
+   "status": "체결",
+   "fill": 128900.0,
+   "fill_date": "2026-12-02"
   }
  ]
 }
