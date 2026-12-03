@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-02",
- "generated": "2026-12-02T17:24:21+09:00",
+ "asof": "2026-12-03",
+ "generated": "2026-12-03T19:57:22+09:00",
  "broker": "paper",
  "live": false,
  "approval": "auto",
@@ -24,6 +24,63 @@
   }
  },
  "journal": [
+  {
+   "date": "2026-12-03",
+   "broker": "paper",
+   "side": "buy",
+   "code": 2380,
+   "name": "KCC",
+   "qty": 2,
+   "price": 391500.0,
+   "reason": "10위 · 모든 조건 통과 · 손절가 349,200원",
+   "rank": 10,
+   "regime": "급락장",
+   "band_p10": -26.2,
+   "band_p90": 24.3,
+   "ret_pct": "",
+   "held_days": "",
+   "ref_good": 5,
+   "ref_bad": 5,
+   "approved_by": "auto"
+  },
+  {
+   "date": "2026-12-03",
+   "broker": "paper",
+   "side": "buy",
+   "code": 402340,
+   "name": "SK스퀘어",
+   "qty": 1,
+   "price": 860000.0,
+   "reason": "7위 · 모든 조건 통과 · 손절가 766,800원",
+   "rank": 7,
+   "regime": "급락장",
+   "band_p10": -58.9,
+   "band_p90": 54.7,
+   "ret_pct": "",
+   "held_days": "",
+   "ref_good": 7,
+   "ref_bad": 3,
+   "approved_by": "auto"
+  },
+  {
+   "date": "2026-12-03",
+   "broker": "paper",
+   "side": "buy",
+   "code": 5930,
+   "name": "삼성전자",
+   "qty": 4,
+   "price": 202000.0,
+   "reason": "4위 · 모든 조건 통과 · 손절가 180,000원",
+   "rank": 4,
+   "regime": "급락장",
+   "band_p10": -34.9,
+   "band_p90": 46.7,
+   "ret_pct": "",
+   "held_days": "",
+   "ref_good": 7,
+   "ref_bad": 3,
+   "approved_by": "auto"
+  },
   {
    "date": "2026-12-02",
    "broker": "paper",
@@ -559,16 +616,16 @@
  ],
  "gate": {
   "regime": "급락장",
-  "trend": -0.10545498079114601,
-  "breadth": 0.22748815165876776,
-  "dd": -0.23876036829018932,
-  "rebound": 0.11544476562380401,
+  "trend": -0.07576391808075456,
+  "breadth": 0.3033175355450237,
+  "dd": -0.21338908620109776,
+  "rebound": 0.15262131637678755,
   "open": true,
-  "reason": "급락장이지만 바닥 확인 (지수 20일 저점 대비 +11.5%)",
+  "reason": "급락장이지만 바닥 확인 (지수 20일 저점 대비 +15.3%)",
   "need": ""
  },
  "flags": {
-  "flow_last": "2026-12-02",
+  "flow_last": "2026-12-03",
   "flow_stale": false,
   "flow_gap": 0,
   "account_halt": null,
@@ -582,22 +639,136 @@
   }
  },
  "issues": [],
- "equity": 9554557.092499997,
+ "equity": 9673252.092499997,
  "cash": 5048002.092499998,
- "drawdown": -0.047915716406632725,
+ "drawdown": -0.036088099181986966,
  "counts": {
-  "매수": 2,
+  "매수": 3,
   "유지": 5,
   "매도": 0,
   "관망": 13
  },
  "decisions": [
   {
+   "code": "005930",
+   "name": "삼성전자",
+   "date": "2026-12-03",
+   "rank": 4,
+   "price": 200000.0,
+   "sector": "통신·인터넷",
+   "ref": {
+    "items": [
+     {
+      "key": "trend_up",
+      "label": "추세정렬(50>200일선)",
+      "value": "아니오",
+      "good": false,
+      "source": "Faber 2007 · Minervini"
+     },
+     {
+      "key": "hi52",
+      "label": "52주 고가 대비",
+      "value": "55%",
+      "good": false,
+      "source": "George & Hwang 2004"
+     },
+     {
+      "key": "rsi14",
+      "label": "RSI(14)",
+      "value": "50",
+      "good": true,
+      "source": "Wilder 1978"
+     },
+     {
+      "key": "disp20",
+      "label": "20일선 이격",
+      "value": "+4.4%",
+      "good": true,
+      "source": "position_lab"
+     },
+     {
+      "key": "fscore",
+      "label": "F-score(7점)",
+      "value": "6/7",
+      "good": true,
+      "source": "Piotroski 2000"
+     },
+     {
+      "key": "sue",
+      "label": "이익 서프라이즈",
+      "value": "+11.17%p",
+      "good": true,
+      "source": "Bernard & Thomas 1989"
+     },
+     {
+      "key": "op_yoy",
+      "label": "영업이익 TTM 증가",
+      "value": "+562%",
+      "good": true,
+      "source": "—"
+     },
+     {
+      "key": "sec_value_rank",
+      "label": "섹터 내 가치 순위",
+      "value": "상위 7%",
+      "good": true,
+      "source": "Asness et al. 2000"
+     },
+     {
+      "key": "sec_mom_rank",
+      "label": "섹터 6개월 모멘텀",
+      "value": "상위 71%",
+      "good": false,
+      "source": "Moskowitz & Grinblatt 1999"
+     },
+     {
+      "key": "sec_earn",
+      "label": "섹터 이익 증가율(중앙값)",
+      "value": "+33%",
+      "good": true,
+      "source": "—"
+     }
+    ],
+    "good": 7,
+    "bad": 3
+   },
+   "state": "매수",
+   "action": "신규매수",
+   "checks": [
+    {
+     "label": "종합순위 10위 이내",
+     "ok": true,
+     "value": "4위",
+     "tier": "검증됨"
+    },
+    {
+     "label": "시장 게이트 (급락장 바닥확인)",
+     "ok": true,
+     "value": "급락장이지만 바닥 확인 (지수 20일 저점 대비 +15.3%)",
+     "tier": "검증됨"
+    },
+    {
+     "label": "외국인 20일 순매도 아님",
+     "ok": true,
+     "value": "+10.3bp(시총대비)",
+     "tier": "검증됨"
+    },
+    {
+     "label": "중대 악재 공시 없음",
+     "ok": true,
+     "value": "최근 14일 없음",
+     "tier": "안전장치"
+    }
+   ],
+   "reason": "4위 · 모든 조건 통과 · 손절가 180,000원",
+   "qty": 4
+  },
+  {
    "code": "402340",
    "name": "SK스퀘어",
-   "date": "2026-12-02",
-   "rank": 8,
-   "price": 832500.0,
+   "date": "2026-12-03",
+   "rank": 7,
+   "price": 852000.0,
    "sector": "지주",
    "ref": {
     "items": [
@@ -611,21 +782,21 @@
      {
       "key": "hi52",
       "label": "52주 고가 대비",
-      "value": "42%",
+      "value": "43%",
       "good": false,
       "source": "George & Hwang 2004"
      },
      {
       "key": "rsi14",
       "label": "RSI(14)",
-      "value": "55",
+      "value": "56",
       "good": true,
       "source": "Wilder 1978"
      },
      {
       "key": "disp20",
       "label": "20일선 이격",
-      "value": "+13.6%",
+      "value": "+15.9%",
       "good": false,
       "source": "position_lab"
      },
@@ -653,14 +824,14 @@
      {
       "key": "sec_value_rank",
       "label": "섹터 내 가치 순위",
-      "value": "상위 32%",
+      "value": "상위 33%",
       "good": true,
       "source": "Asness et al. 2000"
      },
      {
       "key": "sec_mom_rank",
       "label": "섹터 6개월 모멘텀",
-      "value": "상위 29%",
+      "value": "상위 32%",
       "good": true,
       "source": "Moskowitz & Grinblatt 1999"
      },
@@ -681,19 +852,19 @@
     {
      "label": "종합순위 10위 이내",
      "ok": true,
-     "value": "8위",
+     "value": "7위",
      "tier": "검증됨"
     },
     {
      "label": "시장 게이트 (급락장 바닥확인)",
      "ok": true,
-     "value": "급락장이지만 바닥 확인 (지수 20일 저점 대비 +11.5%)",
+     "value": "급락장이지만 바닥 확인 (지수 20일 저점 대비 +15.3%)",
      "tier": "검증됨"
     },
     {
      "label": "외국인 20일 순매도 아님",
      "ok": true,
-     "value": "+21.7bp(시총대비)",
+     "value": "+26.4bp(시총대비)",
      "tier": "검증됨"
     },
     {
@@ -703,15 +874,15 @@
      "tier": "안전장치"
     }
    ],
-   "reason": "8위 · 모든 조건 통과 · 손절가 749,250원",
+   "reason": "7위 · 모든 조건 통과 · 손절가 766,800원",
    "qty": 1
   },
   {
    "code": "002380",
    "name": "KCC",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "rank": 10,
-   "price": 366000.0,
+   "price": 388000.0,
    "sector": "화학·에너지",
    "ref": {
     "items": [
@@ -725,21 +896,21 @@
      {
       "key": "hi52",
       "label": "52주 고가 대비",
-      "value": "54%",
+      "value": "57%",
       "good": false,
       "source": "George & Hwang 2004"
      },
      {
       "key": "rsi14",
       "label": "RSI(14)",
-      "value": "48",
+      "value": "55",
       "good": true,
       "source": "Wilder 1978"
      },
      {
       "key": "disp20",
       "label": "20일선 이격",
-      "value": "+1.5%",
+      "value": "+7.6%",
       "good": true,
       "source": "position_lab"
      },
@@ -774,7 +945,7 @@
      {
       "key": "sec_mom_rank",
       "label": "섹터 6개월 모멘텀",
-      "value": "상위 59%",
+      "value": "상위 54%",
       "good": false,
       "source": "Moskowitz & Grinblatt 1999"
      },
@@ -801,13 +972,13 @@
     {
      "label": "시장 게이트 (급락장 바닥확인)",
      "ok": true,
-     "value": "급락장이지만 바닥 확인 (지수 20일 저점 대비 +11.5%)",
+     "value": "급락장이지만 바닥 확인 (지수 20일 저점 대비 +15.3%)",
      "tier": "검증됨"
     },
     {
      "label": "외국인 20일 순매도 아님",
      "ok": true,
-     "value": "+0.3bp(시총대비)",
+     "value": "+1.3bp(시총대비)",
      "tier": "검증됨"
     },
     {
@@ -817,15 +988,15 @@
      "tier": "안전장치"
     }
    ],
-   "reason": "10위 · 모든 조건 통과 · 손절가 329,400원",
+   "reason": "10위 · 모든 조건 통과 · 손절가 349,200원",
    "qty": 2
   },
   {
    "code": "001450",
    "name": "현대해상",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "rank": 2,
-   "price": 35600.0,
+   "price": 36050.0,
    "sector": "금융",
    "ref": {
     "items": [
@@ -846,14 +1017,14 @@
      {
       "key": "rsi14",
       "label": "RSI(14)",
-      "value": "41",
+      "value": "43",
       "good": true,
       "source": "Wilder 1978"
      },
      {
       "key": "disp20",
       "label": "20일선 이격",
-      "value": "-2.3%",
+      "value": "+0.1%",
       "good": true,
       "source": "position_lab"
      },
@@ -903,18 +1074,18 @@
     "good": 8,
     "bad": 2
    },
-   "held_days": 1,
-   "ret": 0.005563790099857302,
-   "peak": 35600.0,
+   "held_days": 2,
+   "ret": 0.018274568345501452,
+   "peak": 36050.0,
    "avg": 35403.025,
    "shares": 26,
-   "guard_price": 32752.0,
+   "guard_price": 33166.0,
    "trail_width": 0.08,
    "checks": [
     {
      "label": "손절선 -10%",
      "ok": true,
-     "value": "+0.6%",
+     "value": "+1.8%",
      "tier": "검증됨"
     },
     {
@@ -926,7 +1097,7 @@
     {
      "label": "순위 20위 이내 (또는 30일 미만)",
      "ok": true,
-     "value": "2위 · 1일",
+     "value": "2위 · 2일",
      "tier": "검증됨"
     },
     {
@@ -938,14 +1109,14 @@
    ],
    "state": "유지",
    "action": "",
-   "reason": "2위 · 1일 · +0.6% · 감시가 32,752원"
+   "reason": "2위 · 2일 · +1.8% · 감시가 33,166원"
   },
   {
    "code": "005830",
    "name": "DB손해보험",
-   "date": "2026-12-02",
-   "rank": 4,
-   "price": 162000.0,
+   "date": "2026-12-03",
+   "rank": 5,
+   "price": 161000.0,
    "sector": "금융",
    "ref": {
     "items": [
@@ -959,14 +1130,14 @@
      {
       "key": "hi52",
       "label": "52주 고가 대비",
-      "value": "79%",
+      "value": "78%",
       "good": false,
       "source": "George & Hwang 2004"
      },
      {
       "key": "rsi14",
       "label": "RSI(14)",
-      "value": "41",
+      "value": "40",
       "good": true,
       "source": "Wilder 1978"
      },
@@ -1023,8 +1194,8 @@
     "good": 8,
     "bad": 2
    },
-   "held_days": 2,
-   "ret": -0.005793706490049733,
+   "held_days": 3,
+   "ret": -0.011930782375913607,
    "peak": 162944.05,
    "avg": 162944.05,
    "shares": 5,
@@ -1034,19 +1205,19 @@
     {
      "label": "손절선 -10%",
      "ok": true,
-     "value": "-0.6%",
+     "value": "-1.2%",
      "tier": "검증됨"
     },
     {
      "label": "트레일 고점대비 -8%",
      "ok": true,
-     "value": "-0.6%",
+     "value": "-1.2%",
      "tier": "검증됨"
     },
     {
      "label": "순위 20위 이내 (또는 30일 미만)",
      "ok": true,
-     "value": "4위 · 2일",
+     "value": "5위 · 3일",
      "tier": "검증됨"
     },
     {
@@ -1058,14 +1229,14 @@
    ],
    "state": "유지",
    "action": "",
-   "reason": "4위 · 2일 · -0.6% · 감시가 149,909원"
+   "reason": "5위 · 3일 · -1.2% · 감시가 149,909원"
   },
   {
    "code": "088350",
    "name": "한화생명",
-   "date": "2026-12-02",
-   "rank": 5,
-   "price": 3865.0,
+   "date": "2026-12-03",
+   "rank": 6,
+   "price": 3950.0,
    "sector": "금융",
    "ref": {
     "items": [
@@ -1079,21 +1250,21 @@
      {
       "key": "hi52",
       "label": "52주 고가 대비",
-      "value": "59%",
+      "value": "60%",
       "good": false,
       "source": "George & Hwang 2004"
      },
      {
       "key": "rsi14",
       "label": "RSI(14)",
-      "value": "49",
+      "value": "52",
       "good": true,
       "source": "Wilder 1978"
      },
      {
       "key": "disp20",
       "label": "20일선 이격",
-      "value": "+3.9%",
+      "value": "+6.4%",
       "good": true,
       "source": "position_lab"
      },
@@ -1143,30 +1314,30 @@
     "good": 8,
     "bad": 2
    },
-   "held_days": 0,
-   "ret": -0.0014977533699450651,
-   "peak": 3870.7975,
+   "held_days": 1,
+   "ret": 0.020461545715062535,
+   "peak": 3950.0,
    "avg": 3870.7975,
    "shares": 247,
-   "guard_price": 3561.1337000000003,
+   "guard_price": 3634.0,
    "trail_width": 0.08,
    "checks": [
     {
      "label": "손절선 -10%",
      "ok": true,
-     "value": "-0.1%",
+     "value": "+2.0%",
      "tier": "검증됨"
     },
     {
      "label": "트레일 고점대비 -8%",
      "ok": true,
-     "value": "-0.1%",
+     "value": "+0.0%",
      "tier": "검증됨"
     },
     {
      "label": "순위 20위 이내 (또는 30일 미만)",
      "ok": true,
-     "value": "5위 · 0일",
+     "value": "6위 · 1일",
      "tier": "검증됨"
     },
     {
@@ -1178,14 +1349,14 @@
    ],
    "state": "유지",
    "action": "",
-   "reason": "5위 · 0일 · -0.1% · 감시가 3,561원"
+   "reason": "6위 · 1일 · +2.0% · 감시가 3,634원"
   },
   {
    "code": "267250",
    "name": "HD현대",
-   "date": "2026-12-02",
-   "rank": 9,
-   "price": 128900.0,
+   "date": "2026-12-03",
+   "rank": 8,
+   "price": 134900.0,
    "sector": "지주",
    "ref": {
     "items": [
@@ -1199,22 +1370,22 @@
      {
       "key": "hi52",
       "label": "52주 고가 대비",
-      "value": "42%",
+      "value": "43%",
       "good": false,
       "source": "George & Hwang 2004"
      },
      {
       "key": "rsi14",
       "label": "RSI(14)",
-      "value": "49",
+      "value": "55",
       "good": true,
       "source": "Wilder 1978"
      },
      {
       "key": "disp20",
       "label": "20일선 이격",
-      "value": "+6.7%",
-      "good": true,
+      "value": "+11.4%",
+      "good": false,
       "source": "position_lab"
      },
      {
@@ -1248,7 +1419,7 @@
      {
       "key": "sec_mom_rank",
       "label": "섹터 6개월 모멘텀",
-      "value": "상위 29%",
+      "value": "상위 32%",
       "good": true,
       "source": "Moskowitz & Grinblatt 1999"
      },
@@ -1260,33 +1431,33 @@
       "source": "—"
      }
     ],
-    "good": 8,
-    "bad": 2
+    "good": 7,
+    "bad": 3
    },
-   "held_days": 0,
-   "ret": -0.0014977533699451762,
-   "peak": 129093.35,
+   "held_days": 1,
+   "ret": 0.04498024104262521,
+   "peak": 134900.0,
    "avg": 129093.35,
    "shares": 7,
-   "guard_price": 118765.88200000001,
+   "guard_price": 124108.0,
    "trail_width": 0.08,
    "checks": [
     {
      "label": "손절선 -10%",
      "ok": true,
-     "value": "-0.1%",
+     "value": "+4.5%",
      "tier": "검증됨"
     },
     {
      "label": "트레일 고점대비 -8%",
      "ok": true,
-     "value": "-0.1%",
+     "value": "+0.0%",
      "tier": "검증됨"
     },
     {
      "label": "순위 20위 이내 (또는 30일 미만)",
      "ok": true,
-     "value": "9위 · 0일",
+     "value": "8위 · 1일",
      "tier": "검증됨"
     },
     {
@@ -1298,14 +1469,14 @@
    ],
    "state": "유지",
    "action": "",
-   "reason": "9위 · 0일 · -0.1% · 감시가 118,766원"
+   "reason": "8위 · 1일 · +4.5% · 감시가 124,108원"
   },
   {
    "code": "375500",
    "name": "DL이앤씨",
-   "date": "2026-12-02",
-   "rank": 18,
-   "price": 45700.0,
+   "date": "2026-12-03",
+   "rank": 24,
+   "price": 48150.0,
    "sector": "건설·건자재",
    "ref": {
     "items": [
@@ -1319,21 +1490,21 @@
      {
       "key": "hi52",
       "label": "52주 고가 대비",
-      "value": "45%",
+      "value": "47%",
       "good": false,
       "source": "George & Hwang 2004"
      },
      {
       "key": "rsi14",
       "label": "RSI(14)",
-      "value": "36",
+      "value": "43",
       "good": true,
       "source": "Wilder 1978"
      },
      {
       "key": "disp20",
       "label": "20일선 이격",
-      "value": "-7.0%",
+      "value": "-1.5%",
       "good": true,
       "source": "position_lab"
      },
@@ -1368,7 +1539,7 @@
      {
       "key": "sec_mom_rank",
       "label": "섹터 6개월 모멘텀",
-      "value": "상위 50%",
+      "value": "상위 63%",
       "good": false,
       "source": "Moskowitz & Grinblatt 1999"
      },
@@ -1383,30 +1554,30 @@
     "good": 6,
     "bad": 4
    },
-   "held_days": 1,
-   "ret": -0.0014977533699451762,
-   "peak": 45768.55,
+   "held_days": 2,
+   "ret": 0.05203245460037498,
+   "peak": 48150.0,
    "avg": 45768.55,
    "shares": 20,
-   "guard_price": 42107.066000000006,
+   "guard_price": 44298.0,
    "trail_width": 0.08,
    "checks": [
     {
      "label": "손절선 -10%",
      "ok": true,
-     "value": "-0.1%",
+     "value": "+5.2%",
      "tier": "검증됨"
     },
     {
      "label": "트레일 고점대비 -8%",
      "ok": true,
-     "value": "-0.1%",
+     "value": "+0.0%",
      "tier": "검증됨"
     },
     {
      "label": "순위 20위 이내 (또는 30일 미만)",
      "ok": true,
-     "value": "18위 · 1일",
+     "value": "24위 · 2일",
      "tier": "검증됨"
     },
     {
@@ -1418,14 +1589,14 @@
    ],
    "state": "유지",
    "action": "",
-   "reason": "18위 · 1일 · -0.1% · 감시가 42,107원"
+   "reason": "24위 · 2일 · +5.2% · 감시가 44,298원"
   },
   {
    "code": "034730",
    "name": "SK",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "rank": 1,
-   "price": 550000.0,
+   "price": 562000.0,
    "sector": "지주",
    "ref": {
     "items": [
@@ -1439,21 +1610,21 @@
      {
       "key": "hi52",
       "label": "52주 고가 대비",
-      "value": "64%",
+      "value": "66%",
       "good": false,
       "source": "George & Hwang 2004"
      },
      {
       "key": "rsi14",
       "label": "RSI(14)",
-      "value": "59",
+      "value": "60",
       "good": true,
       "source": "Wilder 1978"
      },
      {
       "key": "disp20",
       "label": "20일선 이격",
-      "value": "+14.0%",
+      "value": "+15.6%",
       "good": false,
       "source": "position_lab"
      },
@@ -1488,7 +1659,7 @@
      {
       "key": "sec_mom_rank",
       "label": "섹터 6개월 모멘텀",
-      "value": "상위 29%",
+      "value": "상위 32%",
       "good": true,
       "source": "Moskowitz & Grinblatt 1999"
      },
@@ -1515,13 +1686,13 @@
     {
      "label": "시장 게이트 (급락장 바닥확인)",
      "ok": true,
-     "value": "급락장이지만 바닥 확인 (지수 20일 저점 대비 +11.5%)",
+     "value": "급락장이지만 바닥 확인 (지수 20일 저점 대비 +15.3%)",
      "tier": "검증됨"
     },
     {
      "label": "외국인 20일 순매도 아님",
      "ok": false,
-     "value": "-7.6bp(시총대비)",
+     "value": "-7.8bp(시총대비)",
      "tier": "검증됨"
     },
     {
@@ -1539,9 +1710,9 @@
   {
    "code": "078930",
    "name": "GS",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "rank": 3,
-   "price": 76300.0,
+   "price": 82000.0,
    "sector": "지주",
    "ref": {
     "items": [
@@ -1555,21 +1726,21 @@
      {
       "key": "hi52",
       "label": "52주 고가 대비",
-      "value": "59%",
+      "value": "63%",
       "good": false,
       "source": "George & Hwang 2004"
      },
      {
       "key": "rsi14",
       "label": "RSI(14)",
-      "value": "44",
+      "value": "53",
       "good": true,
       "source": "Wilder 1978"
      },
      {
       "key": "disp20",
       "label": "20일선 이격",
-      "value": "-1.6%",
+      "value": "+5.5%",
       "good": true,
       "source": "position_lab"
      },
@@ -1604,7 +1775,7 @@
      {
       "key": "sec_mom_rank",
       "label": "섹터 6개월 모멘텀",
-      "value": "상위 29%",
+      "value": "상위 32%",
       "good": true,
       "source": "Moskowitz & Grinblatt 1999"
      },
@@ -1631,13 +1802,13 @@
     {
      "label": "시장 게이트 (급락장 바닥확인)",
      "ok": true,
-     "value": "급락장이지만 바닥 확인 (지수 20일 저점 대비 +11.5%)",
+     "value": "급락장이지만 바닥 확인 (지수 20일 저점 대비 +15.3%)",
      "tier": "검증됨"
     },
     {
      "label": "외국인 20일 순매도 아님",
      "ok": false,
-     "value": "-64.4bp(시총대비)",
+     "value": "-65.4bp(시총대비)",
      "tier": "검증됨"
     },
     {
@@ -1653,11 +1824,318 @@
    ]
   },
   {
+   "code": "000660",
+   "name": "SK하이닉스",
+   "date": "2026-12-03",
+   "rank": 9,
+   "price": 1333000.0,
+   "sector": "반도체",
+   "ref": {
+    "items": [
+     {
+      "key": "trend_up",
+      "label": "추세정렬(50>200일선)",
+      "value": "아니오",
+      "good": false,
+      "source": "Faber 2007 · Minervini"
+     },
+     {
+      "key": "hi52",
+      "label": "52주 고가 대비",
+      "value": "46%",
+      "good": false,
+      "source": "George & Hwang 2004"
+     },
+     {
+      "key": "rsi14",
+      "label": "RSI(14)",
+      "value": "55",
+      "good": true,
+      "source": "Wilder 1978"
+     },
+     {
+      "key": "disp20",
+      "label": "20일선 이격",
+      "value": "+13.2%",
+      "good": false,
+      "source": "position_lab"
+     },
+     {
+      "key": "fscore",
+      "label": "F-score(7점)",
+      "value": "6/7",
+      "good": true,
+      "source": "Piotroski 2000"
+     },
+     {
+      "key": "sue",
+      "label": "이익 서프라이즈",
+      "value": "+14.71%p",
+      "good": true,
+      "source": "Bernard & Thomas 1989"
+     },
+     {
+      "key": "op_yoy",
+      "label": "영업이익 TTM 증가",
+      "value": "+305%",
+      "good": true,
+      "source": "—"
+     },
+     {
+      "key": "sec_value_rank",
+      "label": "섹터 내 가치 순위",
+      "value": "상위 7%",
+      "good": true,
+      "source": "Asness et al. 2000"
+     },
+     {
+      "key": "sec_mom_rank",
+      "label": "섹터 6개월 모멘텀",
+      "value": "상위 96%",
+      "good": false,
+      "source": "Moskowitz & Grinblatt 1999"
+     },
+     {
+      "key": "sec_earn",
+      "label": "섹터 이익 증가율(중앙값)",
+      "value": "+53%",
+      "good": true,
+      "source": "—"
+     }
+    ],
+    "good": 6,
+    "bad": 4
+   },
+   "state": "관망",
+   "action": "",
+   "checks": [
+    {
+     "label": "종합순위 10위 이내",
+     "ok": true,
+     "value": "9위",
+     "tier": "검증됨"
+    },
+    {
+     "label": "시장 게이트 (급락장 바닥확인)",
+     "ok": true,
+     "value": "급락장이지만 바닥 확인 (지수 20일 저점 대비 +15.3%)",
+     "tier": "검증됨"
+    },
+    {
+     "label": "외국인 20일 순매도 아님",
+     "ok": false,
+     "value": "-21.3bp(시총대비)",
+     "tier": "검증됨"
+    },
+    {
+     "label": "중대 악재 공시 없음",
+     "ok": false,
+     "value": "SK하이닉스, 키옥시아 전환사채 주식 전환…지분 14.1% 확보",
+     "tier": "안전장치"
+    }
+   ],
+   "reason": "외국인 20일 순매도 아님 ✗ · 중대 악재 공시 없음 ✗",
+   "need": [
+    "외국인 20일 순매수 전환",
+    "악재 공시 후 14일 경과"
+   ]
+  },
+  {
+   "code": "007810",
+   "name": "코리아써키트",
+   "date": "2026-12-03",
+   "rank": 11,
+   "price": 81700.0,
+   "sector": "반도체",
+   "ref": {
+    "items": [
+     {
+      "key": "trend_up",
+      "label": "추세정렬(50>200일선)",
+      "value": "예",
+      "good": true,
+      "source": "Faber 2007 · Minervini"
+     },
+     {
+      "key": "hi52",
+      "label": "52주 고가 대비",
+      "value": "58%",
+      "good": false,
+      "source": "George & Hwang 2004"
+     },
+     {
+      "key": "rsi14",
+      "label": "RSI(14)",
+      "value": "51",
+      "good": true,
+      "source": "Wilder 1978"
+     },
+     {
+      "key": "disp20",
+      "label": "20일선 이격",
+      "value": "-1.7%",
+      "good": true,
+      "source": "position_lab"
+     },
+     {
+      "key": "sec_value_rank",
+      "label": "섹터 내 가치 순위",
+      "value": "상위 36%",
+      "good": true,
+      "source": "Asness et al. 2000"
+     },
+     {
+      "key": "sec_mom_rank",
+      "label": "섹터 6개월 모멘텀",
+      "value": "상위 96%",
+      "good": false,
+      "source": "Moskowitz & Grinblatt 1999"
+     },
+     {
+      "key": "sec_earn",
+      "label": "섹터 이익 증가율(중앙값)",
+      "value": "+53%",
+      "good": true,
+      "source": "—"
+     }
+    ],
+    "good": 5,
+    "bad": 2
+   },
+   "state": "관망",
+   "action": "",
+   "checks": [
+    {
+     "label": "종합순위 10위 이내",
+     "ok": false,
+     "value": "11위",
+     "tier": "검증됨"
+    },
+    {
+     "label": "시장 게이트 (급락장 바닥확인)",
+     "ok": true,
+     "value": "급락장이지만 바닥 확인 (지수 20일 저점 대비 +15.3%)",
+     "tier": "검증됨"
+    },
+    {
+     "label": "외국인 20일 순매도 아님",
+     "ok": true,
+     "value": "+99.2bp(시총대비)",
+     "tier": "검증됨"
+    },
+    {
+     "label": "중대 악재 공시 없음",
+     "ok": true,
+     "value": "최근 14일 없음",
+     "tier": "안전장치"
+    }
+   ],
+   "reason": "종합순위 10위 이내 ✗",
+   "need": [
+    "순위 10위 이내 진입 (현재 11위)"
+   ]
+  },
+  {
+   "code": "009155",
+   "name": "삼성전기우",
+   "date": "2026-12-03",
+   "rank": 12,
+   "price": 373500.0,
+   "sector": "반도체",
+   "ref": {
+    "items": [
+     {
+      "key": "trend_up",
+      "label": "추세정렬(50>200일선)",
+      "value": "아니오",
+      "good": false,
+      "source": "Faber 2007 · Minervini"
+     },
+     {
+      "key": "hi52",
+      "label": "52주 고가 대비",
+      "value": "39%",
+      "good": false,
+      "source": "George & Hwang 2004"
+     },
+     {
+      "key": "rsi14",
+      "label": "RSI(14)",
+      "value": "56",
+      "good": true,
+      "source": "Wilder 1978"
+     },
+     {
+      "key": "disp20",
+      "label": "20일선 이격",
+      "value": "+21.1%",
+      "good": false,
+      "source": "position_lab"
+     },
+     {
+      "key": "sec_value_rank",
+      "label": "섹터 내 가치 순위",
+      "value": "상위 36%",
+      "good": true,
+      "source": "Asness et al. 2000"
+     },
+     {
+      "key": "sec_mom_rank",
+      "label": "섹터 6개월 모멘텀",
+      "value": "상위 96%",
+      "good": false,
+      "source": "Moskowitz & Grinblatt 1999"
+     },
+     {
+      "key": "sec_earn",
+      "label": "섹터 이익 증가율(중앙값)",
+      "value": "+53%",
+      "good": true,
+      "source": "—"
+     }
+    ],
+    "good": 3,
+    "bad": 4
+   },
+   "state": "관망",
+   "action": "",
+   "checks": [
+    {
+     "label": "종합순위 10위 이내",
+     "ok": false,
+     "value": "12위",
+     "tier": "검증됨"
+    },
+    {
+     "label": "시장 게이트 (급락장 바닥확인)",
+     "ok": true,
+     "value": "급락장이지만 바닥 확인 (지수 20일 저점 대비 +15.3%)",
+     "tier": "검증됨"
+    },
+    {
+     "label": "외국인 20일 순매도 아님",
+     "ok": true,
+     "value": "+109.3bp(시총대비)",
+     "tier": "검증됨"
+    },
+    {
+     "label": "중대 악재 공시 없음",
+     "ok": true,
+     "value": "최근 14일 없음",
+     "tier": "안전장치"
+    }
+   ],
+   "reason": "종합순위 10위 이내 ✗",
+   "need": [
+    "순위 10위 이내 진입 (현재 12위)"
+   ]
+  },
+  {
    "code": "006800",
    "name": "미래에셋증권",
-   "date": "2026-12-02",
-   "rank": 6,
-   "price": 25400.0,
+   "date": "2026-12-03",
+   "rank": 13,
+   "price": 27700.0,
    "sector": "금융",
    "ref": {
     "items": [
@@ -1671,21 +2149,21 @@
      {
       "key": "hi52",
       "label": "52주 고가 대비",
-      "value": "30%",
+      "value": "33%",
       "good": false,
       "source": "George & Hwang 2004"
      },
      {
       "key": "rsi14",
       "label": "RSI(14)",
-      "value": "59",
+      "value": "65",
       "good": true,
       "source": "Wilder 1978"
      },
      {
       "key": "disp20",
       "label": "20일선 이격",
-      "value": "+18.2%",
+      "value": "+27.8%",
       "good": false,
       "source": "position_lab"
      },
@@ -1740,20 +2218,20 @@
    "checks": [
     {
      "label": "종합순위 10위 이내",
-     "ok": true,
-     "value": "6위",
+     "ok": false,
+     "value": "13위",
      "tier": "검증됨"
     },
     {
      "label": "시장 게이트 (급락장 바닥확인)",
      "ok": true,
-     "value": "급락장이지만 바닥 확인 (지수 20일 저점 대비 +11.5%)",
+     "value": "급락장이지만 바닥 확인 (지수 20일 저점 대비 +15.3%)",
      "tier": "검증됨"
     },
     {
      "label": "외국인 20일 순매도 아님",
      "ok": false,
-     "value": "-41.8bp(시총대비)",
+     "value": "-50.0bp(시총대비)",
      "tier": "검증됨"
     },
     {
@@ -1763,251 +2241,18 @@
      "tier": "안전장치"
     }
    ],
-   "reason": "외국인 20일 순매도 아님 ✗",
+   "reason": "종합순위 10위 이내 ✗ · 외국인 20일 순매도 아님 ✗",
    "need": [
+    "순위 10위 이내 진입 (현재 13위)",
     "외국인 20일 순매수 전환"
-   ]
-  },
-  {
-   "code": "005930",
-   "name": "삼성전자",
-   "date": "2026-12-02",
-   "rank": 7,
-   "price": 194600.0,
-   "sector": "통신·인터넷",
-   "ref": {
-    "items": [
-     {
-      "key": "trend_up",
-      "label": "추세정렬(50>200일선)",
-      "value": "아니오",
-      "good": false,
-      "source": "Faber 2007 · Minervini"
-     },
-     {
-      "key": "hi52",
-      "label": "52주 고가 대비",
-      "value": "54%",
-      "good": false,
-      "source": "George & Hwang 2004"
-     },
-     {
-      "key": "rsi14",
-      "label": "RSI(14)",
-      "value": "47",
-      "good": true,
-      "source": "Wilder 1978"
-     },
-     {
-      "key": "disp20",
-      "label": "20일선 이격",
-      "value": "+1.6%",
-      "good": true,
-      "source": "position_lab"
-     },
-     {
-      "key": "fscore",
-      "label": "F-score(7점)",
-      "value": "6/7",
-      "good": true,
-      "source": "Piotroski 2000"
-     },
-     {
-      "key": "sue",
-      "label": "이익 서프라이즈",
-      "value": "+11.17%p",
-      "good": true,
-      "source": "Bernard & Thomas 1989"
-     },
-     {
-      "key": "op_yoy",
-      "label": "영업이익 TTM 증가",
-      "value": "+562%",
-      "good": true,
-      "source": "—"
-     },
-     {
-      "key": "sec_value_rank",
-      "label": "섹터 내 가치 순위",
-      "value": "상위 14%",
-      "good": true,
-      "source": "Asness et al. 2000"
-     },
-     {
-      "key": "sec_mom_rank",
-      "label": "섹터 6개월 모멘텀",
-      "value": "상위 69%",
-      "good": false,
-      "source": "Moskowitz & Grinblatt 1999"
-     },
-     {
-      "key": "sec_earn",
-      "label": "섹터 이익 증가율(중앙값)",
-      "value": "+33%",
-      "good": true,
-      "source": "—"
-     }
-    ],
-    "good": 7,
-    "bad": 3
-   },
-   "state": "관망",
-   "action": "",
-   "checks": [
-    {
-     "label": "종합순위 10위 이내",
-     "ok": true,
-     "value": "7위",
-     "tier": "검증됨"
-    },
-    {
-     "label": "시장 게이트 (급락장 바닥확인)",
-     "ok": true,
-     "value": "급락장이지만 바닥 확인 (지수 20일 저점 대비 +11.5%)",
-     "tier": "검증됨"
-    },
-    {
-     "label": "외국인 20일 순매도 아님",
-     "ok": false,
-     "value": "-2.4bp(시총대비)",
-     "tier": "검증됨"
-    },
-    {
-     "label": "중대 악재 공시 없음",
-     "ok": true,
-     "value": "최근 14일 없음",
-     "tier": "안전장치"
-    }
-   ],
-   "reason": "외국인 20일 순매도 아님 ✗",
-   "need": [
-    "외국인 20일 순매수 전환"
-   ]
-  },
-  {
-   "code": "000660",
-   "name": "SK하이닉스",
-   "date": "2026-12-02",
-   "rank": 11,
-   "price": 1277000.0,
-   "sector": "반도체",
-   "ref": {
-    "items": [
-     {
-      "key": "trend_up",
-      "label": "추세정렬(50>200일선)",
-      "value": "아니오",
-      "good": false,
-      "source": "Faber 2007 · Minervini"
-     },
-     {
-      "key": "hi52",
-      "label": "52주 고가 대비",
-      "value": "44%",
-      "good": false,
-      "source": "George & Hwang 2004"
-     },
-     {
-      "key": "rsi14",
-      "label": "RSI(14)",
-      "value": "52",
-      "good": true,
-      "source": "Wilder 1978"
-     },
-     {
-      "key": "disp20",
-      "label": "20일선 이격",
-      "value": "+8.8%",
-      "good": true,
-      "source": "position_lab"
-     },
-     {
-      "key": "fscore",
-      "label": "F-score(7점)",
-      "value": "6/7",
-      "good": true,
-      "source": "Piotroski 2000"
-     },
-     {
-      "key": "sue",
-      "label": "이익 서프라이즈",
-      "value": "+14.71%p",
-      "good": true,
-      "source": "Bernard & Thomas 1989"
-     },
-     {
-      "key": "op_yoy",
-      "label": "영업이익 TTM 증가",
-      "value": "+305%",
-      "good": true,
-      "source": "—"
-     },
-     {
-      "key": "sec_value_rank",
-      "label": "섹터 내 가치 순위",
-      "value": "상위 7%",
-      "good": true,
-      "source": "Asness et al. 2000"
-     },
-     {
-      "key": "sec_mom_rank",
-      "label": "섹터 6개월 모멘텀",
-      "value": "상위 96%",
-      "good": false,
-      "source": "Moskowitz & Grinblatt 1999"
-     },
-     {
-      "key": "sec_earn",
-      "label": "섹터 이익 증가율(중앙값)",
-      "value": "+53%",
-      "good": true,
-      "source": "—"
-     }
-    ],
-    "good": 7,
-    "bad": 3
-   },
-   "state": "관망",
-   "action": "",
-   "checks": [
-    {
-     "label": "종합순위 10위 이내",
-     "ok": false,
-     "value": "11위",
-     "tier": "검증됨"
-    },
-    {
-     "label": "시장 게이트 (급락장 바닥확인)",
-     "ok": true,
-     "value": "급락장이지만 바닥 확인 (지수 20일 저점 대비 +11.5%)",
-     "tier": "검증됨"
-    },
-    {
-     "label": "외국인 20일 순매도 아님",
-     "ok": false,
-     "value": "-37.8bp(시총대비)",
-     "tier": "검증됨"
-    },
-    {
-     "label": "중대 악재 공시 없음",
-     "ok": false,
-     "value": "SK하이닉스, 키옥시아 전환사채 주식 전환…지분 14.1% 확보",
-     "tier": "안전장치"
-    }
-   ],
-   "reason": "종합순위 10위 이내 ✗ · 외국인 20일 순매도 아님 ✗ · 중대 악재 공시 없음 ✗",
-   "need": [
-    "순위 10위 이내 진입 (현재 11위)",
-    "외국인 20일 순매수 전환",
-    "악재 공시 후 14일 경과"
    ]
   },
   {
    "code": "003490",
    "name": "대한항공",
-   "date": "2026-12-02",
-   "rank": 12,
-   "price": 30850.0,
+   "date": "2026-12-03",
+   "rank": 14,
+   "price": 31050.0,
    "sector": "조선·기계·방산",
    "ref": {
     "items": [
@@ -2028,14 +2273,14 @@
      {
       "key": "rsi14",
       "label": "RSI(14)",
-      "value": "53",
+      "value": "54",
       "good": true,
       "source": "Wilder 1978"
      },
      {
       "key": "disp20",
       "label": "20일선 이격",
-      "value": "-0.5%",
+      "value": "+0.0%",
       "good": true,
       "source": "position_lab"
      },
@@ -2070,19 +2315,19 @@
     {
      "label": "종합순위 10위 이내",
      "ok": false,
-     "value": "12위",
+     "value": "14위",
      "tier": "검증됨"
     },
     {
      "label": "시장 게이트 (급락장 바닥확인)",
      "ok": true,
-     "value": "급락장이지만 바닥 확인 (지수 20일 저점 대비 +11.5%)",
+     "value": "급락장이지만 바닥 확인 (지수 20일 저점 대비 +15.3%)",
      "tier": "검증됨"
     },
     {
      "label": "외국인 20일 순매도 아님",
      "ok": true,
-     "value": "+126.4bp(시총대비)",
+     "value": "+114.3bp(시총대비)",
      "tier": "검증됨"
     },
     {
@@ -2094,15 +2339,110 @@
    ],
    "reason": "종합순위 10위 이내 ✗",
    "need": [
-    "순위 10위 이내 진입 (현재 12위)"
+    "순위 10위 이내 진입 (현재 14위)"
    ]
   },
   {
-   "code": "003550",
-   "name": "LG",
-   "date": "2026-12-02",
-   "rank": 13,
-   "price": 93700.0,
+   "code": "028670",
+   "name": "팬오션",
+   "date": "2026-12-03",
+   "rank": 15,
+   "price": 5340.0,
+   "sector": "운송·물류",
+   "ref": {
+    "items": [
+     {
+      "key": "trend_up",
+      "label": "추세정렬(50>200일선)",
+      "value": "아니오",
+      "good": false,
+      "source": "Faber 2007 · Minervini"
+     },
+     {
+      "key": "hi52",
+      "label": "52주 고가 대비",
+      "value": "74%",
+      "good": false,
+      "source": "George & Hwang 2004"
+     },
+     {
+      "key": "rsi14",
+      "label": "RSI(14)",
+      "value": "53",
+      "good": true,
+      "source": "Wilder 1978"
+     },
+     {
+      "key": "disp20",
+      "label": "20일선 이격",
+      "value": "+7.1%",
+      "good": true,
+      "source": "position_lab"
+     },
+     {
+      "key": "sec_value_rank",
+      "label": "섹터 내 가치 순위",
+      "value": "상위 20%",
+      "good": true,
+      "source": "Asness et al. 2000"
+     },
+     {
+      "key": "sec_mom_rank",
+      "label": "섹터 6개월 모멘텀",
+      "value": "상위 1%",
+      "good": true,
+      "source": "Moskowitz & Grinblatt 1999"
+     },
+     {
+      "key": "sec_earn",
+      "label": "섹터 이익 증가율(중앙값)",
+      "value": "-15%",
+      "good": false,
+      "source": "—"
+     }
+    ],
+    "good": 4,
+    "bad": 3
+   },
+   "state": "관망",
+   "action": "",
+   "checks": [
+    {
+     "label": "종합순위 10위 이내",
+     "ok": false,
+     "value": "15위",
+     "tier": "검증됨"
+    },
+    {
+     "label": "시장 게이트 (급락장 바닥확인)",
+     "ok": true,
+     "value": "급락장이지만 바닥 확인 (지수 20일 저점 대비 +15.3%)",
+     "tier": "검증됨"
+    },
+    {
+     "label": "외국인 20일 순매도 아님",
+     "ok": true,
+     "value": "+149.6bp(시총대비)",
+     "tier": "검증됨"
+    },
+    {
+     "label": "중대 악재 공시 없음",
+     "ok": true,
+     "value": "최근 14일 없음",
+     "tier": "안전장치"
+    }
+   ],
+   "reason": "종합순위 10위 이내 ✗",
+   "need": [
+    "순위 10위 이내 진입 (현재 15위)"
+   ]
+  },
+  {
+   "code": "010060",
+   "name": "OCI홀딩스",
+   "date": "2026-12-03",
+   "rank": 16,
+   "price": 208500.0,
    "sector": "지주",
    "ref": {
     "items": [
@@ -2116,21 +2456,116 @@
      {
       "key": "hi52",
       "label": "52주 고가 대비",
-      "value": "57%",
+      "value": "54%",
       "good": false,
       "source": "George & Hwang 2004"
      },
      {
       "key": "rsi14",
       "label": "RSI(14)",
-      "value": "51",
+      "value": "59",
       "good": true,
       "source": "Wilder 1978"
      },
      {
       "key": "disp20",
       "label": "20일선 이격",
-      "value": "+4.0%",
+      "value": "+14.8%",
+      "good": false,
+      "source": "position_lab"
+     },
+     {
+      "key": "sec_value_rank",
+      "label": "섹터 내 가치 순위",
+      "value": "상위 65%",
+      "good": false,
+      "source": "Asness et al. 2000"
+     },
+     {
+      "key": "sec_mom_rank",
+      "label": "섹터 6개월 모멘텀",
+      "value": "상위 32%",
+      "good": true,
+      "source": "Moskowitz & Grinblatt 1999"
+     },
+     {
+      "key": "sec_earn",
+      "label": "섹터 이익 증가율(중앙값)",
+      "value": "+20%",
+      "good": true,
+      "source": "—"
+     }
+    ],
+    "good": 3,
+    "bad": 4
+   },
+   "state": "관망",
+   "action": "",
+   "checks": [
+    {
+     "label": "종합순위 10위 이내",
+     "ok": false,
+     "value": "16위",
+     "tier": "검증됨"
+    },
+    {
+     "label": "시장 게이트 (급락장 바닥확인)",
+     "ok": true,
+     "value": "급락장이지만 바닥 확인 (지수 20일 저점 대비 +15.3%)",
+     "tier": "검증됨"
+    },
+    {
+     "label": "외국인 20일 순매도 아님",
+     "ok": true,
+     "value": "+91.5bp(시총대비)",
+     "tier": "검증됨"
+    },
+    {
+     "label": "중대 악재 공시 없음",
+     "ok": true,
+     "value": "최근 14일 없음",
+     "tier": "안전장치"
+    }
+   ],
+   "reason": "종합순위 10위 이내 ✗",
+   "need": [
+    "순위 10위 이내 진입 (현재 16위)"
+   ]
+  },
+  {
+   "code": "003550",
+   "name": "LG",
+   "date": "2026-12-03",
+   "rank": 17,
+   "price": 97400.0,
+   "sector": "지주",
+   "ref": {
+    "items": [
+     {
+      "key": "trend_up",
+      "label": "추세정렬(50>200일선)",
+      "value": "아니오",
+      "good": false,
+      "source": "Faber 2007 · Minervini"
+     },
+     {
+      "key": "hi52",
+      "label": "52주 고가 대비",
+      "value": "59%",
+      "good": false,
+      "source": "George & Hwang 2004"
+     },
+     {
+      "key": "rsi14",
+      "label": "RSI(14)",
+      "value": "57",
+      "good": true,
+      "source": "Wilder 1978"
+     },
+     {
+      "key": "disp20",
+      "label": "20일선 이격",
+      "value": "+7.9%",
       "good": true,
       "source": "position_lab"
      },
@@ -2165,7 +2600,7 @@
      {
       "key": "sec_mom_rank",
       "label": "섹터 6개월 모멘텀",
-      "value": "상위 29%",
+      "value": "상위 32%",
       "good": true,
       "source": "Moskowitz & Grinblatt 1999"
      },
@@ -2186,19 +2621,19 @@
     {
      "label": "종합순위 10위 이내",
      "ok": false,
-     "value": "13위",
+     "value": "17위",
      "tier": "검증됨"
     },
     {
      "label": "시장 게이트 (급락장 바닥확인)",
      "ok": true,
-     "value": "급락장이지만 바닥 확인 (지수 20일 저점 대비 +11.5%)",
+     "value": "급락장이지만 바닥 확인 (지수 20일 저점 대비 +15.3%)",
      "tier": "검증됨"
     },
     {
      "label": "외국인 20일 순매도 아님",
      "ok": true,
-     "value": "+4.6bp(시총대비)",
+     "value": "+5.5bp(시총대비)",
      "tier": "검증됨"
     },
     {
@@ -2210,16 +2645,16 @@
    ],
    "reason": "종합순위 10위 이내 ✗",
    "need": [
-    "순위 10위 이내 진입 (현재 13위)"
+    "순위 10위 이내 진입 (현재 17위)"
    ]
   },
   {
-   "code": "002790",
-   "name": "아모레퍼시픽홀딩스",
-   "date": "2026-12-02",
-   "rank": 14,
-   "price": 29200.0,
-   "sector": "화학·에너지",
+   "code": "006360",
+   "name": "GS건설",
+   "date": "2026-12-03",
+   "rank": 18,
+   "price": 31750.0,
+   "sector": "건설·건자재",
    "ref": {
     "items": [
      {
@@ -2232,69 +2667,48 @@
      {
       "key": "hi52",
       "label": "52주 고가 대비",
-      "value": "83%",
+      "value": "74%",
       "good": false,
       "source": "George & Hwang 2004"
      },
      {
       "key": "rsi14",
       "label": "RSI(14)",
-      "value": "66",
+      "value": "58",
       "good": true,
       "source": "Wilder 1978"
      },
      {
       "key": "disp20",
       "label": "20일선 이격",
-      "value": "+6.1%",
+      "value": "+9.0%",
       "good": true,
       "source": "position_lab"
      },
      {
-      "key": "fscore",
-      "label": "F-score(7점)",
-      "value": "7/7",
-      "good": true,
-      "source": "Piotroski 2000"
-     },
-     {
-      "key": "sue",
-      "label": "이익 서프라이즈",
-      "value": "+0.48%p",
-      "good": true,
-      "source": "Bernard & Thomas 1989"
-     },
-     {
-      "key": "op_yoy",
-      "label": "영업이익 TTM 증가",
-      "value": "+16%",
-      "good": true,
-      "source": "—"
-     },
-     {
       "key": "sec_value_rank",
       "label": "섹터 내 가치 순위",
-      "value": "상위 15%",
+      "value": "상위 41%",
       "good": true,
       "source": "Asness et al. 2000"
      },
      {
       "key": "sec_mom_rank",
       "label": "섹터 6개월 모멘텀",
-      "value": "상위 59%",
+      "value": "상위 63%",
       "good": false,
       "source": "Moskowitz & Grinblatt 1999"
      },
      {
       "key": "sec_earn",
       "label": "섹터 이익 증가율(중앙값)",
-      "value": "+16%",
-      "good": true,
+      "value": "-35%",
+      "good": false,
       "source": "—"
      }
     ],
-    "good": 7,
-    "bad": 3
+    "good": 3,
+    "bad": 4
    },
    "state": "관망",
    "action": "",
@@ -2302,19 +2716,19 @@
     {
      "label": "종합순위 10위 이내",
      "ok": false,
-     "value": "14위",
+     "value": "18위",
      "tier": "검증됨"
     },
     {
      "label": "시장 게이트 (급락장 바닥확인)",
      "ok": true,
-     "value": "급락장이지만 바닥 확인 (지수 20일 저점 대비 +11.5%)",
+     "value": "급락장이지만 바닥 확인 (지수 20일 저점 대비 +15.3%)",
      "tier": "검증됨"
     },
     {
      "label": "외국인 20일 순매도 아님",
      "ok": true,
-     "value": "+30.0bp(시총대비)",
+     "value": "+55.9bp(시총대비)",
      "tier": "검증됨"
     },
     {
@@ -2326,15 +2740,15 @@
    ],
    "reason": "종합순위 10위 이내 ✗",
    "need": [
-    "순위 10위 이내 진입 (현재 14위)"
+    "순위 10위 이내 진입 (현재 18위)"
    ]
   },
   {
    "code": "009830",
    "name": "한화솔루션",
-   "date": "2026-12-02",
-   "rank": 15,
-   "price": 23200.0,
+   "date": "2026-12-03",
+   "rank": 19,
+   "price": 24600.0,
    "sector": "화학·에너지",
    "ref": {
     "items": [
@@ -2348,22 +2762,22 @@
      {
       "key": "hi52",
       "label": "52주 고가 대비",
-      "value": "42%",
+      "value": "45%",
       "good": false,
       "source": "George & Hwang 2004"
      },
      {
       "key": "rsi14",
       "label": "RSI(14)",
-      "value": "50",
+      "value": "54",
       "good": true,
       "source": "Wilder 1978"
      },
      {
       "key": "disp20",
       "label": "20일선 이격",
-      "value": "+4.6%",
-      "good": true,
+      "value": "+11.5%",
+      "good": false,
       "source": "position_lab"
      },
      {
@@ -2397,7 +2811,7 @@
      {
       "key": "sec_mom_rank",
       "label": "섹터 6개월 모멘텀",
-      "value": "상위 59%",
+      "value": "상위 54%",
       "good": false,
       "source": "Moskowitz & Grinblatt 1999"
      },
@@ -2409,8 +2823,8 @@
       "source": "—"
      }
     ],
-    "good": 5,
-    "bad": 5
+    "good": 4,
+    "bad": 6
    },
    "state": "관망",
    "action": "",
@@ -2418,148 +2832,31 @@
     {
      "label": "종합순위 10위 이내",
      "ok": false,
-     "value": "15위",
+     "value": "19위",
      "tier": "검증됨"
     },
     {
      "label": "시장 게이트 (급락장 바닥확인)",
      "ok": true,
-     "value": "급락장이지만 바닥 확인 (지수 20일 저점 대비 +11.5%)",
+     "value": "급락장이지만 바닥 확인 (지수 20일 저점 대비 +15.3%)",
      "tier": "검증됨"
     },
     {
      "label": "외국인 20일 순매도 아님",
      "ok": false,
-     "value": "-108.5bp(시총대비)",
-     "tier": "검증됨"
-    },
-    {
-     "label": "중대 악재 공시 없음",
-     "ok": true,
-     "value": "최근 14일 없음",
-     "tier": "안전장치"
-    }
-   ],
-   "reason": "종합순위 10위 이내 ✗ · 외국인 20일 순매도 아님 ✗",
-   "need": [
-    "순위 10위 이내 진입 (현재 15위)",
-    "외국인 20일 순매수 전환"
-   ]
-  },
-  {
-   "code": "071050",
-   "name": "한국금융지주",
-   "date": "2026-12-02",
-   "rank": 16,
-   "price": 156700.0,
-   "sector": "지주",
-   "ref": {
-    "items": [
-     {
-      "key": "trend_up",
-      "label": "추세정렬(50>200일선)",
-      "value": "아니오",
-      "good": false,
-      "source": "Faber 2007 · Minervini"
-     },
-     {
-      "key": "hi52",
-      "label": "52주 고가 대비",
-      "value": "54%",
-      "good": false,
-      "source": "George & Hwang 2004"
-     },
-     {
-      "key": "rsi14",
-      "label": "RSI(14)",
-      "value": "63",
-      "good": true,
-      "source": "Wilder 1978"
-     },
-     {
-      "key": "disp20",
-      "label": "20일선 이격",
-      "value": "+19.9%",
-      "good": false,
-      "source": "position_lab"
-     },
-     {
-      "key": "fscore",
-      "label": "F-score(7점)",
-      "value": "4/7",
-      "good": true,
-      "source": "Piotroski 2000"
-     },
-     {
-      "key": "sue",
-      "label": "이익 서프라이즈",
-      "value": "+0.45%p",
-      "good": true,
-      "source": "Bernard & Thomas 1989"
-     },
-     {
-      "key": "op_yoy",
-      "label": "영업이익 TTM 증가",
-      "value": "+125%",
-      "good": true,
-      "source": "—"
-     },
-     {
-      "key": "sec_value_rank",
-      "label": "섹터 내 가치 순위",
-      "value": "상위 10%",
-      "good": true,
-      "source": "Asness et al. 2000"
-     },
-     {
-      "key": "sec_mom_rank",
-      "label": "섹터 6개월 모멘텀",
-      "value": "상위 29%",
-      "good": true,
-      "source": "Moskowitz & Grinblatt 1999"
-     },
-     {
-      "key": "sec_earn",
-      "label": "섹터 이익 증가율(중앙값)",
-      "value": "+20%",
-      "good": true,
-      "source": "—"
-     }
-    ],
-    "good": 7,
-    "bad": 3
-   },
-   "state": "관망",
-   "action": "",
-   "checks": [
-    {
-     "label": "종합순위 10위 이내",
-     "ok": false,
-     "value": "16위",
-     "tier": "검증됨"
-    },
-    {
-     "label": "시장 게이트 (급락장 바닥확인)",
-     "ok": true,
-     "value": "급락장이지만 바닥 확인 (지수 20일 저점 대비 +11.5%)",
-     "tier": "검증됨"
-    },
-    {
-     "label": "외국인 20일 순매도 아님",
-     "ok": false,
-     "value": "-70.9bp(시총대비)",
+     "value": "-4.9bp(시총대비)",
      "tier": "검증됨"
     },
     {
      "label": "중대 악재 공시 없음",
      "ok": false,
-     "value": "[공시] 유상증자결정(자회사의 주요경영사항)",
+     "value": "한화솔루션 주가 24,250원…태양광 수익성과 유상증자 점검",
      "tier": "안전장치"
     }
    ],
    "reason": "종합순위 10위 이내 ✗ · 외국인 20일 순매도 아님 ✗ · 중대 악재 공시 없음 ✗",
    "need": [
-    "순위 10위 이내 진입 (현재 16위)",
+    "순위 10위 이내 진입 (현재 19위)",
     "외국인 20일 순매수 전환",
     "악재 공시 후 14일 경과"
    ]
@@ -2567,9 +2864,9 @@
   {
    "code": "001740",
    "name": "SK네트웍스",
-   "date": "2026-12-02",
-   "rank": 17,
-   "price": 5490.0,
+   "date": "2026-12-03",
+   "rank": 20,
+   "price": 5710.0,
    "sector": "소비·유통",
    "ref": {
     "items": [
@@ -2583,21 +2880,21 @@
      {
       "key": "hi52",
       "label": "52주 고가 대비",
-      "value": "38%",
+      "value": "40%",
       "good": false,
       "source": "George & Hwang 2004"
      },
      {
       "key": "rsi14",
       "label": "RSI(14)",
-      "value": "51",
+      "value": "56",
       "good": true,
       "source": "Wilder 1978"
      },
      {
       "key": "disp20",
       "label": "20일선 이격",
-      "value": "+3.1%",
+      "value": "+7.2%",
       "good": true,
       "source": "position_lab"
      },
@@ -2611,7 +2908,7 @@
      {
       "key": "sec_mom_rank",
       "label": "섹터 6개월 모멘텀",
-      "value": "상위 16%",
+      "value": "상위 19%",
       "good": true,
       "source": "Moskowitz & Grinblatt 1999"
      },
@@ -2632,224 +2929,19 @@
     {
      "label": "종합순위 10위 이내",
      "ok": false,
-     "value": "17위",
-     "tier": "검증됨"
-    },
-    {
-     "label": "시장 게이트 (급락장 바닥확인)",
-     "ok": true,
-     "value": "급락장이지만 바닥 확인 (지수 20일 저점 대비 +11.5%)",
-     "tier": "검증됨"
-    },
-    {
-     "label": "외국인 20일 순매도 아님",
-     "ok": true,
-     "value": "+105.4bp(시총대비)",
-     "tier": "검증됨"
-    },
-    {
-     "label": "중대 악재 공시 없음",
-     "ok": true,
-     "value": "최근 14일 없음",
-     "tier": "안전장치"
-    }
-   ],
-   "reason": "종합순위 10위 이내 ✗",
-   "need": [
-    "순위 10위 이내 진입 (현재 17위)"
-   ]
-  },
-  {
-   "code": "316140",
-   "name": "우리금융지주",
-   "date": "2026-12-02",
-   "rank": 19,
-   "price": 31400.0,
-   "sector": "지주",
-   "ref": {
-    "items": [
-     {
-      "key": "trend_up",
-      "label": "추세정렬(50>200일선)",
-      "value": "아니오",
-      "good": false,
-      "source": "Faber 2007 · Minervini"
-     },
-     {
-      "key": "hi52",
-      "label": "52주 고가 대비",
-      "value": "77%",
-      "good": false,
-      "source": "George & Hwang 2004"
-     },
-     {
-      "key": "rsi14",
-      "label": "RSI(14)",
-      "value": "49",
-      "good": true,
-      "source": "Wilder 1978"
-     },
-     {
-      "key": "disp20",
-      "label": "20일선 이격",
-      "value": "-0.7%",
-      "good": true,
-      "source": "position_lab"
-     },
-     {
-      "key": "fscore",
-      "label": "F-score(7점)",
-      "value": "3/7",
-      "good": false,
-      "source": "Piotroski 2000"
-     },
-     {
-      "key": "sue",
-      "label": "이익 서프라이즈",
-      "value": "+0.03%p",
-      "good": true,
-      "source": "Bernard & Thomas 1989"
-     },
-     {
-      "key": "op_yoy",
-      "label": "영업이익 TTM 증가",
-      "value": "-0%",
-      "good": false,
-      "source": "—"
-     },
-     {
-      "key": "sec_value_rank",
-      "label": "섹터 내 가치 순위",
-      "value": "상위 17%",
-      "good": true,
-      "source": "Asness et al. 2000"
-     },
-     {
-      "key": "sec_mom_rank",
-      "label": "섹터 6개월 모멘텀",
-      "value": "상위 29%",
-      "good": true,
-      "source": "Moskowitz & Grinblatt 1999"
-     },
-     {
-      "key": "sec_earn",
-      "label": "섹터 이익 증가율(중앙값)",
-      "value": "+20%",
-      "good": true,
-      "source": "—"
-     }
-    ],
-    "good": 6,
-    "bad": 4
-   },
-   "state": "관망",
-   "action": "",
-   "checks": [
-    {
-     "label": "종합순위 10위 이내",
-     "ok": false,
-     "value": "19위",
-     "tier": "검증됨"
-    },
-    {
-     "label": "시장 게이트 (급락장 바닥확인)",
-     "ok": true,
-     "value": "급락장이지만 바닥 확인 (지수 20일 저점 대비 +11.5%)",
-     "tier": "검증됨"
-    },
-    {
-     "label": "외국인 20일 순매도 아님",
-     "ok": false,
-     "value": "-47.1bp(시총대비)",
-     "tier": "검증됨"
-    },
-    {
-     "label": "중대 악재 공시 없음",
-     "ok": true,
-     "value": "최근 14일 없음",
-     "tier": "안전장치"
-    }
-   ],
-   "reason": "종합순위 10위 이내 ✗ · 외국인 20일 순매도 아님 ✗",
-   "need": [
-    "순위 10위 이내 진입 (현재 19위)",
-    "외국인 20일 순매수 전환"
-   ]
-  },
-  {
-   "code": "000500",
-   "name": "가온전선",
-   "date": "2026-12-02",
-   "rank": 20,
-   "price": 266500.0,
-   "sector": "기타",
-   "ref": {
-    "items": [
-     {
-      "key": "trend_up",
-      "label": "추세정렬(50>200일선)",
-      "value": "예",
-      "good": true,
-      "source": "Faber 2007 · Minervini"
-     },
-     {
-      "key": "hi52",
-      "label": "52주 고가 대비",
-      "value": "81%",
-      "good": false,
-      "source": "George & Hwang 2004"
-     },
-     {
-      "key": "rsi14",
-      "label": "RSI(14)",
-      "value": "60",
-      "good": true,
-      "source": "Wilder 1978"
-     },
-     {
-      "key": "disp20",
-      "label": "20일선 이격",
-      "value": "+23.6%",
-      "good": false,
-      "source": "position_lab"
-     },
-     {
-      "key": "sec_value_rank",
-      "label": "섹터 내 가치 순위",
-      "value": "상위 43%",
-      "good": true,
-      "source": "Asness et al. 2000"
-     },
-     {
-      "key": "sec_mom_rank",
-      "label": "섹터 6개월 모멘텀",
-      "value": "상위 9%",
-      "good": true,
-      "source": "Moskowitz & Grinblatt 1999"
-     }
-    ],
-    "good": 4,
-    "bad": 2
-   },
-   "state": "관망",
-   "action": "",
-   "checks": [
-    {
-     "label": "종합순위 10위 이내",
-     "ok": false,
      "value": "20위",
      "tier": "검증됨"
     },
     {
      "label": "시장 게이트 (급락장 바닥확인)",
      "ok": true,
-     "value": "급락장이지만 바닥 확인 (지수 20일 저점 대비 +11.5%)",
+     "value": "급락장이지만 바닥 확인 (지수 20일 저점 대비 +15.3%)",
      "tier": "검증됨"
     },
     {
      "label": "외국인 20일 순매도 아님",
      "ok": true,
-     "value": "+1.0bp(시총대비)",
+     "value": "+102.1bp(시총대비)",
      "tier": "검증됨"
     },
     {
@@ -2868,13 +2960,23 @@
  "orders": [
   {
    "side": "buy",
+   "code": "005930",
+   "name": "삼성전자",
+   "qty": 4,
+   "kind": "limit",
+   "price": 202000,
+   "ref_price": 200000.0,
+   "reason": "4위 · 모든 조건 통과 · 손절가 180,000원"
+  },
+  {
+   "side": "buy",
    "code": "402340",
    "name": "SK스퀘어",
    "qty": 1,
    "kind": "limit",
-   "price": 840000,
-   "ref_price": 832500.0,
-   "reason": "8위 · 모든 조건 통과 · 손절가 749,250원"
+   "price": 860000,
+   "ref_price": 852000.0,
+   "reason": "7위 · 모든 조건 통과 · 손절가 766,800원"
   },
   {
    "side": "buy",
@@ -2882,20 +2984,49 @@
    "name": "KCC",
    "qty": 2,
    "kind": "limit",
-   "price": 369500,
-   "ref_price": 366000.0,
-   "reason": "10위 · 모든 조건 통과 · 손절가 329,400원"
+   "price": 391500,
+   "ref_price": 388000.0,
+   "reason": "10위 · 모든 조건 통과 · 손절가 349,200원"
   }
  ],
- "fills": [],
+ "fills": [
+  {
+   "side": "buy",
+   "code": "402340",
+   "qty": 1,
+   "kind": "limit",
+   "limit": 840000,
+   "date": "2026-12-02",
+   "status": "미체결(지정가 초과)",
+   "fill": null
+  },
+  {
+   "side": "buy",
+   "code": "002380",
+   "qty": 2,
+   "kind": "limit",
+   "limit": 369500,
+   "date": "2026-12-02",
+   "status": "미체결(지정가 초과)",
+   "fill": null
+  }
+ ],
  "sent": [
+  {
+   "side": "buy",
+   "code": "005930",
+   "name": "삼성전자",
+   "qty": 4,
+   "ok": true,
+   "msg": "모의 주문 접수 (다음 거래일 종가 체결)"
+  },
   {
    "side": "buy",
    "code": "402340",
    "name": "SK스퀘어",
    "qty": 1,
-   "ok": false,
-   "msg": "중복 차단 (이미 전송됨)"
+   "ok": true,
+   "msg": "모의 주문 접수 (다음 거래일 종가 체결)"
   },
   {
    "side": "buy",
@@ -3018,6 +3149,10 @@
   {
    "date": "2026-12-02",
    "equity": 9554557
+  },
+  {
+   "date": "2026-12-03",
+   "equity": 9673252
   }
  ],
  "shadows": [
@@ -3030,8 +3165,8 @@
     "순위 가치 0.17 · 수익성 0.17 · 성장 0.17 · 수급 0.17 · 위험조정모멘텀 0.17 · 모멘텀 0.17"
    ],
    "start": "2026-10-29",
-   "equity": 9466310,
-   "ret": -0.0534,
+   "equity": 9499750,
+   "ret": -0.05,
    "cash": 5862150,
    "gate_open": true,
    "crash_gate": true,
@@ -3041,38 +3176,70 @@
      "name": "DB손해보험",
      "shares": 5,
      "avg": 162944,
-     "last": 162000.0
+     "last": 161000.0
     },
     {
      "code": "001450",
      "name": "현대해상",
      "shares": 26,
      "avg": 35403,
-     "last": 35600.0
+     "last": 36050.0
     },
     {
      "code": "003490",
      "name": "대한항공",
      "shares": 30,
      "avg": 30846,
-     "last": 30850.0
+     "last": 31050.0
     },
     {
      "code": "088350",
      "name": "한화생명",
      "shares": 244,
      "avg": 3871,
-     "last": 3865.0
+     "last": 3950.0
     }
    ],
    "orders": [
     {
      "side": "buy",
+     "code": "005930",
+     "name": "삼성전자",
+     "qty": 4,
+     "ref_price": 200000.0,
+     "reason": "2위 · 모든 조건 통과 · 손절가 180,000원"
+    },
+    {
+     "side": "buy",
      "code": "402340",
      "name": "SK스퀘어",
      "qty": 1,
-     "ref_price": 832500.0,
-     "reason": "5위 · 모든 조건 통과 · 손절가 749,250원"
+     "ref_price": 852000.0,
+     "reason": "4위 · 모든 조건 통과 · 손절가 766,800원"
+    },
+    {
+     "side": "buy",
+     "code": "007810",
+     "name": "코리아써키트",
+     "qty": 11,
+     "ref_price": 81700.0,
+     "reason": "7위 · 모든 조건 통과 · 손절가 73,530원"
+    },
+    {
+     "side": "buy",
+     "code": "009155",
+     "name": "삼성전기우",
+     "qty": 2,
+     "ref_price": 373500.0,
+     "reason": "9위 · 모든 조건 통과 · 손절가 336,150원"
+    },
+    {
+     "side": "buy",
+     "code": "000500",
+     "name": "가온전선",
+     "qty": 3,
+     "ref_price": 278000.0,
+     "reason": "10위 · 모든 조건 통과 · 손절가 250,200원"
     }
    ],
    "fills": [],
@@ -3083,24 +3250,24 @@
      "reason": "외국인 20일 순매도 아님 ✗"
     },
     {
-     "name": "삼성전자",
+     "name": "SK하이닉스",
      "rank": 3,
-     "reason": "외국인 20일 순매도 아님 ✗"
+     "reason": "외국인 20일 순매도 아님 ✗ · 중대 악재 공시 없음 ✗"
     },
     {
      "name": "GS",
-     "rank": 6,
-     "reason": "외국인 20일 순매도 아님 ✗"
-    },
-    {
-     "name": "미래에셋증권",
-     "rank": 7,
-     "reason": "외국인 20일 순매도 아님 ✗"
-    },
-    {
-     "name": "SK하이닉스",
      "rank": 8,
-     "reason": "외국인 20일 순매도 아님 ✗ · 중대 악재 공시 없음 ✗"
+     "reason": "외국인 20일 순매도 아님 ✗"
+    },
+    {
+     "name": "OCI홀딩스",
+     "rank": 12,
+     "reason": "종합순위 10위 이내 ✗"
+    },
+    {
+     "name": "팬오션",
+     "rank": 14,
+     "reason": "종합순위 10위 이내 ✗"
     }
    ],
    "curve": [
@@ -3203,6 +3370,10 @@
     {
      "date": "2026-12-02",
      "equity": 9466310
+    },
+    {
+     "date": "2026-12-03",
+     "equity": 9499750
     }
    ]
   },
@@ -3216,8 +3387,8 @@
     "급락장 게이트 켬→끔"
    ],
    "start": "2026-10-29",
-   "equity": 9474580,
-   "ret": -0.0525,
+   "equity": 9608015,
+   "ret": -0.0392,
    "cash": 1649295,
    "gate_open": true,
    "crash_gate": false,
@@ -3227,49 +3398,49 @@
      "name": "우리금융지주",
      "shares": 32,
      "avg": 30546,
-     "last": 31400.0
+     "last": 31650.0
     },
     {
      "code": "089860",
      "name": "롯데렌탈",
      "shares": 18,
      "avg": 51177,
-     "last": 58000.0
+     "last": 57800.0
     },
     {
      "code": "005830",
      "name": "DB손해보험",
      "shares": 5,
      "avg": 169254,
-     "last": 162000.0
+     "last": 161000.0
     },
     {
      "code": "088350",
      "name": "한화생명",
      "shares": 253,
      "avg": 3495,
-     "last": 3865.0
+     "last": 3950.0
     },
     {
      "code": "001450",
      "name": "현대해상",
      "shares": 27,
      "avg": 31748,
-     "last": 35600.0
+     "last": 36050.0
     },
     {
      "code": "120110",
      "name": "코오롱인더",
      "shares": 25,
      "avg": 33650,
-     "last": 35650.0
+     "last": 37150.0
     },
     {
      "code": "034730",
      "name": "SK",
      "shares": 1,
      "avg": 422633,
-     "last": 550000.0
+     "last": 562000.0
     },
     {
      "code": "028670",
@@ -3283,45 +3454,53 @@
      "name": "대우건설",
      "shares": 53,
      "avg": 9855,
-     "last": 11490.0
+     "last": 12450.0
     }
    ],
    "orders": [
     {
+     "side": "sell",
+     "code": "047040",
+     "name": "대우건설",
+     "qty": 17,
+     "ref_price": 12450.0,
+     "reason": "+26.3% 도달 — 보유의 33% 익절, 나머지는 트레일 -5%로 유지"
+    },
+    {
      "side": "buy",
-     "code": "402340",
-     "name": "SK스퀘어",
-     "qty": 1,
-     "ref_price": 832500.0,
-     "reason": "4위 · 모든 조건 통과 · 손절가 749,250원"
+     "code": "005930",
+     "name": "삼성전자",
+     "qty": 4,
+     "ref_price": 200000.0,
+     "reason": "2위 · 모든 조건 통과 · 손절가 180,000원"
     }
    ],
    "fills": [],
    "watch": [
     {
-     "name": "삼성전자",
-     "rank": 5,
-     "reason": "외국인 20일 순매도 아님 ✗"
-    },
-    {
-     "name": "GS",
-     "rank": 6,
-     "reason": "외국인 20일 순매도 아님 ✗"
-    },
-    {
-     "name": "대한항공",
-     "rank": 7,
+     "name": "코리아써키트",
+     "rank": 4,
      "reason": "빈 자리 ✗"
     },
     {
-     "name": "미래에셋증권",
+     "name": "SK스퀘어",
+     "rank": 6,
+     "reason": "빈 자리 ✗"
+    },
+    {
+     "name": "SK하이닉스",
+     "rank": 7,
+     "reason": "외국인 20일 순매도 아님 ✗ · 중대 악재 공시 없음 ✗"
+    },
+    {
+     "name": "GS",
      "rank": 8,
      "reason": "외국인 20일 순매도 아님 ✗"
     },
     {
-     "name": "SK하이닉스",
-     "rank": 10,
-     "reason": "외국인 20일 순매도 아님 ✗ · 중대 악재 공시 없음 ✗"
+     "name": "삼성전기우",
+     "rank": 9,
+     "reason": "빈 자리 ✗"
     }
    ],
    "curve": [
@@ -3424,6 +3603,10 @@
     {
      "date": "2026-12-02",
      "equity": 9474580
+    },
+    {
+     "date": "2026-12-03",
+     "equity": 9608015
     }
    ]
   },
@@ -3438,8 +3621,8 @@
     "급락장 게이트 켬→끔"
    ],
    "start": "2026-10-29",
-   "equity": 9297387,
-   "ret": -0.0703,
+   "equity": 9350222,
+   "ret": -0.065,
    "cash": 2294782,
    "gate_open": true,
    "crash_gate": false,
@@ -3449,42 +3632,42 @@
      "name": "롯데렌탈",
      "shares": 18,
      "avg": 51177,
-     "last": 58000.0
+     "last": 57800.0
     },
     {
      "code": "005830",
      "name": "DB손해보험",
      "shares": 5,
      "avg": 169254,
-     "last": 162000.0
+     "last": 161000.0
     },
     {
      "code": "001450",
      "name": "현대해상",
      "shares": 27,
      "avg": 31748,
-     "last": 35600.0
+     "last": 36050.0
     },
     {
      "code": "088350",
      "name": "한화생명",
      "shares": 255,
      "avg": 3365,
-     "last": 3865.0
+     "last": 3950.0
     },
     {
      "code": "005440",
      "name": "현대지에프홀딩스",
      "shares": 77,
      "avg": 11047,
-     "last": 10530.0
+     "last": 10660.0
     },
     {
      "code": "034730",
      "name": "SK",
      "shares": 1,
      "avg": 422633,
-     "last": 550000.0
+     "last": 562000.0
     },
     {
      "code": "028670",
@@ -3498,53 +3681,53 @@
      "name": "대한항공",
      "shares": 28,
      "avg": 30846,
-     "last": 30850.0
+     "last": 31050.0
     }
    ],
    "orders": [
     {
      "side": "buy",
-     "code": "402340",
-     "name": "SK스퀘어",
-     "qty": 1,
-     "ref_price": 832500.0,
-     "reason": "3위 · 모든 조건 통과 · 손절가 749,250원"
+     "code": "005930",
+     "name": "삼성전자",
+     "qty": 4,
+     "ref_price": 200000.0,
+     "reason": "2위 · 모든 조건 통과 · 손절가 180,000원"
     },
     {
      "side": "buy",
-     "code": "000500",
-     "name": "가온전선",
-     "qty": 3,
-     "ref_price": 266500.0,
-     "reason": "10위 · 모든 조건 통과 · 손절가 239,850원"
+     "code": "402340",
+     "name": "SK스퀘어",
+     "qty": 1,
+     "ref_price": 852000.0,
+     "reason": "4위 · 모든 조건 통과 · 손절가 766,800원"
     }
    ],
    "fills": [],
    "watch": [
     {
-     "name": "삼성전자",
-     "rank": 2,
-     "reason": "외국인 20일 순매도 아님 ✗"
-    },
-    {
      "name": "SK하이닉스",
-     "rank": 6,
+     "rank": 3,
      "reason": "외국인 20일 순매도 아님 ✗ · 중대 악재 공시 없음 ✗"
     },
     {
+     "name": "코리아써키트",
+     "rank": 5,
+     "reason": "빈 자리 ✗"
+    },
+    {
      "name": "GS",
-     "rank": 7,
+     "rank": 8,
      "reason": "외국인 20일 순매도 아님 ✗"
     },
     {
-     "name": "미래에셋증권",
+     "name": "삼성전기우",
      "rank": 9,
-     "reason": "외국인 20일 순매도 아님 ✗"
+     "reason": "빈 자리 ✗"
     },
     {
-     "name": "미래에셋생명",
-     "rank": 13,
-     "reason": "종합순위 10위 이내 ✗ · 중대 악재 공시 없음 ✗"
+     "name": "가온전선",
+     "rank": 10,
+     "reason": "빈 자리 ✗"
     }
    ],
    "curve": [
@@ -3647,6 +3830,10 @@
     {
      "date": "2026-12-02",
      "equity": 9297387
+    },
+    {
+     "date": "2026-12-03",
+     "equity": 9350222
     }
    ]
   },
@@ -3660,8 +3847,8 @@
     "급락장 게이트 켬→끔"
    ],
    "start": "2026-10-29",
-   "equity": 9525617,
-   "ret": -0.0474,
+   "equity": 9599677,
+   "ret": -0.04,
    "cash": 1557017,
    "gate_open": true,
    "crash_gate": false,
@@ -3671,35 +3858,35 @@
      "name": "롯데렌탈",
      "shares": 18,
      "avg": 51177,
-     "last": 58000.0
+     "last": 57800.0
     },
     {
      "code": "005830",
      "name": "DB손해보험",
      "shares": 5,
      "avg": 169254,
-     "last": 162000.0
+     "last": 161000.0
     },
     {
      "code": "003490",
      "name": "대한항공",
      "shares": 28,
      "avg": 31347,
-     "last": 30850.0
+     "last": 31050.0
     },
     {
      "code": "001450",
      "name": "현대해상",
      "shares": 26,
      "avg": 31748,
-     "last": 35600.0
+     "last": 36050.0
     },
     {
      "code": "005440",
      "name": "현대지에프홀딩스",
      "shares": 77,
      "avg": 11047,
-     "last": 10530.0
+     "last": 10660.0
     },
     {
      "code": "028670",
@@ -3713,52 +3900,52 @@
      "name": "SK",
      "shares": 1,
      "avg": 422633,
-     "last": 550000.0
+     "last": 562000.0
     },
     {
      "code": "088350",
      "name": "한화생명",
      "shares": 510,
      "avg": 3435,
-     "last": 3865.0
+     "last": 3950.0
     }
    ],
    "orders": [
     {
      "side": "buy",
-     "code": "402340",
-     "name": "SK스퀘어",
-     "qty": 1,
-     "ref_price": 832500.0,
-     "reason": "3위 · 모든 조건 통과 · 손절가 749,250원"
+     "code": "005930",
+     "name": "삼성전자",
+     "qty": 4,
+     "ref_price": 200000.0,
+     "reason": "2위 · 모든 조건 통과 · 손절가 180,000원"
     }
    ],
    "fills": [],
    "watch": [
     {
-     "name": "삼성전자",
-     "rank": 2,
-     "reason": "외국인 20일 순매도 아님 ✗"
+     "name": "SK스퀘어",
+     "rank": 4,
+     "reason": "매수 조건은 통과했으나 예산 부족 (슬롯 959,968원 · 남은 한도 557,023원 · 1주 860,000원)"
     },
     {
      "name": "SK하이닉스",
-     "rank": 6,
+     "rank": 3,
      "reason": "외국인 20일 순매도 아님 ✗ · 중대 악재 공시 없음 ✗"
     },
     {
-     "name": "GS",
+     "name": "코리아써키트",
      "rank": 7,
-     "reason": "외국인 20일 순매도 아님 ✗"
+     "reason": "빈 자리 ✗"
     },
     {
-     "name": "미래에셋증권",
+     "name": "GS",
      "rank": 8,
      "reason": "외국인 20일 순매도 아님 ✗"
     },
     {
-     "name": "가온전선",
-     "rank": 11,
-     "reason": "종합순위 10위 이내 ✗"
+     "name": "삼성전기",
+     "rank": 9,
+     "reason": "빈 자리 ✗"
     }
    ],
    "curve": [
@@ -3861,6 +4048,10 @@
     {
      "date": "2026-12-02",
      "equity": 9525617
+    },
+    {
+     "date": "2026-12-03",
+     "equity": 9599677
     }
    ]
   }

@@ -37,35 +37,19 @@
  "pending": [
   {
    "side": "buy",
-   "code": "402340",
-   "qty": 1,
+   "code": "005930",
+   "qty": 4,
    "kind": "limit",
-   "limit": 840000,
-   "date": "2026-12-02"
-  },
-  {
-   "side": "buy",
-   "code": "000500",
-   "qty": 3,
-   "kind": "limit",
-   "limit": 269000,
-   "date": "2026-12-02"
+   "limit": 202000,
+   "date": "2026-12-03"
   },
   {
    "side": "buy",
    "code": "402340",
    "qty": 1,
    "kind": "limit",
-   "limit": 840000,
-   "date": "2026-12-02"
-  },
-  {
-   "side": "buy",
-   "code": "000500",
-   "qty": 3,
-   "kind": "limit",
-   "limit": 269000,
-   "date": "2026-12-02"
+   "limit": 860000,
+   "date": "2026-12-03"
   }
  ],
  "fills": [
@@ -766,6 +750,46 @@
    "date": "2026-12-01",
    "status": "미체결(지정가 초과)",
    "fill": null
+  },
+  {
+   "side": "buy",
+   "code": "402340",
+   "qty": 1,
+   "kind": "limit",
+   "limit": 840000,
+   "date": "2026-12-02",
+   "status": "미체결(지정가 초과)",
+   "fill": null
+  },
+  {
+   "side": "buy",
+   "code": "000500",
+   "qty": 3,
+   "kind": "limit",
+   "limit": 269000,
+   "date": "2026-12-02",
+   "status": "미체결(지정가 초과)",
+   "fill": null
+  },
+  {
+   "side": "buy",
+   "code": "402340",
+   "qty": 1,
+   "kind": "limit",
+   "limit": 840000,
+   "date": "2026-12-02",
+   "status": "미체결(지정가 초과)",
+   "fill": null
+  },
+  {
+   "side": "buy",
+   "code": "000500",
+   "qty": 3,
+   "kind": "limit",
+   "limit": 269000,
+   "date": "2026-12-02",
+   "status": "미체결(지정가 초과)",
+   "fill": null
   }
  ],
  "start": "2026-10-29",
@@ -869,6 +893,10 @@
   {
    "date": "2026-12-02",
    "equity": 9297387
+  },
+  {
+   "date": "2026-12-03",
+   "equity": 9350222
   }
  ]
 }

@@ -27,3 +27,4 @@ date,broker,equity,cash,n_positions,regime,gate_open
 2026-11-30,paper,9557092,8743592,1,급락장,True
 2026-12-01,paper,9552843,6907743,3,급락장,True
 2026-12-02,paper,9554557,5048002,5,급락장,True
+2026-12-03,paper,9673252,5048002,5,급락장,True
