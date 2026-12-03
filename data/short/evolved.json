@@ -26,9 +26,9 @@
     "fit": 0.5745
    },
    "forward": {
-    "days": 27,
-    "ret": -0.042,
-    "sharpe": -1.4
+    "days": 28,
+    "ret": -0.0246,
+    "sharpe": -0.72
    },
    "eligible": false
   },
@@ -58,9 +58,9 @@
     "fit": 0.3114
    },
    "forward": {
-    "days": 24,
-    "ret": -0.1389,
-    "sharpe": -4.652
+    "days": 25,
+    "ret": -0.1269,
+    "sharpe": -4.042
    },
    "eligible": false
   },
@@ -90,9 +90,9 @@
     "fit": 0.3112
    },
    "forward": {
-    "days": 23,
-    "ret": -0.0555,
-    "sharpe": -2.029
+    "days": 24,
+    "ret": -0.0379,
+    "sharpe": -1.257
    },
    "eligible": false
   },
@@ -123,9 +123,9 @@
     "fit": 0.311
    },
    "forward": {
-    "days": 22,
-    "ret": -0.0851,
-    "sharpe": -3.433
+    "days": 23,
+    "ret": -0.0832,
+    "sharpe": -3.265
    },
    "eligible": false
   }
