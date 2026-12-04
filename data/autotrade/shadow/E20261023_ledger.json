@@ -57,7 +57,12 @@
  },
  "047040": {
   "entry_date": "2026-11-26",
+  "partial_done": true,
+  "last_shares": 36
+ },
+ "005930": {
+  "entry_date": "2026-12-04",
   "partial_done": false,
-  "last_shares": 53
+  "last_shares": 4
  }
 }
