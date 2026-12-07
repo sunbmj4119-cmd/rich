@@ -42,7 +42,24 @@
    "avg": 803203.0
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "side": "sell",
+   "code": "003490",
+   "qty": 28,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-07"
+  },
+  {
+   "side": "buy",
+   "code": "000500",
+   "qty": 3,
+   "kind": "limit",
+   "limit": 267000,
+   "date": "2026-12-07"
+  }
+ ],
  "fills": [
   {
    "side": "buy",
@@ -914,6 +931,10 @@
   {
    "date": "2026-12-04",
    "equity": 9309023
+  },
+  {
+   "date": "2026-12-07",
+   "equity": 9572263
   }
  ]
 }
