@@ -50,6 +50,22 @@
    "kind": "market",
    "limit": null,
    "date": "2026-12-08"
+  },
+  {
+   "side": "sell",
+   "code": "089860",
+   "qty": 18,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-08"
+  },
+  {
+   "side": "buy",
+   "code": "007810",
+   "qty": 13,
+   "kind": "limit",
+   "limit": 69300,
+   "date": "2026-12-08"
   }
  ],
  "fills": [

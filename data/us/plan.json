@@ -1,23 +1,8 @@
 {
- "made": "2026-12-07",
+ "made": "2026-12-08",
  "model": "S:MOM:10:BAND:none",
- "orders": [
-  {
-   "side": "sell",
-   "code": "EMR",
-   "qty": 4.2104,
-   "est_price": 163.09,
-   "sleeve": "us"
-  },
-  {
-   "side": "buy",
-   "code": "LLY",
-   "usd": 725.63,
-   "est_price": 1428.54,
-   "sleeve": "us"
-  }
- ],
- "equity_usd": 7256.34,
+ "orders": [],
+ "equity_usd": 7239.94,
  "target": [
   "AMGN",
   "BRK-B",
@@ -37,19 +22,19 @@
   ],
   "sleeves": {
    "us": {
-    "days": 27,
+    "days": 28,
     "sr_star": 0.522,
     "vol_star": 0.1848,
     "review": false,
     "action": "ACTIVE",
     "size": 1.0,
     "why": [
-     "정상 — 감쇠 누적 11% (100% 면 경보) · 낙폭 -6.0% (경고선 -10.8%)"
+     "정상 — 감쇠 누적 12% (100% 면 경보) · 낙폭 -6.0% (경고선 -11.1%)"
     ],
     "cusum": {
-     "S": 0.1227,
+     "S": 0.1296,
      "h": 1.0859,
-     "level": 0.113,
+     "level": 0.119,
      "alarms": 0,
      "last_alarm_idx": null,
      "detect_days_if_zero": 830,
@@ -57,11 +42,11 @@
     },
     "dd": {
      "now": -0.0605,
-     "p95": -0.1078,
-     "p99": -0.1434
+     "p95": -0.1107,
+     "p99": -0.1438
     },
     "expect": {
-     "sr_bt": 1.045,
+     "sr_bt": 1.044,
      "vol": 0.1848,
      "src": "미국 추세 상위 10 2016~",
      "sr_star": 0.522
@@ -69,8 +54,8 @@
    }
   },
   "log": [],
-  "orders_before": 2,
-  "orders_after": 2,
+  "orders_before": 0,
+  "orders_after": 0,
   "limits": {
    "decay_action": "alert",
    "drawdown_action": "alert",
