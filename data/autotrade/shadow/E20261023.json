@@ -42,7 +42,24 @@
    "avg": 768150.5
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "side": "sell",
+   "code": "089860",
+   "qty": 18,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-08"
+  },
+  {
+   "side": "buy",
+   "code": "000500",
+   "qty": 3,
+   "kind": "limit",
+   "limit": 261500,
+   "date": "2026-12-08"
+  }
+ ],
  "fills": [
   {
    "side": "buy",
