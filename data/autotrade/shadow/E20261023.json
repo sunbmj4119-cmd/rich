@@ -1,13 +1,9 @@
 {
- "cash": 735588.9725000006,
+ "cash": 1000742.6225000005,
  "positions": {
   "316140": {
    "shares": 32,
    "avg": 30545.75
-  },
-  "089860": {
-   "shares": 18,
-   "avg": 51176.65
   },
   "005830": {
    "shares": 5,
@@ -40,42 +36,13 @@
   "402340": {
    "shares": 1,
    "avg": 768150.5
+  },
+  "000500": {
+   "shares": 3,
+   "avg": 260890.75
   }
  },
- "pending": [
-  {
-   "side": "sell",
-   "code": "089860",
-   "qty": 18,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-08"
-  },
-  {
-   "side": "buy",
-   "code": "000500",
-   "qty": 3,
-   "kind": "limit",
-   "limit": 261500,
-   "date": "2026-12-08"
-  },
-  {
-   "side": "sell",
-   "code": "089860",
-   "qty": 18,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-08"
-  },
-  {
-   "side": "buy",
-   "code": "007810",
-   "qty": 13,
-   "kind": "limit",
-   "limit": 69300,
-   "date": "2026-12-08"
-  }
- ],
+ "pending": [],
  "fills": [
   {
    "side": "buy",
@@ -831,6 +798,49 @@
    "status": "체결",
    "fill": 767000.0,
    "fill_date": "2026-12-07"
+  },
+  {
+   "side": "sell",
+   "code": "089860",
+   "qty": 18,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-08",
+   "status": "체결",
+   "fill": 58300.0,
+   "fill_date": "2026-12-09",
+   "pnl": 126646.20000000003
+  },
+  {
+   "side": "buy",
+   "code": "000500",
+   "qty": 3,
+   "kind": "limit",
+   "limit": 261500,
+   "date": "2026-12-08",
+   "status": "체결",
+   "fill": 260500.0,
+   "fill_date": "2026-12-09"
+  },
+  {
+   "side": "sell",
+   "code": "089860",
+   "qty": 18,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-08",
+   "status": "보유없음",
+   "fill": null
+  },
+  {
+   "side": "buy",
+   "code": "007810",
+   "qty": 13,
+   "kind": "limit",
+   "limit": 69300,
+   "date": "2026-12-08",
+   "status": "미체결(지정가 초과)",
+   "fill": null
   }
  ],
  "start": "2026-10-29",
@@ -950,6 +960,10 @@
   {
    "date": "2026-12-08",
    "equity": 9695614
+  },
+  {
+   "date": "2026-12-09",
+   "equity": 9795163
   }
  ]
 }

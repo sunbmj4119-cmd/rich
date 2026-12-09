@@ -1,10 +1,6 @@
 {
- "cash": 411433.52999999974,
+ "cash": 587954.4299999997,
  "positions": {
-  "089860": {
-   "shares": 18,
-   "avg": 51176.65
-  },
   "005830": {
    "shares": 5,
    "avg": 169253.5
@@ -40,34 +36,13 @@
   "000500": {
    "shares": 2,
    "avg": 259388.50000000003
+  },
+  "068270": {
+   "shares": 4,
+   "avg": 217826.25
   }
  },
- "pending": [
-  {
-   "side": "sell",
-   "code": "089860",
-   "qty": 18,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-08"
-  },
-  {
-   "side": "sell",
-   "code": "089860",
-   "qty": 18,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-08"
-  },
-  {
-   "side": "buy",
-   "code": "068270",
-   "qty": 4,
-   "kind": "limit",
-   "limit": 218500,
-   "date": "2026-12-08"
-  }
- ],
+ "pending": [],
  "fills": [
   {
    "side": "buy",
@@ -786,6 +761,39 @@
    "status": "체결",
    "fill": 259000.0,
    "fill_date": "2026-12-08"
+  },
+  {
+   "side": "sell",
+   "code": "089860",
+   "qty": 18,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-08",
+   "status": "체결",
+   "fill": 58300.0,
+   "fill_date": "2026-12-09",
+   "pnl": 126646.20000000003
+  },
+  {
+   "side": "sell",
+   "code": "089860",
+   "qty": 18,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-08",
+   "status": "보유없음",
+   "fill": null
+  },
+  {
+   "side": "buy",
+   "code": "068270",
+   "qty": 4,
+   "kind": "limit",
+   "limit": 218500,
+   "date": "2026-12-08",
+   "status": "체결",
+   "fill": 217500.0,
+   "fill_date": "2026-12-09"
   }
  ],
  "start": "2026-10-29",
@@ -905,6 +913,10 @@
   {
    "date": "2026-12-08",
    "equity": 9800834
+  },
+  {
+   "date": "2026-12-09",
+   "equity": 9954094
   }
  ]
 }

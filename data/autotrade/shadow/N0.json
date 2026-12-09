@@ -38,7 +38,16 @@
    "avg": 11727.565
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "side": "sell",
+   "code": "009155",
+   "qty": 2,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-09"
+  }
+ ],
  "fills": [
   {
    "side": "buy",
@@ -548,6 +557,10 @@
   {
    "date": "2026-12-08",
    "equity": 9421151
+  },
+  {
+   "date": "2026-12-09",
+   "equity": 9464791
   }
  ]
 }
