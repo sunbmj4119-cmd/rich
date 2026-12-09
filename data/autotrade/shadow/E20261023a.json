@@ -38,7 +38,16 @@
    "avg": 259388.5
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "side": "buy",
+   "code": "006360",
+   "qty": 29,
+   "kind": "limit",
+   "limit": 32500,
+   "date": "2026-12-09"
+  }
+ ],
  "fills": [
   {
    "side": "buy",

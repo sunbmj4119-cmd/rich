@@ -46,6 +46,30 @@
    "kind": "market",
    "limit": null,
    "date": "2026-12-09"
+  },
+  {
+   "side": "sell",
+   "code": "009155",
+   "qty": 2,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-09"
+  },
+  {
+   "side": "buy",
+   "code": "006360",
+   "qty": 29,
+   "kind": "limit",
+   "limit": 32500,
+   "date": "2026-12-09"
+  },
+  {
+   "side": "buy",
+   "code": "180640",
+   "qty": 4,
+   "kind": "limit",
+   "limit": 197800,
+   "date": "2026-12-09"
   }
  ],
  "fills": [
