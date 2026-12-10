@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-10",
- "generated": "2026-12-10T10:17:59+09:00",
+ "generated": "2026-12-10T13:23:52+09:00",
  "broker": "paper",
  "live": false,
  "approval": "auto",
@@ -630,7 +630,7 @@
   "flow_gap": 0,
   "collect_problem": "수급 자료가 2026-12-09에서 멈춤",
   "collect_fix": "다음 실행 때 빠진 날짜를 저절로 다시 받습니다. 이틀 넘게 계속되면 확인이 필요합니다.",
-  "collect_time": "2026-12-10 01:15",
+  "collect_time": "2026-12-10 04:20",
   "account_halt": null,
   "recent_exits": {
    "034730": 2177,
@@ -644,7 +644,7 @@
  "issues": [],
  "equity": 10102244.692499999,
  "cash": 2722919.692499998,
- "drawdown": 0.0,
+ "drawdown": -3.043877883079915e-08,
  "counts": {
   "매수": 0,
   "유지": 8,
@@ -2177,7 +2177,7 @@
     {
      "label": "외국인 20일 순매도 아님",
      "ok": true,
-     "value": "+53.5bp(시총대비)",
+     "value": "+53.8bp(시총대비)",
      "tier": "검증됨"
     },
     {
@@ -3232,22 +3232,7 @@
     }
    ],
    "orders": [],
-   "fills": [
-    {
-     "side": "sell",
-     "code": "009155",
-     "qty": 2,
-     "fill": 346000.0,
-     "status": "체결"
-    },
-    {
-     "side": "buy",
-     "code": "006360",
-     "qty": 29,
-     "fill": 31950.0,
-     "status": "체결"
-    }
-   ],
+   "fills": [],
    "watch": [
     {
      "name": "SK",
@@ -3734,15 +3719,7 @@
     }
    ],
    "orders": [],
-   "fills": [
-    {
-     "side": "buy",
-     "code": "006360",
-     "qty": 29,
-     "fill": 31950.0,
-     "status": "체결"
-    }
-   ],
+   "fills": [],
    "watch": [
     {
      "name": "SK하이닉스",

@@ -50,6 +50,14 @@
    "kind": "market",
    "limit": null,
    "date": "2026-12-10"
+  },
+  {
+   "side": "sell",
+   "code": "028670",
+   "qty": 61,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-10"
   }
  ],
  "fills": [
