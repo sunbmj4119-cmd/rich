@@ -1,5 +1,5 @@
 {
- "cash": 2015231.0099999984,
+ "cash": 1778253.1849999982,
  "positions": {
   "005830": {
    "shares": 5,
@@ -25,10 +25,6 @@
    "shares": 11,
    "avg": 73510.1
   },
-  "009155": {
-   "shares": 2,
-   "avg": 354030.25
-  },
   "000500": {
    "shares": 3,
    "avg": 258887.75
@@ -36,42 +32,13 @@
   "047040": {
    "shares": 80,
    "avg": 11727.565
+  },
+  "006360": {
+   "shares": 29,
+   "avg": 31997.925000000003
   }
  },
- "pending": [
-  {
-   "side": "sell",
-   "code": "009155",
-   "qty": 2,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-09"
-  },
-  {
-   "side": "sell",
-   "code": "009155",
-   "qty": 2,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-09"
-  },
-  {
-   "side": "buy",
-   "code": "006360",
-   "qty": 29,
-   "kind": "limit",
-   "limit": 32500,
-   "date": "2026-12-09"
-  },
-  {
-   "side": "buy",
-   "code": "180640",
-   "qty": 4,
-   "kind": "limit",
-   "limit": 197800,
-   "date": "2026-12-09"
-  }
- ],
+ "pending": [],
  "fills": [
   {
    "side": "buy",
@@ -462,6 +429,49 @@
    "fill": 31800.0,
    "fill_date": "2026-12-08",
    "pnl": 27183.000000000065
+  },
+  {
+   "side": "sell",
+   "code": "009155",
+   "qty": 2,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-09",
+   "status": "체결",
+   "fill": 346000.0,
+   "fill_date": "2026-12-10",
+   "pnl": -17098.5
+  },
+  {
+   "side": "sell",
+   "code": "009155",
+   "qty": 2,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-09",
+   "status": "보유없음",
+   "fill": null
+  },
+  {
+   "side": "buy",
+   "code": "006360",
+   "qty": 29,
+   "kind": "limit",
+   "limit": 32500,
+   "date": "2026-12-09",
+   "status": "체결",
+   "fill": 31950.0,
+   "fill_date": "2026-12-10"
+  },
+  {
+   "side": "buy",
+   "code": "180640",
+   "qty": 4,
+   "kind": "limit",
+   "limit": 197800,
+   "date": "2026-12-09",
+   "status": "미체결(지정가 초과)",
+   "fill": null
   }
  ],
  "start": "2026-10-29",
@@ -585,6 +595,10 @@
   {
    "date": "2026-12-09",
    "equity": 9464791
+  },
+  {
+   "date": "2026-12-10",
+   "equity": 9676403
   }
  ]
 }

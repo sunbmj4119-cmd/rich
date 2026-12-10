@@ -42,7 +42,16 @@
    "avg": 217826.25
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "side": "sell",
+   "code": "028670",
+   "qty": 61,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-10"
+  }
+ ],
  "fills": [
   {
    "side": "buy",
@@ -917,6 +926,10 @@
   {
    "date": "2026-12-09",
    "equity": 9954094
+  },
+  {
+   "date": "2026-12-10",
+   "equity": 10117394
   }
  ]
 }
