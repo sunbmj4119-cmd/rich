@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-11",
- "generated": "2026-12-11T13:01:57+09:00",
+ "generated": "2026-12-11T15:51:25+09:00",
  "broker": "paper",
  "live": false,
  "approval": "auto",
@@ -668,7 +668,7 @@
   "flow_gap": 0,
   "collect_problem": "수급 자료가 2026-12-10에서 멈춤",
   "collect_fix": "다음 실행 때 빠진 날짜를 저절로 다시 받습니다. 이틀 넘게 계속되면 확인이 필요합니다.",
-  "collect_time": "2026-12-11 03:58",
+  "collect_time": "2026-12-11 06:44",
   "account_halt": null,
   "recent_exits": {
    "034730": 2177,
@@ -2101,7 +2101,7 @@
     {
      "label": "외국인 20일 순매도 아님",
      "ok": false,
-     "value": "-82.1bp(시총대비)",
+     "value": "-81.7bp(시총대비)",
      "tier": "검증됨"
     },
     {
@@ -2334,7 +2334,7 @@
     {
      "label": "외국인 20일 순매도 아님",
      "ok": true,
-     "value": "+60.9bp(시총대비)",
+     "value": "+60.8bp(시총대비)",
      "tier": "검증됨"
     },
     {
