@@ -1,10 +1,31 @@
 {
- "date": "2026-12-10",
- "created": "2026-12-10T13:23:51+09:00",
+ "date": "2026-12-11",
+ "created": "2026-12-11T11:14:40+09:00",
  "broker": "paper",
- "equity": 10102244.692499999,
+ "equity": 9825784.692499999,
  "cash": 2722919.692499998,
- "orders": [],
+ "orders": [
+  {
+   "side": "sell",
+   "code": "402340",
+   "name": "SK스퀘어",
+   "qty": 1,
+   "kind": "market",
+   "price": null,
+   "ref_price": 690000.0,
+   "reason": "손절 -14.1% (기준 -10%)"
+  },
+  {
+   "side": "sell",
+   "code": "002380",
+   "name": "KCC",
+   "qty": 2,
+   "kind": "market",
+   "price": null,
+   "ref_price": 435500.0,
+   "reason": "트레일 고점대비 -5.1% (폭 -5%, 고점수익 +21%)"
+  }
+ ],
  "dropped": 0,
  "issues": [],
  "approval": "auto",

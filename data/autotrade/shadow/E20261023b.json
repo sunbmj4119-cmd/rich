@@ -1,5 +1,5 @@
 {
- "cash": 587954.4299999997,
+ "cash": 1262820.6099999999,
  "positions": {
   "005830": {
    "shares": 5,
@@ -14,7 +14,7 @@
    "avg": 11046.545000000002
   },
   "028670": {
-   "shares": 186,
+   "shares": 64,
    "avg": 4656.975
   },
   "034730": {
@@ -45,19 +45,51 @@
  "pending": [
   {
    "side": "sell",
-   "code": "028670",
-   "qty": 61,
+   "code": "034730",
+   "qty": 1,
    "kind": "market",
    "limit": null,
-   "date": "2026-12-10"
+   "date": "2026-12-11"
+  },
+  {
+   "side": "sell",
+   "code": "402340",
+   "qty": 1,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11"
+  },
+  {
+   "side": "sell",
+   "code": "000500",
+   "qty": 2,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11"
+  },
+  {
+   "side": "sell",
+   "code": "005440",
+   "qty": 77,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11"
   },
   {
    "side": "sell",
    "code": "028670",
-   "qty": 61,
+   "qty": 64,
    "kind": "market",
    "limit": null,
-   "date": "2026-12-10"
+   "date": "2026-12-11"
+  },
+  {
+   "side": "buy",
+   "code": "192820",
+   "qty": 2,
+   "kind": "limit",
+   "limit": 340000,
+   "date": "2026-12-11"
   }
  ],
  "fills": [
@@ -811,6 +843,30 @@
    "status": "체결",
    "fill": 217500.0,
    "fill_date": "2026-12-09"
+  },
+  {
+   "side": "sell",
+   "code": "028670",
+   "qty": 61,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-10",
+   "status": "체결",
+   "fill": 5540.0,
+   "fill_date": "2026-12-11",
+   "pnl": 53357.615000000005
+  },
+  {
+   "side": "sell",
+   "code": "028670",
+   "qty": 61,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-10",
+   "status": "체결",
+   "fill": 5540.0,
+   "fill_date": "2026-12-11",
+   "pnl": 53357.615000000005
   }
  ],
  "start": "2026-10-29",
@@ -938,6 +994,10 @@
   {
    "date": "2026-12-10",
    "equity": 10117394
+  },
+  {
+   "date": "2026-12-11",
+   "equity": 9653491
   }
  ]
 }
