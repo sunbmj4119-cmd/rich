@@ -54,6 +54,22 @@
    "kind": "market",
    "limit": null,
    "date": "2026-12-11"
+  },
+  {
+   "side": "sell",
+   "code": "402340",
+   "qty": 1,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11"
+  },
+  {
+   "side": "sell",
+   "code": "000500",
+   "qty": 3,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11"
   }
  ],
  "fills": [

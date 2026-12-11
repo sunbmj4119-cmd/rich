@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-11",
- "generated": "2026-12-11T11:14:41+09:00",
+ "generated": "2026-12-11T13:01:57+09:00",
  "broker": "paper",
  "live": false,
  "approval": "auto",
@@ -668,7 +668,7 @@
   "flow_gap": 0,
   "collect_problem": "수급 자료가 2026-12-10에서 멈춤",
   "collect_fix": "다음 실행 때 빠진 날짜를 저절로 다시 받습니다. 이틀 넘게 계속되면 확인이 필요합니다.",
-  "collect_time": "2026-12-11 02:08",
+  "collect_time": "2026-12-11 03:58",
   "account_halt": null,
   "recent_exits": {
    "034730": 2177,
@@ -3080,16 +3080,16 @@
    "code": "402340",
    "name": "SK스퀘어",
    "qty": 1,
-   "ok": true,
-   "msg": "모의 주문 접수 (다음 거래일 종가 체결)"
+   "ok": false,
+   "msg": "중복 차단 (이미 전송됨)"
   },
   {
    "side": "sell",
    "code": "002380",
    "name": "KCC",
    "qty": 2,
-   "ok": true,
-   "msg": "모의 주문 접수 (다음 거래일 종가 체결)"
+   "ok": false,
+   "msg": "중복 차단 (이미 전송됨)"
   }
  ],
  "equity_curve": [
@@ -4197,22 +4197,7 @@
      "reason": "10위 · 모든 조건 통과 · 손절가 303,300원"
     }
    ],
-   "fills": [
-    {
-     "side": "sell",
-     "code": "028670",
-     "qty": 61,
-     "fill": 5540.0,
-     "status": "체결"
-    },
-    {
-     "side": "sell",
-     "code": "028670",
-     "qty": 61,
-     "fill": 5540.0,
-     "status": "체결"
-    }
-   ],
+   "fills": [],
    "watch": [
     {
      "name": "SK하이닉스",

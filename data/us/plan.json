@@ -1,8 +1,8 @@
 {
- "made": "2026-12-09",
+ "made": "2026-12-10",
  "model": "S:MOM:10:BAND:none",
  "orders": [],
- "equity_usd": 7202.82,
+ "equity_usd": 7057.51,
  "target": [
   "AMGN",
   "BRK-B",
@@ -22,28 +22,28 @@
   ],
   "sleeves": {
    "us": {
-    "days": 29,
+    "days": 30,
     "sr_star": 0.52,
     "vol_star": 0.1847,
     "review": false,
     "action": "ACTIVE",
     "size": 1.0,
     "why": [
-     "정상 — 감쇠 누적 13% (100% 면 경보) · 낙폭 -6.0% (경고선 -11.4%)"
+     "정상 — 감쇠 누적 19% (100% 면 경보) · 낙폭 -6.5% (경고선 -11.7%)"
     ],
     "cusum": {
-     "S": 0.1441,
+     "S": 0.2014,
      "h": 1.0826,
-     "level": 0.133,
+     "level": 0.186,
      "alarms": 0,
      "last_alarm_idx": null,
      "detect_days_if_zero": 832,
      "false_alarm_years": 7.0
     },
     "dd": {
-     "now": -0.0605,
-     "p95": -0.1139,
-     "p99": -0.1476
+     "now": -0.0651,
+     "p95": -0.1168,
+     "p99": -0.1525
     },
     "expect": {
      "sr_bt": 1.04,
