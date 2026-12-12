@@ -105,8 +105,8 @@
   "sleeves": {
    "live": {
     "days": 34,
-    "sr_star": 0.426,
-    "vol_star": 0.2866,
+    "sr_star": 0.423,
+    "vol_star": 0.2865,
     "review": false,
     "action": "ACTIVE",
     "size": 1.0,
@@ -115,11 +115,11 @@
     ],
     "cusum": {
      "S": 0.0113,
-     "h": 0.9184,
+     "h": 0.9129,
      "level": 0.012,
      "alarms": 0,
      "last_alarm_idx": null,
-     "detect_days_if_zero": 934,
+     "detect_days_if_zero": 938,
      "false_alarm_years": 7.0
     },
     "dd": {
@@ -128,10 +128,10 @@
      "p99": -0.2359
     },
     "expect": {
-     "sr_bt": 0.852,
-     "vol": 0.2866,
+     "sr_bt": 0.847,
+     "vol": 0.2865,
      "src": "short_lab 채택 규칙 2019~",
-     "sr_star": 0.426
+     "sr_star": 0.423
     }
    },
    "aw": {
