@@ -1,11 +1,26 @@
 {
- "made": "2026-12-10",
+ "made": "2026-12-11",
  "model": "S:MOM:10:BAND:none",
- "orders": [],
- "equity_usd": 7057.51,
+ "orders": [
+  {
+   "side": "sell",
+   "code": "BRK-B",
+   "qty": 1.2599,
+   "est_price": 560.72,
+   "sleeve": "us"
+  },
+  {
+   "side": "buy",
+   "code": "ABBV",
+   "usd": 702.82,
+   "est_price": 290.78,
+   "sleeve": "us"
+  }
+ ],
+ "equity_usd": 7028.17,
  "target": [
+  "ABBV",
   "AMGN",
-  "BRK-B",
   "DIS",
   "GILD",
   "LLY",
@@ -22,28 +37,28 @@
   ],
   "sleeves": {
    "us": {
-    "days": 30,
+    "days": 31,
     "sr_star": 0.515,
     "vol_star": 0.1848,
     "review": false,
     "action": "ACTIVE",
     "size": 1.0,
     "why": [
-     "정상 — 감쇠 누적 18% (100% 면 경보) · 낙폭 -6.5% (경고선 -11.7%)"
+     "정상 — 감쇠 누적 20% (100% 면 경보) · 낙폭 -6.9% (경고선 -12.0%)"
     ],
     "cusum": {
-     "S": 0.1992,
+     "S": 0.2113,
      "h": 1.0741,
-     "level": 0.185,
+     "level": 0.197,
      "alarms": 0,
      "last_alarm_idx": null,
      "detect_days_if_zero": 837,
      "false_alarm_years": 7.0
     },
     "dd": {
-     "now": -0.0651,
-     "p95": -0.1169,
-     "p99": -0.1526
+     "now": -0.069,
+     "p95": -0.1198,
+     "p99": -0.157
     },
     "expect": {
      "sr_bt": 1.03,
@@ -54,8 +69,8 @@
    }
   },
   "log": [],
-  "orders_before": 0,
-  "orders_after": 0,
+  "orders_before": 2,
+  "orders_after": 2,
   "limits": {
    "decay_action": "alert",
    "drawdown_action": "alert",
