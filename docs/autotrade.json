@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-11",
- "generated": "2026-12-12T12:54:09+09:00",
+ "generated": "2026-12-12T15:49:57+09:00",
  "broker": "paper",
  "live": false,
  "approval": "auto",
@@ -1982,7 +1982,7 @@
     {
      "label": "외국인 20일 순매도 아님",
      "ok": true,
-     "value": "+59.0bp(시총대비)",
+     "value": "+58.6bp(시총대비)",
      "tier": "검증됨"
     },
     {
@@ -2098,7 +2098,7 @@
     {
      "label": "외국인 20일 순매도 아님",
      "ok": false,
-     "value": "-34.2bp(시총대비)",
+     "value": "-34.1bp(시총대비)",
      "tier": "검증됨"
     },
     {
@@ -2214,7 +2214,7 @@
     {
      "label": "외국인 20일 순매도 아님",
      "ok": true,
-     "value": "+185.3bp(시총대비)",
+     "value": "+185.1bp(시총대비)",
      "tier": "검증됨"
     },
     {
@@ -2653,105 +2653,10 @@
    ]
   },
   {
-   "code": "009155",
-   "name": "삼성전기우",
-   "date": "2026-12-11",
-   "rank": 17,
-   "price": 325500.0,
-   "sector": "반도체",
-   "ref": {
-    "items": [
-     {
-      "key": "trend_up",
-      "label": "추세정렬(50>200일선)",
-      "value": "아니오",
-      "good": false,
-      "source": "Faber 2007 · Minervini"
-     },
-     {
-      "key": "hi52",
-      "label": "52주 고가 대비",
-      "value": "34%",
-      "good": false,
-      "source": "George & Hwang 2004"
-     },
-     {
-      "key": "rsi14",
-      "label": "RSI(14)",
-      "value": "47",
-      "good": true,
-      "source": "Wilder 1978"
-     },
-     {
-      "key": "disp20",
-      "label": "20일선 이격",
-      "value": "+3.8%",
-      "good": true,
-      "source": "position_lab"
-     },
-     {
-      "key": "sec_value_rank",
-      "label": "섹터 내 가치 순위",
-      "value": "상위 36%",
-      "good": true,
-      "source": "Asness et al. 2000"
-     },
-     {
-      "key": "sec_mom_rank",
-      "label": "섹터 6개월 모멘텀",
-      "value": "상위 96%",
-      "good": false,
-      "source": "Moskowitz & Grinblatt 1999"
-     },
-     {
-      "key": "sec_earn",
-      "label": "섹터 이익 증가율(중앙값)",
-      "value": "+53%",
-      "good": true,
-      "source": "—"
-     }
-    ],
-    "good": 4,
-    "bad": 3
-   },
-   "state": "관망",
-   "action": "",
-   "checks": [
-    {
-     "label": "종합순위 10위 이내",
-     "ok": false,
-     "value": "17위",
-     "tier": "검증됨"
-    },
-    {
-     "label": "시장 게이트 (급락장 바닥확인)",
-     "ok": true,
-     "value": "급락장이지만 바닥 확인 (지수 20일 저점 대비 +13.7%)",
-     "tier": "검증됨"
-    },
-    {
-     "label": "외국인 20일 순매도 아님",
-     "ok": true,
-     "value": "+145.8bp(시총대비)",
-     "tier": "검증됨"
-    },
-    {
-     "label": "중대 악재 공시 없음",
-     "ok": true,
-     "value": "최근 14일 없음",
-     "tier": "안전장치"
-    }
-   ],
-   "reason": "종합순위 10위 이내 ✗",
-   "need": [
-    "순위 10위 이내 진입 (현재 17위)"
-   ]
-  },
-  {
    "code": "002790",
    "name": "아모레퍼시픽홀딩스",
    "date": "2026-12-11",
-   "rank": 18,
+   "rank": 17,
    "price": 29275.0,
    "sector": "화학·에너지",
    "ref": {
@@ -2836,7 +2741,7 @@
     {
      "label": "종합순위 10위 이내",
      "ok": false,
-     "value": "18위",
+     "value": "17위",
      "tier": "검증됨"
     },
     {
@@ -2849,6 +2754,101 @@
      "label": "외국인 20일 순매도 아님",
      "ok": true,
      "value": "+40.5bp(시총대비)",
+     "tier": "검증됨"
+    },
+    {
+     "label": "중대 악재 공시 없음",
+     "ok": true,
+     "value": "최근 14일 없음",
+     "tier": "안전장치"
+    }
+   ],
+   "reason": "종합순위 10위 이내 ✗",
+   "need": [
+    "순위 10위 이내 진입 (현재 17위)"
+   ]
+  },
+  {
+   "code": "009155",
+   "name": "삼성전기우",
+   "date": "2026-12-11",
+   "rank": 18,
+   "price": 325500.0,
+   "sector": "반도체",
+   "ref": {
+    "items": [
+     {
+      "key": "trend_up",
+      "label": "추세정렬(50>200일선)",
+      "value": "아니오",
+      "good": false,
+      "source": "Faber 2007 · Minervini"
+     },
+     {
+      "key": "hi52",
+      "label": "52주 고가 대비",
+      "value": "34%",
+      "good": false,
+      "source": "George & Hwang 2004"
+     },
+     {
+      "key": "rsi14",
+      "label": "RSI(14)",
+      "value": "47",
+      "good": true,
+      "source": "Wilder 1978"
+     },
+     {
+      "key": "disp20",
+      "label": "20일선 이격",
+      "value": "+3.8%",
+      "good": true,
+      "source": "position_lab"
+     },
+     {
+      "key": "sec_value_rank",
+      "label": "섹터 내 가치 순위",
+      "value": "상위 36%",
+      "good": true,
+      "source": "Asness et al. 2000"
+     },
+     {
+      "key": "sec_mom_rank",
+      "label": "섹터 6개월 모멘텀",
+      "value": "상위 96%",
+      "good": false,
+      "source": "Moskowitz & Grinblatt 1999"
+     },
+     {
+      "key": "sec_earn",
+      "label": "섹터 이익 증가율(중앙값)",
+      "value": "+53%",
+      "good": true,
+      "source": "—"
+     }
+    ],
+    "good": 4,
+    "bad": 3
+   },
+   "state": "관망",
+   "action": "",
+   "checks": [
+    {
+     "label": "종합순위 10위 이내",
+     "ok": false,
+     "value": "18위",
+     "tier": "검증됨"
+    },
+    {
+     "label": "시장 게이트 (급락장 바닥확인)",
+     "ok": true,
+     "value": "급락장이지만 바닥 확인 (지수 20일 저점 대비 +13.7%)",
+     "tier": "검증됨"
+    },
+    {
+     "label": "외국인 20일 순매도 아님",
+     "ok": true,
+     "value": "+145.6bp(시총대비)",
      "tier": "검증됨"
     },
     {
@@ -2943,7 +2943,7 @@
     {
      "label": "외국인 20일 순매도 아님",
      "ok": true,
-     "value": "+220.9bp(시총대비)",
+     "value": "+220.8bp(시총대비)",
      "tier": "검증됨"
     },
     {
@@ -3038,7 +3038,7 @@
     {
      "label": "외국인 20일 순매도 아님",
      "ok": true,
-     "value": "+158.2bp(시총대비)",
+     "value": "+157.9bp(시총대비)",
      "tier": "검증됨"
     },
     {
@@ -3935,7 +3935,7 @@
      "reason": "중대 악재 공시 없음 ✗"
     },
     {
-     "name": "셀트리온",
+     "name": "한진칼",
      "rank": 11,
      "reason": "종합순위 10위 이내 ✗"
     }

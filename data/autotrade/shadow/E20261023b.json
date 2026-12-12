@@ -266,6 +266,46 @@
    "kind": "market",
    "limit": null,
    "date": "2026-12-11"
+  },
+  {
+   "side": "sell",
+   "code": "034730",
+   "qty": 1,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11"
+  },
+  {
+   "side": "sell",
+   "code": "402340",
+   "qty": 1,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11"
+  },
+  {
+   "side": "sell",
+   "code": "028670",
+   "qty": 64,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11"
+  },
+  {
+   "side": "sell",
+   "code": "000500",
+   "qty": 2,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11"
+  },
+  {
+   "side": "sell",
+   "code": "005440",
+   "qty": 77,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11"
   }
  ],
  "fills": [
