@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-15",
+ "created": "2026-12-15T14:54:19+09:00",
+ "broker": "paper",
+ "equity": 9491170.192499999,
+ "cash": 4263605.192499998,
+ "orders": [
+  {
+   "side": "sell",
+   "code": "005930",
+   "name": "삼성전자",
+   "qty": 4,
+   "kind": "market",
+   "price": null,
+   "ref_price": 170300.0,
+   "reason": "손절 -10.9% (기준 -10%)"
+  },
+  {
+   "side": "sell",
+   "code": "088350",
+   "name": "한화생명",
+   "qty": 247,
+   "kind": "market",
+   "price": null,
+   "ref_price": 3495.0,
+   "reason": "트레일 고점대비 -12.1% (폭 -8%, 고점수익 +3%)"
+  },
+  {
+   "side": "sell",
+   "code": "005830",
+   "name": "DB손해보험",
+   "qty": 5,
+   "kind": "market",
+   "price": null,
+   "ref_price": 148100.0,
+   "reason": "트레일 고점대비 -15.4% (폭 -8%, 고점수익 +7%)"
+  }
+ ],
+ "dropped": 0,
+ "issues": [],
+ "approval": "auto",
+ "status": "자동"
+}

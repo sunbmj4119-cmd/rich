@@ -1,5 +1,5 @@
 {
- "cash": 1262820.6099999999,
+ "cash": 4149953.405,
  "positions": {
   "005830": {
    "shares": 5,
@@ -9,18 +9,6 @@
    "shares": 26,
    "avg": 31747.550000000003
   },
-  "005440": {
-   "shares": 77,
-   "avg": 11046.545000000002
-  },
-  "028670": {
-   "shares": 64,
-   "avg": 4656.975
-  },
-  "034730": {
-   "shares": 1,
-   "avg": 422633.0
-  },
   "088350": {
    "shares": 510,
    "avg": 3435.1450000000004
@@ -28,14 +16,6 @@
   "005930": {
    "shares": 4,
    "avg": 191186.35
-  },
-  "402340": {
-   "shares": 1,
-   "avg": 751125.0
-  },
-  "000500": {
-   "shares": 2,
-   "avg": 259388.50000000003
   },
   "068270": {
    "shares": 4,
@@ -45,267 +25,43 @@
  "pending": [
   {
    "side": "sell",
-   "code": "034730",
-   "qty": 1,
+   "code": "005930",
+   "qty": 4,
    "kind": "market",
    "limit": null,
-   "date": "2026-12-11"
+   "date": "2026-12-15"
   },
   {
    "side": "sell",
-   "code": "402340",
-   "qty": 1,
+   "code": "005830",
+   "qty": 5,
    "kind": "market",
    "limit": null,
-   "date": "2026-12-11"
+   "date": "2026-12-15"
   },
   {
    "side": "sell",
-   "code": "000500",
-   "qty": 2,
+   "code": "001450",
+   "qty": 26,
    "kind": "market",
    "limit": null,
-   "date": "2026-12-11"
+   "date": "2026-12-15"
   },
   {
    "side": "sell",
-   "code": "005440",
-   "qty": 77,
+   "code": "088350",
+   "qty": 510,
    "kind": "market",
    "limit": null,
-   "date": "2026-12-11"
-  },
-  {
-   "side": "sell",
-   "code": "028670",
-   "qty": 64,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-11"
+   "date": "2026-12-15"
   },
   {
    "side": "buy",
-   "code": "192820",
-   "qty": 2,
+   "code": "009150",
+   "qty": 1,
    "kind": "limit",
-   "limit": 340000,
-   "date": "2026-12-11"
-  },
-  {
-   "side": "sell",
-   "code": "034730",
-   "qty": 1,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-11"
-  },
-  {
-   "side": "sell",
-   "code": "402340",
-   "qty": 1,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-11"
-  },
-  {
-   "side": "sell",
-   "code": "000500",
-   "qty": 2,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-11"
-  },
-  {
-   "side": "sell",
-   "code": "005440",
-   "qty": 77,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-11"
-  },
-  {
-   "side": "sell",
-   "code": "028670",
-   "qty": 64,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-11"
-  },
-  {
-   "side": "buy",
-   "code": "192820",
-   "qty": 2,
-   "kind": "limit",
-   "limit": 340000,
-   "date": "2026-12-11"
-  },
-  {
-   "side": "sell",
-   "code": "034730",
-   "qty": 1,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-11"
-  },
-  {
-   "side": "sell",
-   "code": "402340",
-   "qty": 1,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-11"
-  },
-  {
-   "side": "sell",
-   "code": "000500",
-   "qty": 2,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-11"
-  },
-  {
-   "side": "sell",
-   "code": "005440",
-   "qty": 77,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-11"
-  },
-  {
-   "side": "sell",
-   "code": "028670",
-   "qty": 64,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-11"
-  },
-  {
-   "side": "buy",
-   "code": "192820",
-   "qty": 2,
-   "kind": "limit",
-   "limit": 340000,
-   "date": "2026-12-11"
-  },
-  {
-   "side": "sell",
-   "code": "034730",
-   "qty": 1,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-11"
-  },
-  {
-   "side": "sell",
-   "code": "402340",
-   "qty": 1,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-11"
-  },
-  {
-   "side": "sell",
-   "code": "028670",
-   "qty": 64,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-11"
-  },
-  {
-   "side": "sell",
-   "code": "000500",
-   "qty": 2,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-11"
-  },
-  {
-   "side": "sell",
-   "code": "005440",
-   "qty": 77,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-11"
-  },
-  {
-   "side": "sell",
-   "code": "034730",
-   "qty": 1,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-11"
-  },
-  {
-   "side": "sell",
-   "code": "402340",
-   "qty": 1,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-11"
-  },
-  {
-   "side": "sell",
-   "code": "028670",
-   "qty": 64,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-11"
-  },
-  {
-   "side": "sell",
-   "code": "000500",
-   "qty": 2,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-11"
-  },
-  {
-   "side": "sell",
-   "code": "005440",
-   "qty": 77,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-11"
-  },
-  {
-   "side": "sell",
-   "code": "034730",
-   "qty": 1,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-11"
-  },
-  {
-   "side": "sell",
-   "code": "402340",
-   "qty": 1,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-11"
-  },
-  {
-   "side": "sell",
-   "code": "028670",
-   "qty": 64,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-11"
-  },
-  {
-   "side": "sell",
-   "code": "000500",
-   "qty": 2,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-11"
-  },
-  {
-   "side": "sell",
-   "code": "005440",
-   "qty": 77,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-11"
+   "limit": 906000,
+   "date": "2026-12-15"
   }
  ],
  "fills": [
@@ -1083,6 +839,346 @@
    "fill": 5540.0,
    "fill_date": "2026-12-11",
    "pnl": 53357.615000000005
+  },
+  {
+   "side": "sell",
+   "code": "034730",
+   "qty": 1,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11",
+   "status": "체결",
+   "fill": 548000.0,
+   "fill_date": "2026-12-15",
+   "pnl": 124545.0
+  },
+  {
+   "side": "sell",
+   "code": "402340",
+   "qty": 1,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11",
+   "status": "체결",
+   "fill": 669000.0,
+   "fill_date": "2026-12-15",
+   "pnl": -83128.5
+  },
+  {
+   "side": "sell",
+   "code": "000500",
+   "qty": 2,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11",
+   "status": "체결",
+   "fill": 230000.0,
+   "fill_date": "2026-12-15",
+   "pnl": -59467.00000000006
+  },
+  {
+   "side": "sell",
+   "code": "005440",
+   "qty": 77,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11",
+   "status": "체결",
+   "fill": 11550.0,
+   "fill_date": "2026-12-15",
+   "pnl": 37432.00999999994
+  },
+  {
+   "side": "sell",
+   "code": "028670",
+   "qty": 64,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11",
+   "status": "체결",
+   "fill": 5080.0,
+   "fill_date": "2026-12-15",
+   "pnl": 26585.919999999984
+  },
+  {
+   "side": "buy",
+   "code": "192820",
+   "qty": 2,
+   "kind": "limit",
+   "limit": 340000,
+   "date": "2026-12-11",
+   "status": "미체결(지정가 초과)",
+   "fill": null
+  },
+  {
+   "side": "sell",
+   "code": "034730",
+   "qty": 1,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11",
+   "status": "보유없음",
+   "fill": null
+  },
+  {
+   "side": "sell",
+   "code": "402340",
+   "qty": 1,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11",
+   "status": "보유없음",
+   "fill": null
+  },
+  {
+   "side": "sell",
+   "code": "000500",
+   "qty": 2,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11",
+   "status": "보유없음",
+   "fill": null
+  },
+  {
+   "side": "sell",
+   "code": "005440",
+   "qty": 77,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11",
+   "status": "보유없음",
+   "fill": null
+  },
+  {
+   "side": "sell",
+   "code": "028670",
+   "qty": 64,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11",
+   "status": "보유없음",
+   "fill": null
+  },
+  {
+   "side": "buy",
+   "code": "192820",
+   "qty": 2,
+   "kind": "limit",
+   "limit": 340000,
+   "date": "2026-12-11",
+   "status": "미체결(지정가 초과)",
+   "fill": null
+  },
+  {
+   "side": "sell",
+   "code": "034730",
+   "qty": 1,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11",
+   "status": "보유없음",
+   "fill": null
+  },
+  {
+   "side": "sell",
+   "code": "402340",
+   "qty": 1,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11",
+   "status": "보유없음",
+   "fill": null
+  },
+  {
+   "side": "sell",
+   "code": "000500",
+   "qty": 2,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11",
+   "status": "보유없음",
+   "fill": null
+  },
+  {
+   "side": "sell",
+   "code": "005440",
+   "qty": 77,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11",
+   "status": "보유없음",
+   "fill": null
+  },
+  {
+   "side": "sell",
+   "code": "028670",
+   "qty": 64,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11",
+   "status": "보유없음",
+   "fill": null
+  },
+  {
+   "side": "buy",
+   "code": "192820",
+   "qty": 2,
+   "kind": "limit",
+   "limit": 340000,
+   "date": "2026-12-11",
+   "status": "미체결(지정가 초과)",
+   "fill": null
+  },
+  {
+   "side": "sell",
+   "code": "034730",
+   "qty": 1,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11",
+   "status": "보유없음",
+   "fill": null
+  },
+  {
+   "side": "sell",
+   "code": "402340",
+   "qty": 1,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11",
+   "status": "보유없음",
+   "fill": null
+  },
+  {
+   "side": "sell",
+   "code": "028670",
+   "qty": 64,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11",
+   "status": "보유없음",
+   "fill": null
+  },
+  {
+   "side": "sell",
+   "code": "000500",
+   "qty": 2,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11",
+   "status": "보유없음",
+   "fill": null
+  },
+  {
+   "side": "sell",
+   "code": "005440",
+   "qty": 77,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11",
+   "status": "보유없음",
+   "fill": null
+  },
+  {
+   "side": "sell",
+   "code": "034730",
+   "qty": 1,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11",
+   "status": "보유없음",
+   "fill": null
+  },
+  {
+   "side": "sell",
+   "code": "402340",
+   "qty": 1,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11",
+   "status": "보유없음",
+   "fill": null
+  },
+  {
+   "side": "sell",
+   "code": "028670",
+   "qty": 64,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11",
+   "status": "보유없음",
+   "fill": null
+  },
+  {
+   "side": "sell",
+   "code": "000500",
+   "qty": 2,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11",
+   "status": "보유없음",
+   "fill": null
+  },
+  {
+   "side": "sell",
+   "code": "005440",
+   "qty": 77,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11",
+   "status": "보유없음",
+   "fill": null
+  },
+  {
+   "side": "sell",
+   "code": "034730",
+   "qty": 1,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11",
+   "status": "보유없음",
+   "fill": null
+  },
+  {
+   "side": "sell",
+   "code": "402340",
+   "qty": 1,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11",
+   "status": "보유없음",
+   "fill": null
+  },
+  {
+   "side": "sell",
+   "code": "028670",
+   "qty": 64,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11",
+   "status": "보유없음",
+   "fill": null
+  },
+  {
+   "side": "sell",
+   "code": "000500",
+   "qty": 2,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11",
+   "status": "보유없음",
+   "fill": null
+  },
+  {
+   "side": "sell",
+   "code": "005440",
+   "qty": 77,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-11",
+   "status": "보유없음",
+   "fill": null
   }
  ],
  "start": "2026-10-29",
@@ -1214,6 +1310,10 @@
   {
    "date": "2026-12-11",
    "equity": 9653491
+  },
+  {
+   "date": "2026-12-15",
+   "equity": 9147903
   }
  ]
 }
