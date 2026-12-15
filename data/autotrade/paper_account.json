@@ -50,6 +50,14 @@
    "kind": "market",
    "limit": null,
    "date": "2026-12-15"
+  },
+  {
+   "side": "buy",
+   "code": "000990",
+   "qty": 12,
+   "kind": "limit",
+   "limit": 77700,
+   "date": "2026-12-15"
   }
  ],
  "fills": [

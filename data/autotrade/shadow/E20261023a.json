@@ -62,6 +62,54 @@
    "kind": "market",
    "limit": null,
    "date": "2026-12-15"
+  },
+  {
+   "side": "sell",
+   "code": "005930",
+   "qty": 4,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-15"
+  },
+  {
+   "side": "sell",
+   "code": "001450",
+   "qty": 27,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-15"
+  },
+  {
+   "side": "sell",
+   "code": "005830",
+   "qty": 5,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-15"
+  },
+  {
+   "side": "sell",
+   "code": "006360",
+   "qty": 29,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-15"
+  },
+  {
+   "side": "sell",
+   "code": "088350",
+   "qty": 255,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-15"
+  },
+  {
+   "side": "buy",
+   "code": "000990",
+   "qty": 11,
+   "kind": "limit",
+   "limit": 77700,
+   "date": "2026-12-15"
   }
  ],
  "fills": [

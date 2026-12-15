@@ -1,10 +1,20 @@
 {
  "date": "2026-12-15",
- "created": "2026-12-15T14:54:19+09:00",
+ "created": "2026-12-15T17:08:42+09:00",
  "broker": "paper",
  "equity": 9491170.192499999,
  "cash": 4263605.192499998,
  "orders": [
+  {
+   "side": "sell",
+   "code": "005830",
+   "name": "DB손해보험",
+   "qty": 5,
+   "kind": "market",
+   "price": null,
+   "ref_price": 148100.0,
+   "reason": "트레일 고점대비 -15.4% (폭 -8%, 고점수익 +7%)"
+  },
   {
    "side": "sell",
    "code": "005930",
@@ -26,14 +36,14 @@
    "reason": "트레일 고점대비 -12.1% (폭 -8%, 고점수익 +3%)"
   },
   {
-   "side": "sell",
-   "code": "005830",
-   "name": "DB손해보험",
-   "qty": 5,
-   "kind": "market",
-   "price": null,
-   "ref_price": 148100.0,
-   "reason": "트레일 고점대비 -15.4% (폭 -8%, 고점수익 +7%)"
+   "side": "buy",
+   "code": "000990",
+   "name": "DB하이텍",
+   "qty": 12,
+   "kind": "limit",
+   "price": 77700,
+   "ref_price": 77000.0,
+   "reason": "10위 · 모든 조건 통과 · 손절가 69,300원"
   }
  ],
  "dropped": 0,
