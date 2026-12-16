@@ -94,7 +94,7 @@
     "days": false,
     "beats_ew": false,
     "dd": true,
-    "vs_dm2": true,
+    "vs_dm2": false,
     "all": false
    }
   },
@@ -172,8 +172,8 @@
  "dm2_same_window": {
   "start": "2026-11-16",
   "days": 23,
-  "equity": 200782,
-  "ret": 0.0039,
+  "equity": 200907,
+  "ret": 0.0045,
   "mdd": -0.0171,
   "aggr": 1.0,
   "holdings": {
@@ -181,5 +181,5 @@
   },
   "cash": 89222
  },
- "generated": "2026-12-16 05:03"
+ "generated": "2026-12-16 06:52"
 }
