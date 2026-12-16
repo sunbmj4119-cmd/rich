@@ -1,21 +1,9 @@
 {
- "cash": 3135214.684999998,
+ "cash": 6312861.054999999,
  "positions": {
-  "005830": {
-   "shares": 5,
-   "avg": 162944.05
-  },
   "001450": {
    "shares": 26,
    "avg": 35403.025
-  },
-  "088350": {
-   "shares": 244,
-   "avg": 3870.7975
-  },
-  "005930": {
-   "shares": 4,
-   "avg": 191186.35
   },
   "007810": {
    "shares": 11,
@@ -24,84 +12,40 @@
   "047040": {
    "shares": 80,
    "avg": 11727.565
-  },
-  "006360": {
-   "shares": 29,
-   "avg": 31997.925000000003
   }
  },
  "pending": [
   {
-   "side": "sell",
-   "code": "005930",
-   "qty": 4,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-15"
-  },
-  {
-   "side": "sell",
-   "code": "088350",
-   "qty": 244,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-15"
-  },
-  {
-   "side": "sell",
-   "code": "005830",
-   "qty": 5,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-15"
-  },
-  {
-   "side": "sell",
-   "code": "006360",
-   "qty": 29,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-15"
-  },
-  {
-   "side": "sell",
-   "code": "005830",
-   "qty": 5,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-15"
-  },
-  {
-   "side": "sell",
-   "code": "005930",
-   "qty": 4,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-15"
-  },
-  {
-   "side": "sell",
-   "code": "088350",
-   "qty": 244,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-15"
-  },
-  {
-   "side": "sell",
-   "code": "006360",
-   "qty": 29,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-15"
+   "side": "buy",
+   "code": "078930",
+   "qty": 12,
+   "kind": "limit",
+   "limit": 74000,
+   "date": "2026-12-16"
   },
   {
    "side": "buy",
-   "code": "000990",
-   "qty": 11,
+   "code": "402340",
+   "qty": 1,
    "kind": "limit",
-   "limit": 77700,
-   "date": "2026-12-15"
+   "limit": 716000,
+   "date": "2026-12-16"
+  },
+  {
+   "side": "buy",
+   "code": "088350",
+   "qty": 250,
+   "kind": "limit",
+   "limit": 3590,
+   "date": "2026-12-16"
+  },
+  {
+   "side": "buy",
+   "code": "005830",
+   "qty": 5,
+   "kind": "limit",
+   "limit": 155600,
+   "date": "2026-12-16"
   }
  ],
  "fills": [
@@ -661,6 +605,104 @@
    "date": "2026-12-11",
    "status": "보유없음",
    "fill": null
+  },
+  {
+   "side": "sell",
+   "code": "005930",
+   "qty": 4,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-15",
+   "status": "체결",
+   "fill": 173700.0,
+   "fill_date": "2026-12-16",
+   "pnl": -70987.59999999998
+  },
+  {
+   "side": "sell",
+   "code": "088350",
+   "qty": 244,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-15",
+   "status": "체결",
+   "fill": 3555.0,
+   "fill_date": "2026-12-16",
+   "pnl": -78355.72000000003
+  },
+  {
+   "side": "sell",
+   "code": "005830",
+   "qty": 5,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-15",
+   "status": "체결",
+   "fill": 154100.0,
+   "fill_date": "2026-12-16",
+   "pnl": -45375.99999999991
+  },
+  {
+   "side": "sell",
+   "code": "006360",
+   "qty": 29,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-15",
+   "status": "체결",
+   "fill": 29300.0,
+   "fill_date": "2026-12-16",
+   "pnl": -79514.375
+  },
+  {
+   "side": "sell",
+   "code": "005830",
+   "qty": 5,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-15",
+   "status": "보유없음",
+   "fill": null
+  },
+  {
+   "side": "sell",
+   "code": "005930",
+   "qty": 4,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-15",
+   "status": "보유없음",
+   "fill": null
+  },
+  {
+   "side": "sell",
+   "code": "088350",
+   "qty": 244,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-15",
+   "status": "보유없음",
+   "fill": null
+  },
+  {
+   "side": "sell",
+   "code": "006360",
+   "qty": 29,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-15",
+   "status": "보유없음",
+   "fill": null
+  },
+  {
+   "side": "buy",
+   "code": "000990",
+   "qty": 11,
+   "kind": "limit",
+   "limit": 77700,
+   "date": "2026-12-15",
+   "status": "미체결(지정가 초과)",
+   "fill": null
   }
  ],
  "start": "2026-10-29",
@@ -796,6 +838,10 @@
   {
    "date": "2026-12-15",
    "equity": 8904845
+  },
+  {
+   "date": "2026-12-16",
+   "equity": 9006961
   }
  ]
 }

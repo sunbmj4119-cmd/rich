@@ -9,27 +9,16 @@
   "003490": "2026-12-08",
   "009155": "2026-12-10",
   "402340": "2026-12-15",
-  "000500": "2026-12-15"
- },
- "005830": {
-  "entry_date": "2026-11-30",
-  "partial_done": false,
-  "last_shares": 5
+  "000500": "2026-12-15",
+  "005830": "2026-12-16",
+  "088350": "2026-12-16",
+  "005930": "2026-12-16",
+  "006360": "2026-12-16"
  },
  "001450": {
   "entry_date": "2026-12-01",
   "partial_done": false,
   "last_shares": 26
- },
- "088350": {
-  "entry_date": "2026-12-02",
-  "partial_done": false,
-  "last_shares": 244
- },
- "005930": {
-  "entry_date": "2026-12-04",
-  "partial_done": false,
-  "last_shares": 4
  },
  "007810": {
   "entry_date": "2026-12-04",
@@ -40,10 +29,5 @@
   "entry_date": "2026-12-07",
   "partial_done": false,
   "last_shares": 80
- },
- "006360": {
-  "entry_date": "2026-12-10",
-  "partial_done": false,
-  "last_shares": 29
  }
 }

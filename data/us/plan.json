@@ -38,7 +38,7 @@
   "sleeves": {
    "us": {
     "days": 32,
-    "sr_star": 0.514,
+    "sr_star": 0.512,
     "vol_star": 0.1848,
     "review": false,
     "action": "ACTIVE",
@@ -47,24 +47,24 @@
      "정상 — 감쇠 누적 22% (100% 면 경보) · 낙폭 -7.5% (경고선 -12.1%)"
     ],
     "cusum": {
-     "S": 0.2304,
-     "h": 1.0724,
+     "S": 0.2294,
+     "h": 1.069,
      "level": 0.215,
      "alarms": 0,
      "last_alarm_idx": null,
-     "detect_days_if_zero": 838,
+     "detect_days_if_zero": 840,
      "false_alarm_years": 7.0
     },
     "dd": {
      "now": -0.0753,
-     "p95": -0.1207,
+     "p95": -0.1208,
      "p99": -0.1544
     },
     "expect": {
-     "sr_bt": 1.028,
+     "sr_bt": 1.025,
      "vol": 0.1848,
      "src": "미국 추세 상위 10 2016~",
-     "sr_star": 0.514
+     "sr_star": 0.512
     }
    }
   },
