@@ -33,6 +33,38 @@
    "kind": "limit",
    "limit": 66700,
    "date": "2026-12-16"
+  },
+  {
+   "side": "buy",
+   "code": "402340",
+   "qty": 1,
+   "kind": "limit",
+   "limit": 716000,
+   "date": "2026-12-16"
+  },
+  {
+   "side": "buy",
+   "code": "078930",
+   "qty": 12,
+   "kind": "limit",
+   "limit": 74000,
+   "date": "2026-12-16"
+  },
+  {
+   "side": "buy",
+   "code": "005830",
+   "qty": 5,
+   "kind": "limit",
+   "limit": 155600,
+   "date": "2026-12-16"
+  },
+  {
+   "side": "buy",
+   "code": "028050",
+   "qty": 13,
+   "kind": "limit",
+   "limit": 66700,
+   "date": "2026-12-16"
   }
  ],
  "fills": [

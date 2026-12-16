@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-16",
- "generated": "2026-12-16T13:12:46+09:00",
+ "generated": "2026-12-16T14:02:49+09:00",
  "broker": "paper",
  "live": false,
  "approval": "auto",
@@ -801,7 +801,7 @@
   "flow_gap": 0,
   "collect_problem": "수급 자료가 2026-12-15에서 멈춤",
   "collect_fix": "다음 실행 때 빠진 날짜를 저절로 다시 받습니다. 이틀 넘게 계속되면 확인이 필요합니다.",
-  "collect_time": "2026-12-16 04:06",
+  "collect_time": "2026-12-16 04:57",
   "account_halt": null,
   "recent_exits": {
    "034730": 2177,
@@ -2328,7 +2328,7 @@
     {
      "label": "외국인 20일 순매도 아님",
      "ok": true,
-     "value": "+93.0bp(시총대비)",
+     "value": "+93.1bp(시총대비)",
      "tier": "검증됨"
     },
     {
@@ -3194,78 +3194,31 @@
    "reason": "7위 · 모든 조건 통과 · 손절가 638,100원"
   }
  ],
- "fills": [
-  {
-   "side": "sell",
-   "code": "005930",
-   "qty": 4,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-15",
-   "status": "체결",
-   "fill": 173700.0,
-   "fill_date": "2026-12-16",
-   "pnl": -70987.59999999998
-  },
-  {
-   "side": "sell",
-   "code": "088350",
-   "qty": 247,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-15",
-   "status": "체결",
-   "fill": 3555.0,
-   "fill_date": "2026-12-16",
-   "pnl": -79319.11000000003
-  },
-  {
-   "side": "sell",
-   "code": "005830",
-   "qty": 5,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-15",
-   "status": "체결",
-   "fill": 154100.0,
-   "fill_date": "2026-12-16",
-   "pnl": -45375.99999999991
-  },
-  {
-   "side": "buy",
-   "code": "000990",
-   "qty": 12,
-   "kind": "limit",
-   "limit": 77700,
-   "date": "2026-12-15",
-   "status": "미체결(지정가 초과)",
-   "fill": null
-  }
- ],
+ "fills": [],
  "sent": [
   {
    "side": "buy",
    "code": "078930",
    "name": "GS",
    "qty": 12,
-   "ok": true,
-   "msg": "모의 주문 접수 (다음 거래일 종가 체결)"
+   "ok": false,
+   "msg": "중복 차단 (이미 전송됨)"
   },
   {
    "side": "buy",
    "code": "088350",
    "name": "한화생명",
    "qty": 266,
-   "ok": true,
-   "msg": "모의 주문 접수 (다음 거래일 종가 체결)"
+   "ok": false,
+   "msg": "중복 차단 (이미 전송됨)"
   },
   {
    "side": "buy",
    "code": "402340",
    "name": "SK스퀘어",
    "qty": 1,
-   "ok": true,
-   "msg": "모의 주문 접수 (다음 거래일 종가 체결)"
+   "ok": false,
+   "msg": "중복 차단 (이미 전송됨)"
   }
  ],
  "equity_curve": [
@@ -3490,36 +3443,7 @@
      "reason": "9위 · 모든 조건 통과 · 손절가 138,690원"
     }
    ],
-   "fills": [
-    {
-     "side": "sell",
-     "code": "005930",
-     "qty": 4,
-     "fill": 173700.0,
-     "status": "체결"
-    },
-    {
-     "side": "sell",
-     "code": "088350",
-     "qty": 244,
-     "fill": 3555.0,
-     "status": "체결"
-    },
-    {
-     "side": "sell",
-     "code": "005830",
-     "qty": 5,
-     "fill": 154100.0,
-     "status": "체결"
-    },
-    {
-     "side": "sell",
-     "code": "006360",
-     "qty": 29,
-     "fill": 29300.0,
-     "status": "체결"
-    }
-   ],
+   "fills": [],
    "watch": [
     {
      "name": "SK",
@@ -3766,50 +3690,7 @@
      "reason": "9위 · 모든 조건 통과 · 손절가 138,690원"
     }
    ],
-   "fills": [
-    {
-     "side": "sell",
-     "code": "005930",
-     "qty": 4,
-     "fill": 173700.0,
-     "status": "체결"
-    },
-    {
-     "side": "sell",
-     "code": "088350",
-     "qty": 253,
-     "fill": 3555.0,
-     "status": "체결"
-    },
-    {
-     "side": "sell",
-     "code": "005830",
-     "qty": 5,
-     "fill": 154100.0,
-     "status": "체결"
-    },
-    {
-     "side": "sell",
-     "code": "001450",
-     "qty": 27,
-     "fill": 37600.0,
-     "status": "체결"
-    },
-    {
-     "side": "sell",
-     "code": "316140",
-     "qty": 32,
-     "fill": 28850.0,
-     "status": "체결"
-    },
-    {
-     "side": "buy",
-     "code": "006360",
-     "qty": 30,
-     "fill": 29300.0,
-     "status": "체결"
-    }
-   ],
+   "fills": [],
    "watch": [
     {
      "name": "SK",
@@ -4027,43 +3908,7 @@
      "reason": "10위 · 모든 조건 통과 · 손절가 59,490원"
     }
    ],
-   "fills": [
-    {
-     "side": "sell",
-     "code": "005930",
-     "qty": 4,
-     "fill": 173700.0,
-     "status": "체결"
-    },
-    {
-     "side": "sell",
-     "code": "005830",
-     "qty": 5,
-     "fill": 154100.0,
-     "status": "체결"
-    },
-    {
-     "side": "sell",
-     "code": "001450",
-     "qty": 27,
-     "fill": 37600.0,
-     "status": "체결"
-    },
-    {
-     "side": "sell",
-     "code": "088350",
-     "qty": 255,
-     "fill": 3555.0,
-     "status": "체결"
-    },
-    {
-     "side": "sell",
-     "code": "006360",
-     "qty": 29,
-     "fill": 29300.0,
-     "status": "체결"
-    }
-   ],
+   "fills": [],
    "watch": [
     {
      "name": "SK",
@@ -4295,43 +4140,7 @@
      "reason": "8위 · 모든 조건 통과 · 손절가 33,840원"
     }
    ],
-   "fills": [
-    {
-     "side": "sell",
-     "code": "005930",
-     "qty": 4,
-     "fill": 173700.0,
-     "status": "체결"
-    },
-    {
-     "side": "sell",
-     "code": "005830",
-     "qty": 5,
-     "fill": 154100.0,
-     "status": "체결"
-    },
-    {
-     "side": "sell",
-     "code": "001450",
-     "qty": 26,
-     "fill": 37600.0,
-     "status": "체결"
-    },
-    {
-     "side": "sell",
-     "code": "088350",
-     "qty": 510,
-     "fill": 3555.0,
-     "status": "체결"
-    },
-    {
-     "side": "buy",
-     "code": "006360",
-     "qty": 31,
-     "fill": 29300.0,
-     "status": "체결"
-    }
-   ],
+   "fills": [],
    "watch": [
     {
      "name": "SK",
