@@ -105,33 +105,33 @@
   "sleeves": {
    "live": {
     "days": 37,
-    "sr_star": 0.419,
-    "vol_star": 0.2868,
+    "sr_star": 0.421,
+    "vol_star": 0.2867,
     "review": false,
     "action": "ACTIVE",
     "size": 1.0,
     "why": [
-     "정상 — 감쇠 누적 4% (100% 면 경보) · 낙폭 -4.2% (경고선 -19.6%)"
+     "정상 — 감쇠 누적 4% (100% 면 경보) · 낙폭 -4.2% (경고선 -19.5%)"
     ],
     "cusum": {
-     "S": 0.0313,
-     "h": 0.9057,
+     "S": 0.0315,
+     "h": 0.9093,
      "level": 0.035,
      "alarms": 0,
      "last_alarm_idx": null,
-     "detect_days_if_zero": 942,
+     "detect_days_if_zero": 940,
      "false_alarm_years": 7.0
     },
     "dd": {
      "now": -0.042,
-     "p95": -0.1955,
-     "p99": -0.2541
+     "p95": -0.1954,
+     "p99": -0.254
     },
     "expect": {
-     "sr_bt": 0.839,
-     "vol": 0.2868,
+     "sr_bt": 0.842,
+     "vol": 0.2867,
      "src": "short_lab 채택 규칙 2019~",
-     "sr_star": 0.419
+     "sr_star": 0.421
     }
    },
    "aw": {
@@ -186,7 +186,7 @@
    "mode": "paper",
    "state": "REDUCING",
    "why": [
-    "증권사 잔고 대사 기록이 28영업일 묵음 — 서버 저녁 대사(evening.sh) 확인 전까지 새 매수 금지"
+    "증권사 잔고 대사 기록이 29영업일 묵음 — 서버 저녁 대사(evening.sh) 확인 전까지 새 매수 금지"
    ],
    "blocked": [],
    "slippage_med_bp": null

@@ -1,28 +1,28 @@
 {
- "made": "2026-12-14",
+ "made": "2026-12-16",
  "model": "S:MOM:10:BAND:none",
  "orders": [
   {
    "side": "sell",
-   "code": "GILD",
-   "qty": 4.2715,
-   "est_price": 159.62,
+   "code": "KO",
+   "qty": 7.4695,
+   "est_price": 93.05,
    "sleeve": "us"
   },
   {
    "side": "buy",
-   "code": "KO",
-   "usd": 698.03,
-   "est_price": 93.43,
+   "code": "GILD",
+   "usd": 691.62,
+   "est_price": 155.22,
    "sleeve": "us"
   }
  ],
- "equity_usd": 6980.35,
+ "equity_usd": 6916.15,
  "target": [
   "ABBV",
   "AMGN",
   "DIS",
-  "KO",
+  "GILD",
   "LLY",
   "MA",
   "PG",
@@ -37,28 +37,28 @@
   ],
   "sleeves": {
    "us": {
-    "days": 32,
+    "days": 34,
     "sr_star": 0.512,
     "vol_star": 0.1848,
     "review": false,
     "action": "ACTIVE",
     "size": 1.0,
     "why": [
-     "정상 — 감쇠 누적 22% (100% 면 경보) · 낙폭 -7.5% (경고선 -12.1%)"
+     "정상 — 감쇠 누적 24% (100% 면 경보) · 낙폭 -9.1% (경고선 -12.3%)"
     ],
     "cusum": {
-     "S": 0.2294,
+     "S": 0.2555,
      "h": 1.069,
-     "level": 0.215,
+     "level": 0.239,
      "alarms": 0,
      "last_alarm_idx": null,
      "detect_days_if_zero": 840,
      "false_alarm_years": 7.0
     },
     "dd": {
-     "now": -0.0753,
-     "p95": -0.1208,
-     "p99": -0.1544
+     "now": -0.0914,
+     "p95": -0.1235,
+     "p99": -0.1564
     },
     "expect": {
      "sr_bt": 1.025,

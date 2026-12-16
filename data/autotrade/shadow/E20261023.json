@@ -134,6 +134,62 @@
    "kind": "limit",
    "limit": 155600,
    "date": "2026-12-16"
+  },
+  {
+   "side": "buy",
+   "code": "078930",
+   "qty": 12,
+   "kind": "limit",
+   "limit": 74000,
+   "date": "2026-12-16"
+  },
+  {
+   "side": "buy",
+   "code": "001450",
+   "qty": 23,
+   "kind": "limit",
+   "limit": 37950,
+   "date": "2026-12-16"
+  },
+  {
+   "side": "buy",
+   "code": "005830",
+   "qty": 5,
+   "kind": "limit",
+   "limit": 155600,
+   "date": "2026-12-16"
+  },
+  {
+   "side": "buy",
+   "code": "010060",
+   "qty": 4,
+   "kind": "limit",
+   "limit": 191400,
+   "date": "2026-12-16"
+  },
+  {
+   "side": "buy",
+   "code": "009155",
+   "qty": 2,
+   "kind": "limit",
+   "limit": 347000,
+   "date": "2026-12-16"
+  },
+  {
+   "side": "buy",
+   "code": "028050",
+   "qty": 7,
+   "kind": "limit",
+   "limit": 66700,
+   "date": "2026-12-16"
+  },
+  {
+   "side": "buy",
+   "code": "088350",
+   "qty": 13,
+   "kind": "limit",
+   "limit": 3590,
+   "date": "2026-12-16"
   }
  ],
  "fills": [

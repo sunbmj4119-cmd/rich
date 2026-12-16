@@ -38,6 +38,14 @@
    "kind": "limit",
    "limit": 716000,
    "date": "2026-12-16"
+  },
+  {
+   "side": "buy",
+   "code": "005830",
+   "qty": 6,
+   "kind": "limit",
+   "limit": 155600,
+   "date": "2026-12-16"
   }
  ],
  "fills": [
