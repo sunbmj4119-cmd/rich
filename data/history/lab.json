@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15 13:46",
+ "generated": "2026-12-16 08:28",
  "oos_end": "2013-12-31",
  "assumptions": {
   "div": 0.015,
@@ -2544,8 +2544,8 @@
   },
   {
    "sector": "IT·전자",
-   "trades": 5834,
-   "avg_bp": 92.9,
+   "trades": 5840,
+   "avg_bp": 92.6,
    "win": 0.525
   },
   {
@@ -2568,56 +2568,56 @@
   },
   {
    "sector": "배터리·2차전지",
-   "trades": 3049,
-   "avg_bp": 47.2,
+   "trades": 3050,
+   "avg_bp": 47.0,
    "win": 0.494
   },
   {
    "sector": "바이오·제약",
-   "trades": 7945,
-   "avg_bp": 28.8,
+   "trades": 7954,
+   "avg_bp": 28.9,
    "win": 0.466
   },
   {
    "sector": "자동차",
-   "trades": 3432,
-   "avg_bp": 12.4,
+   "trades": 3435,
+   "avg_bp": 12.6,
    "win": 0.497
   },
   {
    "sector": "소비·유통",
-   "trades": 11557,
+   "trades": 11558,
    "avg_bp": 2.8,
    "win": 0.454
   },
   {
    "sector": "기타",
-   "trades": 52,
-   "avg_bp": 2.1,
-   "win": 0.462
+   "trades": 53,
+   "avg_bp": -2.3,
+   "win": 0.453
   },
   {
    "sector": "지주",
-   "trades": 10622,
-   "avg_bp": -3.5,
+   "trades": 10626,
+   "avg_bp": -4.2,
    "win": 0.476
   },
   {
    "sector": "화학·에너지",
-   "trades": 13799,
-   "avg_bp": -5.2,
+   "trades": 13806,
+   "avg_bp": -5.6,
    "win": 0.454
   },
   {
    "sector": "통신·인터넷",
-   "trades": 8186,
+   "trades": 8187,
    "avg_bp": -14.2,
    "win": 0.454
   },
   {
    "sector": "철강·금속",
-   "trades": 2403,
-   "avg_bp": -31.1,
+   "trades": 2406,
+   "avg_bp": -31.2,
    "win": 0.412
   },
   {
