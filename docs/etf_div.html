@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>ETF 분배금 — 1년에 얼마 받나</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="ui.css">
+<style>
+.hhead { display: flex; flex-direction: column; gap: 8px; padding: 6px 4px 4px }
+.hhead h1 { font-size: 24px; line-height: 1.32 }
+.hhead .lead { color: var(--mut); font-size: 14.5px; line-height: 1.6; margin: 0 }
+.amt { display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: var(--mut); font-weight: 600 }
+.amt input { font: inherit; font-size: 22px; font-weight: 800; padding: 10px 14px; border-radius: 12px; border: 0; background: var(--soft); color: var(--fg);
+  font-variant-numeric: tabular-nums; width: 100% }
+.amt input:focus-visible { outline: 2px solid var(--blue); outline-offset: 1px }
+.ctl-row { display: flex; flex-direction: column; gap: 8px }
+.ctl-row .lab { font-size: 13px; color: var(--mut); font-weight: 600 }
+.etf { border-bottom: 1px solid var(--line) }
+.etf:last-child { border-bottom: 0 }
+.etf > summary { list-style: none; display: flex; align-items: center; gap: 12px; padding-block: 12px; cursor: pointer; min-height: 60px; color: var(--fg); font-size: inherit }
+.etf > summary::-webkit-details-marker { display: none }
+.etf > summary:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; border-radius: 8px }
+.etf .main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px }
+.etf .t { font-weight: 700; font-size: 15.5px; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; letter-spacing: -0.02em }
+.etf .s { font-size: 12.5px; color: var(--mut); font-variant-numeric: tabular-nums }
+.etf .r { text-align: right; flex-shrink: 0; display: flex; flex-direction: column; align-items: flex-end; gap: 1px; font-variant-numeric: tabular-nums }
+.etf .r b { font-size: 16px; font-weight: 800 }
+.etf .r span { font-size: 12px; color: var(--mut) }
+.etf .r .none { font-size: 13px; color: var(--faint); font-weight: 600 }
+.etf[open] > summary { padding-bottom: 6px }
+.freq { font-size: 11px; font-weight: 700; border-radius: 5px; padding: 1px 6px; background: var(--soft); color: var(--mut) }
+.freq.m { background: var(--pos-bg); color: var(--green) }
+.detail { display: flex; flex-direction: column; gap: 10px; padding: 4px 0 16px }
+.steps { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 0; counter-reset: st }
+.steps li { display: grid; grid-template-columns: 22px 1fr; gap: 8px; padding: 8px 0; border-top: 1px dashed var(--line); font-size: 14px; line-height: 1.55 }
+.steps li:first-child { border-top: 0 }
+.steps li::before { counter-increment: st; content: counter(st); width: 20px; height: 20px; border-radius: 50%; background: var(--soft); color: var(--mut);
+  font-size: 11.5px; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-top: 1px }
+.steps .eq { display: block; font-variant-numeric: tabular-nums; color: var(--mut); font-size: 13px }
+.steps b { font-variant-numeric: tabular-nums }
+.pays td:first-child, .pays th:first-child { text-align: left }
+.meta { font-size: 12px; color: var(--mut); line-height: 1.6 }
+.tot td:first-child, .tot th:first-child { text-align: left; position: sticky; left: 0; background: var(--card) }
+.skeleton { height: 120px; border-radius: 20px; background: var(--card); opacity: .6 }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="nav" id="topnav" aria-label="페이지"></nav>
+  <header class="hhead">
+    <span class="eyebrow" id="asof">불러오는 중…</span>
+    <h1>ETF 분배금 — 1년에 얼마 받나</h1>
+    <p class="lead">대시보드에 나오는 ETF 마다 <b>지난 1년 동안 1주에 나온 분배금</b>을 오늘 가격으로 나눠 분배율을 내고, 넣을 금액과 계좌에 맞춰 1년에 받는 돈을 계산합니다. 줄을 누르면 계산 과정과 날짜별 분배 기록이 열립니다.</p>
+  </header>
+
+  <section class="card" id="ctl">
+    <label class="amt" for="amt">넣을 금액 (원)<input id="amt" inputmode="numeric" autocomplete="off" value="10,000,000"></label>
+    <div class="seg" id="presets" role="group" aria-label="금액 빠르게 고르기"></div>
+    <div class="ctl-row"><span class="lab">계좌 (분배금 세금)</span><div class="seg" id="acct" role="group" aria-label="계좌 고르기"></div>
+      <p class="guide" id="acct-note" style="margin:0"></p></div>
+  </section>
+
+  <section class="card">
+    <header><h2>한눈에 — 1년에 받는 분배금</h2></header>
+    <div class="seg" id="sort" role="group" aria-label="정렬"></div>
+    <div id="list"><div class="skeleton"></div></div>
+    <p class="guide" id="list-guide" style="margin:0"></p>
+  </section>
+
+  <details class="fold">
+    <summary><div class="sum"><b>표로 한 번에 보기</b><span>지금 금액·계좌 기준</span></div></summary>
+    <div class="body"><div class="scroll" id="table"></div></div>
+  </details>
+
+  <section class="card">
+    <header><h2>읽을 때 알아둘 것</h2></header>
+    <ol class="steps" id="notes"></ol>
+  </section>
+</div>
+<script src="ui.js"></script>
+<script>
+(async () => {
+  const { $, esc, ok, num, won } = U;
+  U.nav("");
+  let D;
+  try { D = await U.j("etf_div.json"); }
+  catch (e) { $("#list").innerHTML = `<p class="mut">분배금 자료를 아직 못 불러왔습니다 (${esc(e.message)}). 다음 매일 실행(17시 전후) 뒤에 채워집니다.</p>`; $("#asof").textContent = ""; return; }
+
+  const TAX = D.tax || { "일반": 0.154, "ISA": 0.099, "연금": 0.055 };
+  const TAXN = D.tax_note || {};
+  const ETF = (D.etfs || []).filter((e) => ok(e.price));
+  const order = Object.fromEntries((D.etfs || []).map((e, i) => [e.code, i]));
+  const LS = "rich.etfdiv.v1";
+  let st = { amt: 10_000_000, acct: "일반", sort: "yield" };
+  try { st = { ...st, ...JSON.parse(localStorage.getItem(LS) || "{}") }; } catch { /* 기억 못 해도 동작은 같다 */ }
+  const save = () => { try { localStorage.setItem(LS, JSON.stringify(st)); } catch { /* 무시 */ } };
+
+  const P = (v, d = 2) => (ok(v) ? `${(100 * v).toFixed(d)}%` : "—");
+  const PS = (v, d = 1) => (ok(v) ? `${v > 0 ? "+" : ""}${(100 * v).toFixed(d)}%` : "—");
+  const man = (v) => {                      // 1,234,567 → 123.5만 원
+    if (!ok(v)) return "—";
+    const a = Math.abs(v);
+    if (a >= 100_000_000) return `${(v / 100_000_000).toFixed(2).replace(/\.?0+$/, "")}억 원`;
+    if (a >= 10_000) return `${(v / 10_000).toFixed(a >= 1_000_000 ? 0 : 1).replace(/\.0$/, "")}만 원`;
+    return won(v);
+  };
+  const md = (d) => (d ? `${+d.slice(5, 7)}/${+d.slice(8, 10)}` : "");
+  const ymd = (d) => (d ? `${d.slice(2, 4)}.${d.slice(5, 7)}.${d.slice(8, 10)}` : "");
+
+  $("#asof").textContent = `가격 ${(ETF[0] || {}).price_date || ""} 종가 · 분배 기록 ${D.window?.from || ""} ~ ${D.window?.to || ""} · ${D.generated || ""} 갱신`;
+
+  // ── 입력 ──
+  const PRE = [[1_000_000, "100만"], [5_000_000, "500만"], [10_000_000, "1,000만"], [50_000_000, "5,000만"], [100_000_000, "1억"]];
+  $("#presets").innerHTML = PRE.map(([v, l]) => `<button type="button" data-v="${v}">${l}</button>`).join("");
+  $("#acct").innerHTML = Object.keys(TAX).map((k) => `<button type="button" data-v="${esc(k)}">${esc(k)} ${(100 * TAX[k]).toFixed(1)}%</button>`).join("");
+  $("#sort").innerHTML = [["yield", "분배율 높은 순"], ["net", "받는 돈 많은 순"], ["fee", "보수 낮은 순"], ["board", "대시보드 순서"]]
+    .map(([v, l]) => `<button type="button" data-v="${v}">${l}</button>`).join("");
+  const amtEl = $("#amt");
+  const fmtAmt = () => { amtEl.value = st.amt ? st.amt.toLocaleString("ko-KR") : ""; };
+  fmtAmt();
+  amtEl.addEventListener("input", () => {
+    const pos = amtEl.value.length - amtEl.selectionStart;
+    st.amt = Math.min(+String(amtEl.value).replace(/[^0-9]/g, "") || 0, 1e12);
+    fmtAmt();
+    try { const p = Math.max(0, amtEl.value.length - pos); amtEl.setSelectionRange(p, p); } catch { /* 일부 브라우저 */ }
+    save(); render();
+  });
+  const seg = (id, key) => $(id).addEventListener("click", (ev) => {
+    const b = ev.target.closest("button[data-v]"); if (!b) return;
+    st[key] = key === "amt" ? +b.dataset.v : b.dataset.v;
+    if (key === "amt") fmtAmt();
+    save(); render();
+  });
+  seg("#presets", "amt"); seg("#acct", "acct"); seg("#sort", "sort");
+
+  // ── 계산 ──
+  const calc = (e) => {
+    const rate = TAX[st.acct] ?? 0.154;
+    const shares = e.price > 0 ? Math.floor(st.amt / e.price) : 0;
+    const spent = shares * e.price;
+    const dps = ok(e.dps) ? e.dps : 0;
+    const gross = shares * dps;
+    const tax = gross * rate;
+    const net = gross - tax;
+    const feeCost = ok(e.fee) ? spent * e.fee / 100 : null;
+    const p1y = ok(e.r12m_price) ? e.price / (1 + e.r12m_price) : null;
+    const distOnPast = p1y ? dps / p1y : null;
+    return { rate, shares, spent, left: st.amt - spent, dps, gross, tax, net, month: net / 12, feeCost, p1y, distOnPast,
+             total: ok(e.r12m_price) && ok(distOnPast) ? e.r12m_price + distOnPast : null };
+  };
+
+  const detail = (e, c) => {
+    const pays = (e.payouts || []).slice().reverse();
+    const cut = D.window?.from || "";
+    const last = pays.filter((p) => p.d > cut), prev = pays.filter((p) => p.d <= cut);
+    const accName = st.acct === "연금" ? "연금계좌 (꺼낼 때 5.5%)" : `${st.acct} 계좌`;
+    const steps = [];
+    if (!c.shares) {
+      steps.push(`<b>${won(st.amt)}로는 1주도 못 삽니다.</b> 1주 가격 ${won(e.price)} (${esc(e.price_date || "")} 종가) — 금액을 늘려 보세요.`);
+    } else {
+      steps.push(`<b>몇 주를 사나</b><span class="eq">${num(st.amt)}원 ÷ 1주 ${num(e.price)}원 = <b>${num(c.shares)}주</b> (실제로 쓰는 돈 ${num(c.spent)}원 · 남는 돈 ${num(c.left)}원)</span>`);
+    }
+    if (!c.dps) {
+      steps.push(`<b>지난 1년 분배금이 없습니다.</b> ${/인버스|레버리지|2X/.test(e.name || "") ? "레버리지·인버스 ETF 는 보통 분배금을 주지 않습니다." : "이 기간에 분배한 기록이 없습니다."} 이 ETF 의 이익은 가격 변화에서만 나옵니다.`);
+    } else {
+      steps.push(`<b>1주당 1년 분배금 ${num(c.dps)}원</b><span class="eq">${D.window?.from ? ymd(D.window.from) + " 이후 " : "지난 1년 "}${e.n12 ?? last.length}번 분배한 금액을 더한 값 (아래 기록 · ${esc(e.dps_src || "")} 기준)${ok(e.dps_gap) ? ` · 다른 자료원과 ${num(e.dps_gap)}원 차이` : ""}</span>`);
+      steps.push(`<b>분배율 ${P(e.yield)}</b><span class="eq">${num(c.dps)}원 ÷ 오늘 가격 ${num(e.price)}원 = ${P(e.yield)} · 지금 사면 지난 1년만큼 받는다고 가정한 연 수익률(세전)</span>`);
+      if (c.shares) {
+        steps.push(`<b>1년 분배금 세전 ${won(c.gross)}</b><span class="eq">${num(c.shares)}주 × ${num(c.dps)}원 = ${num(c.gross)}원</span>`);
+        steps.push(`<b>세금 ${(100 * c.rate).toFixed(1)}% → 세후 ${won(c.net)}</b><span class="eq">${accName}: ${num(c.gross)}원 × ${(100 * c.rate).toFixed(1)}% = ${num(Math.round(c.tax))}원 · ${(e.n12 || 1) === 12 ? `매달 평균 ${won(c.month)}` : `한 번에 평균 ${num(Math.round(c.net / Math.max(1, e.n12 || 1)))}원 × ${e.n12 || 1}번 · 한 달로 치면 ${won(c.month)}`}</span>`);
+      }
+    }
+    if (ok(e.fee)) {
+      steps.push(`<b>비용: 총보수 연 ${e.fee}%</b><span class="eq">${c.shares ? `${num(c.spent)}원 × ${e.fee}% = 1년 약 ${won(c.feeCost)}.` : ""} 통장에서 따로 빠지지 않고 기준가(가격)에서 매일 조금씩 빠집니다 — 위 분배금은 이미 보수를 뗀 뒤의 금액입니다. 사고팔 때는 증권사 매매 수수료(앱마다 다름)가 들고, ETF 를 팔 때 증권거래세는 없습니다.</span>`);
+    }
+    if (ok(c.total)) {
+      steps.push(`<b>지난 1년 실제로 남은 것 ≈ ${PS(c.total)}</b><span class="eq">가격 ${PS(e.r12m_price)} + 분배 ${PS(c.distOnPast)} (1년 전 가격 ${num(Math.round(c.p1y))}원 기준, 세전) — 분배금이 나가는 날 가격이 그만큼 내려가므로 분배율만 보면 안 되고 둘을 함께 봐야 합니다.</span>`);
+    }
+    const rows = last.map((p) => `<tr><td>${ymd(p.d)}</td><td class="num">${num(p.a)}원</td><td class="num">${c.shares ? num(c.shares * p.a) + "원" : "—"}</td><td class="num">${c.shares ? num(Math.round(c.shares * p.a * (1 - c.rate))) + "원" : "—"}</td></tr>`).join("");
+    const prevSum = prev.reduce((s, p) => s + p.a, 0);
+    const trend = prev.length && c.dps ? `그 전 1년(${prev.length}번)은 1주당 ${num(prevSum)}원 → 지난 1년 ${num(c.dps)}원 (${PS(c.dps / prevSum - 1)}).` : "";
+    const meta = [e.issuer, e.base_index ? `기초지수 ${e.base_index}` : "", e.listed ? `상장 ${e.listed}` : "", e.aum ? `시가총액 ${e.aum}` : ""].filter(Boolean).map(esc).join(" · ");
+    return `<div class="detail">
+      <ol class="steps">${steps.map((s) => `<li><div>${s}</div></li>`).join("")}</ol>
+      ${rows ? `<div><h3 style="margin-bottom:4px">지난 1년 분배 기록 <span class="mut" style="font-weight:400">· 날짜 = 배당락일</span></h3>
+        <div class="scroll"><table class="pays"><thead><tr><th>배당락일</th><th class="num">1주당</th><th class="num">${c.shares ? num(c.shares) + "주 세전" : "세전"}</th><th class="num">세후 ${(100 * c.rate).toFixed(1)}%</th></tr></thead>
+        <tbody>${rows}<tr><td><b>합계</b></td><td class="num"><b>${num(last.reduce((s, p) => s + p.a, 0))}원</b></td><td class="num"><b>${c.shares ? won(c.gross) : "—"}</b></td><td class="num"><b>${c.shares ? won(c.net) : "—"}</b></td></tr></tbody></table></div>
+        <p class="guide" style="margin:4px 0 0">배당락일 전 거래일 장 마감까지 갖고 있어야 받습니다. 돈은 보통 며칠 뒤 계좌에 들어옵니다. ${trend}</p></div>` : ""}
+      ${meta ? `<p class="meta" style="margin:0">${meta}</p>` : ""}
+      ${e.stale ? `<p class="guide" style="margin:0;color:var(--orange)">이번 갱신에서 분배 자료를 못 받아 ${esc(e.stale)} 값을 쓰고 있습니다.</p>` : ""}
+    </div>`;
+  };
+
+  const sorters = {
+    yield: (a, b) => (b.yield || 0) - (a.yield || 0),
+    net: (a, b) => (calc(b).net - calc(a).net) || ((b.yield || 0) - (a.yield || 0)),
+    fee: (a, b) => (a.fee ?? 9) - (b.fee ?? 9),
+    board: (a, b) => order[a.code] - order[b.code],
+  };
+
+  const opened = new Set();
+  function render() {
+    for (const [id, key] of [["#presets", "amt"], ["#acct", "acct"], ["#sort", "sort"]])
+      $(id).querySelectorAll("button").forEach((b) => b.classList.toggle("on", String(st[key]) === b.dataset.v));
+    $("#acct-note").textContent = TAXN[st.acct] || "";
+    document.querySelectorAll("#list details[open]").forEach((d) => opened.add(d.dataset.code));
+    const list = ETF.slice().sort(sorters[st.sort] || sorters.yield);
+    $("#list").innerHTML = list.map((e) => {
+      const c = calc(e);
+      const fq = e.freq || "";
+      const right = !c.dps ? `<span class="none">분배 없음</span><span>보수 ${ok(e.fee) ? e.fee + "%" : "—"}</span>`
+        : c.shares ? `<b>${man(c.net)}</b><span>1년 세후 · 월 ${man(c.month)}</span>`
+        : `<b class="mut">1주 미만</b><span>1주 ${won(e.price)}</span>`;
+      return `<details class="etf" data-code="${esc(e.code)}" ${opened.has(e.code) ? "open" : ""}>
+        <summary><div class="main"><span class="t">${esc(e.name)} ${fq && fq !== "없음" ? `<span class="freq ${fq === "매달" ? "m" : ""}">${esc(fq)}</span>` : ""}</span>
+          <span class="s">분배율 ${c.dps ? P(e.yield) : "0%"} · 보수 ${ok(e.fee) ? e.fee + "%" : "—"} · 1주 ${num(e.price)}원 → 1년 ${num(c.dps)}원</span></div>
+          <div class="r">${right}</div></summary>${detail(e, c)}</details>`;
+    }).join("") || `<p class="mut">표시할 ETF 가 없습니다.</p>`;
+    const paying = list.filter((e) => calc(e).net > 0);
+    $("#list-guide").innerHTML = `${won(st.amt)}을 ETF 하나에 모두 넣었을 때 · ${esc(st.acct)} 계좌 세금 ${(100 * (TAX[st.acct] ?? 0)).toFixed(1)}% 뗀 뒤. 분배금은 <b>지난 1년 실제로 나온 금액</b>이라 앞으로 같은 금액이 나온다는 보장은 없습니다.${D.failed?.length ? ` · 이번에 자료를 못 받은 ETF: ${D.failed.map(esc).join(", ")}` : ""}`;
+
+    // 표
+    $("#table").innerHTML = `<table class="tot"><thead><tr><th>ETF</th><th class="num">1주 가격</th><th class="num">1주 1년 분배금</th><th class="num">분배율</th><th class="num">총보수</th><th>주기</th>
+      <th class="num">주수</th><th class="num">1년 세전</th><th class="num">세금</th><th class="num">1년 세후</th><th class="num">월 평균</th><th class="num">1년 보수</th><th class="num">지난 1년 가격</th></tr></thead><tbody>
+      ${list.map((e) => { const c = calc(e); return `<tr><td><b>${esc(e.name)}</b> <span class="mut">${esc(e.code)}</span></td><td class="num">${num(e.price)}</td><td class="num">${num(c.dps)}</td><td class="num">${P(e.yield)}</td>
+        <td class="num">${ok(e.fee) ? e.fee + "%" : "—"}</td><td>${esc(e.freq || "")}</td><td class="num">${num(c.shares)}</td><td class="num">${num(c.gross)}</td><td class="num">${num(Math.round(c.tax))}</td>
+        <td class="num"><b>${num(Math.round(c.net))}</b></td><td class="num">${num(Math.round(c.month))}</td><td class="num">${ok(c.feeCost) ? num(Math.round(c.feeCost)) : "—"}</td>
+        <td class="num ${U.cls(e.r12m_price)}">${PS(e.r12m_price)}</td></tr>`; }).join("")}</tbody></table>`;
+  }
+  render();
+
+  $("#notes").innerHTML = [
+    `<b>분배율 = 지난 1년 1주당 분배금 ÷ 오늘 가격.</b> 가격이 떨어지면 분배율은 올라 보이고, 회사들이 배당을 줄이면 다음 1년 분배금은 줄어듭니다. 미국 배당 ETF 의 원화 분배금은 환율에 따라서도 달라집니다.`,
+    `<b>분배금은 공짜 돈이 아닙니다.</b> 나가는 날(배당락일) 그만큼 가격이 내려갑니다. 그래서 각 ETF 를 열면 '가격 변화 + 분배'를 함께 보여 줍니다.`,
+    `<b>세금</b>: 분배금은 어느 ETF 든 배당소득입니다. 일반 계좌 15.4% · ISA 는 순이익 200만 원(서민형 400만 원)까지 세금 없고 넘는 몫 9.9% (여기서는 전부 9.9% 로 잡아 보수적) · 연금저축·IRP 는 받을 때 안 떼고 55~69세에 연금으로 꺼낼 때 5.5%. 한 해 금융소득이 2천만 원을 넘으면 종합과세로 더 낼 수 있습니다.`,
+    `<b>비용</b>: 총보수(운용·판매·수탁 보수 합)는 기준가에 매일 녹아 있어 따로 내지 않습니다. 앱의 '실부담비용'은 매매 비용 등이 더해져 총보수보다 조금 큽니다. 같은 지수를 따르는 ETF 라면 보수가 낮고 하루 거래대금이 큰 쪽이 유리합니다.`,
+    `<b>자료</b>: 1주당 1년 분배금·분배율·총보수는 네이버 증권 ETF 분석, 날짜별 분배 기록은 Yahoo Finance, 가격은 대시보드와 같은 전날 종가입니다. 매일 17시 전후 자동으로 다시 받습니다. 두 자료원의 1년 합이 다르면 네이버 값을 쓰고 차이를 적어 둡니다.`,
+  ].map((s) => `<li><div>${s}</div></li>`).join("");
+})();
+</script>
+</body>
+</html>
