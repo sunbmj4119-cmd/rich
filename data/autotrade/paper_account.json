@@ -1,5 +1,5 @@
 {
- "cash": 6603475.114999998,
+ "cash": 5721353.914999998,
  "positions": {
   "001450": {
    "shares": 26,
@@ -12,40 +12,52 @@
   "267250": {
    "shares": 7,
    "avg": 129093.35
+  },
+  "078930": {
+   "shares": 12,
+   "avg": 73510.1
   }
  },
  "pending": [
   {
-   "side": "buy",
-   "code": "078930",
-   "qty": 12,
-   "kind": "limit",
-   "limit": 74000,
-   "date": "2026-12-16"
+   "side": "sell",
+   "code": "001450",
+   "qty": 8,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-17"
+  },
+  {
+   "side": "sell",
+   "code": "267250",
+   "qty": 7,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-17"
   },
   {
    "side": "buy",
    "code": "088350",
-   "qty": 266,
+   "qty": 249,
    "kind": "limit",
-   "limit": 3590,
-   "date": "2026-12-16"
-  },
-  {
-   "side": "buy",
-   "code": "402340",
-   "qty": 1,
-   "kind": "limit",
-   "limit": 716000,
-   "date": "2026-12-16"
+   "limit": 3915,
+   "date": "2026-12-17"
   },
   {
    "side": "buy",
    "code": "005830",
-   "qty": 6,
+   "qty": 5,
    "kind": "limit",
-   "limit": 155600,
-   "date": "2026-12-16"
+   "limit": 168300,
+   "date": "2026-12-17"
+  },
+  {
+   "side": "buy",
+   "code": "009830",
+   "qty": 42,
+   "kind": "limit",
+   "limit": 22750,
+   "date": "2026-12-17"
   }
  ],
  "fills": [
@@ -452,6 +464,47 @@
    "kind": "limit",
    "limit": 77700,
    "date": "2026-12-15",
+   "status": "미체결(지정가 초과)",
+   "fill": null
+  },
+  {
+   "side": "buy",
+   "code": "078930",
+   "qty": 12,
+   "kind": "limit",
+   "limit": 74000,
+   "date": "2026-12-16",
+   "status": "체결",
+   "fill": 73400.0,
+   "fill_date": "2026-12-17"
+  },
+  {
+   "side": "buy",
+   "code": "088350",
+   "qty": 266,
+   "kind": "limit",
+   "limit": 3590,
+   "date": "2026-12-16",
+   "status": "미체결(지정가 초과)",
+   "fill": null
+  },
+  {
+   "side": "buy",
+   "code": "402340",
+   "qty": 1,
+   "kind": "limit",
+   "limit": 716000,
+   "date": "2026-12-16",
+   "status": "미체결(지정가 초과)",
+   "fill": null
+  },
+  {
+   "side": "buy",
+   "code": "005830",
+   "qty": 6,
+   "kind": "limit",
+   "limit": 155600,
+   "date": "2026-12-16",
    "status": "미체결(지정가 초과)",
    "fill": null
   }

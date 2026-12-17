@@ -1,6 +1,6 @@
 {
  "start": "2026-11-16",
- "data_until": "2026-12-16",
+ "data_until": "2026-12-17",
  "what": "그림자 기록 — 실제 돈 아님 (토스 도전자: 장기 추세 + 단기 눌림)",
  "score": {
   "r250x": 1,
@@ -22,35 +22,24 @@
  "rules": {
   "10자리": {
    "rule": "10자리 · 상위 10% 안이면 삼 · 상위 50% 밖이면 팜 · 최소 20일 보유",
-   "days": 21,
-   "equity": 200813,
-   "ret": 0.0041,
-   "ew_ret": 0.0181,
-   "mdd": -0.0108,
-   "invested": 0.089,
-   "trades": 0,
+   "days": 22,
+   "equity": 200663,
+   "ret": 0.0033,
+   "ew_ret": 0.0393,
+   "mdd": -0.0116,
+   "invested": 0.088,
+   "trades": 1,
    "holdings": [
     {
      "code": "032640",
      "name": "LG유플러스",
-     "share": 0.074,
-     "days": 10
-    },
-    {
-     "code": "047040",
-     "name": "대우건설",
-     "share": 0.055,
-     "days": 20
+     "share": 0.073,
+     "days": 11
     }
    ],
    "signal": {
-    "date": "2026-12-16",
-    "sell": [
-     {
-      "code": "047040",
-      "name": "대우건설"
-     }
-    ],
+    "date": "2026-12-17",
+    "sell": [],
     "buy_candidates": [
      {
       "code": "021240",
@@ -61,32 +50,36 @@
       "name": "KT&G"
      },
      {
-      "code": "078930",
-      "name": "GS"
+      "code": "180640",
+      "name": "한진칼"
      },
      {
       "code": "090430",
       "name": "아모레퍼시픽"
      },
      {
-      "code": "011200",
-      "name": "HMM"
+      "code": "003490",
+      "name": "대한항공"
      },
      {
-      "code": "138040",
-      "name": "메리츠금융지주"
+      "code": "316140",
+      "name": "우리금융지주"
      },
      {
-      "code": "005830",
-      "name": "DB손해보험"
+      "code": "000100",
+      "name": "유한양행"
      },
      {
-      "code": "047050",
-      "name": "포스코인터내셔널"
+      "code": "068270",
+      "name": "셀트리온"
      },
      {
-      "code": "180640",
-      "name": "한진칼"
+      "code": "078930",
+      "name": "GS"
+     },
+     {
+      "code": "003230",
+      "name": "삼양식품"
      }
     ]
    },
@@ -94,47 +87,47 @@
     "days": false,
     "beats_ew": false,
     "dd": true,
-    "vs_dm2": false,
+    "vs_dm2": true,
     "all": false
    }
   },
   "5자리": {
    "rule": "5자리 · 상위 5% 안이면 삼 · 상위 50% 밖이면 팜 · 최소 20일 보유",
-   "days": 21,
-   "equity": 203322,
-   "ret": 0.0166,
-   "ew_ret": 0.0181,
+   "days": 22,
+   "equity": 208022,
+   "ret": 0.0401,
+   "ew_ret": 0.0393,
    "mdd": -0.065,
-   "invested": 0.288,
+   "invested": 0.301,
    "trades": 0,
    "holdings": [
     {
      "code": "034020",
      "name": "두산에너빌리티",
-     "share": 0.228,
-     "days": 17
+     "share": 0.236,
+     "days": 18
     },
     {
      "code": "316140",
      "name": "우리금융지주",
-     "share": 0.138,
-     "days": 1
+     "share": 0.14,
+     "days": 2
     },
     {
      "code": "011200",
      "name": "HMM",
-     "share": 0.108,
-     "days": 15
+     "share": 0.11,
+     "days": 16
     },
     {
      "code": "323410",
      "name": "카카오뱅크",
-     "share": 0.104,
-     "days": 4
+     "share": 0.102,
+     "days": 5
     }
    ],
    "signal": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "sell": [
      {
       "code": "034020",
@@ -151,18 +144,22 @@
       "name": "KT&G"
      },
      {
-      "code": "078930",
-      "name": "GS"
+      "code": "180640",
+      "name": "한진칼"
      },
      {
       "code": "090430",
       "name": "아모레퍼시픽"
+     },
+     {
+      "code": "003490",
+      "name": "대한항공"
      }
     ]
    },
    "promote_check": {
     "days": false,
-    "beats_ew": false,
+    "beats_ew": true,
     "dd": true,
     "vs_dm2": true,
     "all": false
@@ -171,9 +168,9 @@
  },
  "dm2_same_window": {
   "start": "2026-11-16",
-  "days": 23,
-  "equity": 200907,
-  "ret": 0.0045,
+  "days": 24,
+  "equity": 200287,
+  "ret": 0.0014,
   "mdd": -0.0171,
   "aggr": 1.0,
   "holdings": {
@@ -181,5 +178,5 @@
   },
   "cash": 89222
  },
- "generated": "2026-12-16 19:20"
+ "generated": "2026-12-17 13:10"
 }

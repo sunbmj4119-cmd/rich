@@ -1,5 +1,5 @@
 {
- "cash": 4694142.240000001,
+ "cash": 1165657.4400000004,
  "positions": {
   "120110": {
    "shares": 25,
@@ -12,184 +12,28 @@
   "006360": {
    "shares": 30,
    "avg": 29343.95
+  },
+  "078930": {
+   "shares": 48,
+   "avg": 73510.1
   }
  },
  "pending": [
   {
    "side": "buy",
-   "code": "078930",
-   "qty": 12,
+   "code": "001450",
+   "qty": 20,
    "kind": "limit",
-   "limit": 74000,
-   "date": "2026-12-16"
-  },
-  {
-   "side": "buy",
-   "code": "402340",
-   "qty": 1,
-   "kind": "limit",
-   "limit": 716000,
-   "date": "2026-12-16"
+   "limit": 45050,
+   "date": "2026-12-17"
   },
   {
    "side": "buy",
    "code": "088350",
-   "qty": 253,
+   "qty": 21,
    "kind": "limit",
-   "limit": 3590,
-   "date": "2026-12-16"
-  },
-  {
-   "side": "buy",
-   "code": "001450",
-   "qty": 23,
-   "kind": "limit",
-   "limit": 37950,
-   "date": "2026-12-16"
-  },
-  {
-   "side": "buy",
-   "code": "005830",
-   "qty": 5,
-   "kind": "limit",
-   "limit": 155600,
-   "date": "2026-12-16"
-  },
-  {
-   "side": "buy",
-   "code": "078930",
-   "qty": 12,
-   "kind": "limit",
-   "limit": 74000,
-   "date": "2026-12-16"
-  },
-  {
-   "side": "buy",
-   "code": "402340",
-   "qty": 1,
-   "kind": "limit",
-   "limit": 716000,
-   "date": "2026-12-16"
-  },
-  {
-   "side": "buy",
-   "code": "088350",
-   "qty": 253,
-   "kind": "limit",
-   "limit": 3590,
-   "date": "2026-12-16"
-  },
-  {
-   "side": "buy",
-   "code": "001450",
-   "qty": 23,
-   "kind": "limit",
-   "limit": 37950,
-   "date": "2026-12-16"
-  },
-  {
-   "side": "buy",
-   "code": "005830",
-   "qty": 5,
-   "kind": "limit",
-   "limit": 155600,
-   "date": "2026-12-16"
-  },
-  {
-   "side": "buy",
-   "code": "078930",
-   "qty": 12,
-   "kind": "limit",
-   "limit": 74000,
-   "date": "2026-12-16"
-  },
-  {
-   "side": "buy",
-   "code": "402340",
-   "qty": 1,
-   "kind": "limit",
-   "limit": 716000,
-   "date": "2026-12-16"
-  },
-  {
-   "side": "buy",
-   "code": "088350",
-   "qty": 253,
-   "kind": "limit",
-   "limit": 3590,
-   "date": "2026-12-16"
-  },
-  {
-   "side": "buy",
-   "code": "001450",
-   "qty": 23,
-   "kind": "limit",
-   "limit": 37950,
-   "date": "2026-12-16"
-  },
-  {
-   "side": "buy",
-   "code": "005830",
-   "qty": 5,
-   "kind": "limit",
-   "limit": 155600,
-   "date": "2026-12-16"
-  },
-  {
-   "side": "buy",
-   "code": "078930",
-   "qty": 12,
-   "kind": "limit",
-   "limit": 74000,
-   "date": "2026-12-16"
-  },
-  {
-   "side": "buy",
-   "code": "001450",
-   "qty": 23,
-   "kind": "limit",
-   "limit": 37950,
-   "date": "2026-12-16"
-  },
-  {
-   "side": "buy",
-   "code": "005830",
-   "qty": 5,
-   "kind": "limit",
-   "limit": 155600,
-   "date": "2026-12-16"
-  },
-  {
-   "side": "buy",
-   "code": "010060",
-   "qty": 4,
-   "kind": "limit",
-   "limit": 191400,
-   "date": "2026-12-16"
-  },
-  {
-   "side": "buy",
-   "code": "009155",
-   "qty": 2,
-   "kind": "limit",
-   "limit": 347000,
-   "date": "2026-12-16"
-  },
-  {
-   "side": "buy",
-   "code": "028050",
-   "qty": 7,
-   "kind": "limit",
-   "limit": 66700,
-   "date": "2026-12-16"
-  },
-  {
-   "side": "buy",
-   "code": "088350",
-   "qty": 13,
-   "kind": "limit",
-   "limit": 3590,
-   "date": "2026-12-16"
+   "limit": 3915,
+   "date": "2026-12-17"
   }
  ],
  "fills": [
@@ -1402,6 +1246,230 @@
    "status": "체결",
    "fill": 29300.0,
    "fill_date": "2026-12-16"
+  },
+  {
+   "side": "buy",
+   "code": "078930",
+   "qty": 12,
+   "kind": "limit",
+   "limit": 74000,
+   "date": "2026-12-16",
+   "status": "체결",
+   "fill": 73400.0,
+   "fill_date": "2026-12-17"
+  },
+  {
+   "side": "buy",
+   "code": "402340",
+   "qty": 1,
+   "kind": "limit",
+   "limit": 716000,
+   "date": "2026-12-16",
+   "status": "미체결(지정가 초과)",
+   "fill": null
+  },
+  {
+   "side": "buy",
+   "code": "088350",
+   "qty": 253,
+   "kind": "limit",
+   "limit": 3590,
+   "date": "2026-12-16",
+   "status": "미체결(지정가 초과)",
+   "fill": null
+  },
+  {
+   "side": "buy",
+   "code": "001450",
+   "qty": 23,
+   "kind": "limit",
+   "limit": 37950,
+   "date": "2026-12-16",
+   "status": "미체결(지정가 초과)",
+   "fill": null
+  },
+  {
+   "side": "buy",
+   "code": "005830",
+   "qty": 5,
+   "kind": "limit",
+   "limit": 155600,
+   "date": "2026-12-16",
+   "status": "미체결(지정가 초과)",
+   "fill": null
+  },
+  {
+   "side": "buy",
+   "code": "078930",
+   "qty": 12,
+   "kind": "limit",
+   "limit": 74000,
+   "date": "2026-12-16",
+   "status": "체결",
+   "fill": 73400.0,
+   "fill_date": "2026-12-17"
+  },
+  {
+   "side": "buy",
+   "code": "402340",
+   "qty": 1,
+   "kind": "limit",
+   "limit": 716000,
+   "date": "2026-12-16",
+   "status": "미체결(지정가 초과)",
+   "fill": null
+  },
+  {
+   "side": "buy",
+   "code": "088350",
+   "qty": 253,
+   "kind": "limit",
+   "limit": 3590,
+   "date": "2026-12-16",
+   "status": "미체결(지정가 초과)",
+   "fill": null
+  },
+  {
+   "side": "buy",
+   "code": "001450",
+   "qty": 23,
+   "kind": "limit",
+   "limit": 37950,
+   "date": "2026-12-16",
+   "status": "미체결(지정가 초과)",
+   "fill": null
+  },
+  {
+   "side": "buy",
+   "code": "005830",
+   "qty": 5,
+   "kind": "limit",
+   "limit": 155600,
+   "date": "2026-12-16",
+   "status": "미체결(지정가 초과)",
+   "fill": null
+  },
+  {
+   "side": "buy",
+   "code": "078930",
+   "qty": 12,
+   "kind": "limit",
+   "limit": 74000,
+   "date": "2026-12-16",
+   "status": "체결",
+   "fill": 73400.0,
+   "fill_date": "2026-12-17"
+  },
+  {
+   "side": "buy",
+   "code": "402340",
+   "qty": 1,
+   "kind": "limit",
+   "limit": 716000,
+   "date": "2026-12-16",
+   "status": "미체결(지정가 초과)",
+   "fill": null
+  },
+  {
+   "side": "buy",
+   "code": "088350",
+   "qty": 253,
+   "kind": "limit",
+   "limit": 3590,
+   "date": "2026-12-16",
+   "status": "미체결(지정가 초과)",
+   "fill": null
+  },
+  {
+   "side": "buy",
+   "code": "001450",
+   "qty": 23,
+   "kind": "limit",
+   "limit": 37950,
+   "date": "2026-12-16",
+   "status": "미체결(지정가 초과)",
+   "fill": null
+  },
+  {
+   "side": "buy",
+   "code": "005830",
+   "qty": 5,
+   "kind": "limit",
+   "limit": 155600,
+   "date": "2026-12-16",
+   "status": "미체결(지정가 초과)",
+   "fill": null
+  },
+  {
+   "side": "buy",
+   "code": "078930",
+   "qty": 12,
+   "kind": "limit",
+   "limit": 74000,
+   "date": "2026-12-16",
+   "status": "체결",
+   "fill": 73400.0,
+   "fill_date": "2026-12-17"
+  },
+  {
+   "side": "buy",
+   "code": "001450",
+   "qty": 23,
+   "kind": "limit",
+   "limit": 37950,
+   "date": "2026-12-16",
+   "status": "미체결(지정가 초과)",
+   "fill": null
+  },
+  {
+   "side": "buy",
+   "code": "005830",
+   "qty": 5,
+   "kind": "limit",
+   "limit": 155600,
+   "date": "2026-12-16",
+   "status": "미체결(지정가 초과)",
+   "fill": null
+  },
+  {
+   "side": "buy",
+   "code": "010060",
+   "qty": 4,
+   "kind": "limit",
+   "limit": 191400,
+   "date": "2026-12-16",
+   "status": "미체결(지정가 초과)",
+   "fill": null
+  },
+  {
+   "side": "buy",
+   "code": "009155",
+   "qty": 2,
+   "kind": "limit",
+   "limit": 347000,
+   "date": "2026-12-16",
+   "status": "미체결(지정가 초과)",
+   "fill": null
+  },
+  {
+   "side": "buy",
+   "code": "028050",
+   "qty": 7,
+   "kind": "limit",
+   "limit": 66700,
+   "date": "2026-12-16",
+   "status": "미체결(지정가 초과)",
+   "fill": null
+  },
+  {
+   "side": "buy",
+   "code": "088350",
+   "qty": 13,
+   "kind": "limit",
+   "limit": 3590,
+   "date": "2026-12-16",
+   "status": "미체결(지정가 초과)",
+   "fill": null
   }
  ],
  "start": "2026-10-29",
@@ -1541,6 +1609,10 @@
   {
    "date": "2026-12-16",
    "equity": 9086642
+  },
+  {
+   "date": "2026-12-17",
+   "equity": 9039857
   }
  ]
 }
