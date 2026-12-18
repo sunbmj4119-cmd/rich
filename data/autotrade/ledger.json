@@ -4,7 +4,7 @@
   "006800": "2026-11-18",
   "001450": "2026-11-20",
   "078930": "2026-11-23",
-  "267250": "2026-11-23",
+  "267250": "2026-12-18",
   "120110": "2026-11-24",
   "402340": "2026-12-15",
   "002380": "2026-12-15",
@@ -14,22 +14,32 @@
  },
  "001450": {
   "entry_date": "2026-12-01",
-  "partial_done": false,
-  "last_shares": 26
+  "partial_done": true,
+  "last_shares": 18
  },
  "375500": {
   "entry_date": "2026-12-01",
   "partial_done": false,
   "last_shares": 20
  },
- "267250": {
-  "entry_date": "2026-12-02",
-  "partial_done": false,
-  "last_shares": 7
- },
  "078930": {
   "entry_date": "2026-12-17",
   "partial_done": false,
   "last_shares": 12
+ },
+ "088350": {
+  "entry_date": "2026-12-18",
+  "partial_done": false,
+  "last_shares": 249
+ },
+ "005830": {
+  "entry_date": "2026-12-18",
+  "partial_done": false,
+  "last_shares": 5
+ },
+ "009830": {
+  "entry_date": "2026-12-18",
+  "partial_done": false,
+  "last_shares": 42
  }
 }

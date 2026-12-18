@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-18",
+ "created": "2026-12-18T21:47:51+09:00",
+ "broker": "paper",
+ "equity": 9701277.454999998,
+ "cash": 4347337.454999997,
+ "orders": [
+  {
+   "side": "buy",
+   "code": "402340",
+   "name": "SK스퀘어",
+   "qty": 1,
+   "kind": "limit",
+   "price": 720000,
+   "ref_price": 713000.0,
+   "reason": "6위 · 모든 조건 통과 · 손절가 641,700원"
+  }
+ ],
+ "dropped": 0,
+ "issues": [],
+ "approval": "auto",
+ "status": "자동"
+}

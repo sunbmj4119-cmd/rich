@@ -1,59 +1,19 @@
 {
- "date": "2026-12-17",
- "created": "2026-12-17T22:09:43+09:00",
+ "date": "2026-12-18",
+ "created": "2026-12-18T21:47:51+09:00",
  "broker": "paper",
- "equity": 9748453.915,
- "cash": 5721353.914999998,
+ "equity": 9701277.454999998,
+ "cash": 4347337.454999997,
  "orders": [
   {
-   "side": "sell",
-   "code": "001450",
-   "name": "현대해상",
-   "qty": 8,
-   "kind": "market",
-   "price": null,
-   "ref_price": 44650.0,
-   "reason": "+26.1% 도달 — 보유의 33% 익절, 나머지는 트레일 -5%로 유지"
-  },
-  {
-   "side": "sell",
-   "code": "267250",
-   "name": "HD현대",
-   "qty": 7,
-   "kind": "market",
-   "price": null,
-   "ref_price": 148200.0,
-   "reason": "트레일 고점대비 -6.0% (폭 -5%, 고점수익 +22%)"
-  },
-  {
    "side": "buy",
-   "code": "088350",
-   "name": "한화생명",
-   "qty": 249,
+   "code": "402340",
+   "name": "SK스퀘어",
+   "qty": 1,
    "kind": "limit",
-   "price": 3915,
-   "ref_price": 3880.0,
-   "reason": "4위 · 모든 조건 통과 · 손절가 3,492원"
-  },
-  {
-   "side": "buy",
-   "code": "005830",
-   "name": "DB손해보험",
-   "qty": 5,
-   "kind": "limit",
-   "price": 168300,
-   "ref_price": 166700.0,
-   "reason": "5위 · 모든 조건 통과 · 손절가 150,030원"
-  },
-  {
-   "side": "buy",
-   "code": "009830",
-   "name": "한화솔루션",
-   "qty": 42,
-   "kind": "limit",
-   "price": 22750,
-   "ref_price": 22550.0,
-   "reason": "7위 · 모든 조건 통과 · 손절가 20,295원"
+   "price": 720000,
+   "ref_price": 713000.0,
+   "reason": "6위 · 모든 조건 통과 · 손절가 641,700원"
   }
  ],
  "dropped": 0,
