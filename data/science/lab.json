@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 20:53",
+ "generated": "2026-12-20 20:57",
  "hypotheses": [
   {
    "name": "단기 몫에 변동성 관리",
@@ -1662,9 +1662,9 @@
    "what": "국내 단기 후보 109개 + 고르는 방식 288가지 중 채택 규칙",
    "dsr": 0.729,
    "sr0_annual": 0.634,
-   "n_trials_all": 807360,
-   "dsr_all": 0.164,
-   "sr0_annual_all": 1.196,
+   "n_trials_all": 832080,
+   "dsr_all": 0.163,
+   "sr0_annual_all": 1.197,
    "random": {
     "n": 120,
     "live": 0.85,
