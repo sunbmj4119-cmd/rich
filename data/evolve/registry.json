@@ -18,19 +18,19 @@
   },
   "source": "초기 설정 (config/autotrade.yaml)",
   "fit": {
-   "fit": 0.1485,
+   "fit": 0.1528,
    "sharpe": 0.98,
-   "ann": 22.0,
+   "ann": 22.1,
    "mdd": -43.6,
    "trades": 986,
-   "adj": -0.0215
+   "adj": -0.0172
   },
   "forward": {
-   "days": 40,
+   "days": 41,
    "me": {
     "ann": null,
-    "total": -0.8,
-    "sharpe": -0.09,
+    "total": 0.4,
+    "sharpe": 0.21,
     "mdd": -6.9
    }
   }
@@ -63,30 +63,30 @@
    "status": "관찰 중",
    "source": "무학습 기준 (6요소 동일가중 + 기본 규칙)",
    "forward": {
-    "days": 40,
+    "days": 41,
     "me": {
      "ann": null,
-     "total": -10.3,
-     "sharpe": -2.32,
+     "total": -9.1,
+     "sharpe": -1.98,
      "mdd": -15.0
     },
     "champ": {
      "ann": null,
-     "total": -0.8,
-     "sharpe": -0.09,
+     "total": 0.4,
+     "sharpe": 0.21,
      "mdd": -6.9
     },
     "p": null,
     "msprt": {
-     "lambda": 1.091,
-     "mean_bp": -24.68,
-     "n": 40
+     "lambda": 1.083,
+     "mean_bp": -23.57,
+     "n": 41
     }
    },
    "fit_now": {
-    "fit": 0.0819,
-    "sharpe": 0.94,
-    "ann": 21.7,
+    "fit": 0.0869,
+    "sharpe": 0.95,
+    "ann": 21.9,
     "mdd": -39.8,
     "trades": 1082
    },
@@ -144,30 +144,30 @@
    "status": "관찰 중",
    "source": "주간 진화 · 수축 (기본값에서 멀수록 감점)",
    "forward": {
-    "days": 40,
+    "days": 41,
     "me": {
      "ann": null,
-     "total": -5.3,
-     "sharpe": -0.71,
+     "total": -4.3,
+     "sharpe": -0.52,
      "mdd": -17.1
     },
     "champ": {
      "ann": null,
-     "total": -0.8,
-     "sharpe": -0.09,
+     "total": 0.4,
+     "sharpe": 0.21,
      "mdd": -6.9
     },
     "p": null,
     "msprt": {
-     "lambda": 0.94,
-     "mean_bp": -9.92,
-     "n": 40
+     "lambda": 0.939,
+     "mean_bp": -9.73,
+     "n": 41
     }
    },
    "fit_now": {
-    "fit": 0.5236,
-    "sharpe": 1.0,
-    "ann": 26.2,
+    "fit": 0.5268,
+    "sharpe": 1.01,
+    "ann": 26.4,
     "mdd": -43.7,
     "trades": 1211
    },
@@ -225,30 +225,30 @@
    "status": "관찰 중",
    "source": "연속 진화 · 수축 (기본값에서 멀수록 감점)",
    "forward": {
-    "days": 40,
+    "days": 41,
     "me": {
      "ann": null,
-     "total": -9.9,
-     "sharpe": -1.36,
+     "total": -9.3,
+     "sharpe": -1.24,
      "mdd": -19.8
     },
     "champ": {
      "ann": null,
-     "total": -0.8,
-     "sharpe": -0.09,
+     "total": 0.4,
+     "sharpe": 0.21,
      "mdd": -6.9
     },
     "p": null,
     "msprt": {
-     "lambda": 0.978,
-     "mean_bp": -21.76,
-     "n": 40
+     "lambda": 0.982,
+     "mean_bp": -22.3,
+     "n": 41
     }
    },
    "fit_now": {
-    "fit": 0.4394,
-    "sharpe": 0.93,
-    "ann": 23.4,
+    "fit": 0.4422,
+    "sharpe": 0.94,
+    "ann": 23.6,
     "mdd": -41.3,
     "trades": 1224
    },
@@ -306,30 +306,30 @@
    "status": "관찰 중",
    "source": "주간 진화 · 수축 (기본값에서 멀수록 감점)",
    "forward": {
-    "days": 40,
+    "days": 41,
     "me": {
      "ann": null,
-     "total": -6.7,
-     "sharpe": -0.96,
+     "total": -6.0,
+     "sharpe": -0.82,
      "mdd": -16.7
     },
     "champ": {
      "ann": null,
-     "total": -0.8,
-     "sharpe": -0.09,
+     "total": 0.4,
+     "sharpe": 0.21,
      "mdd": -6.9
     },
     "p": null,
     "msprt": {
-     "lambda": 0.949,
-     "mean_bp": -13.56,
-     "n": 40
+     "lambda": 0.95,
+     "mean_bp": -14.09,
+     "n": 41
     }
    },
    "fit_now": {
-    "fit": 0.5012,
-    "sharpe": 0.98,
-    "ann": 24.6,
+    "fit": 0.5043,
+    "sharpe": 0.99,
+    "ann": 24.7,
     "mdd": -43.2,
     "trades": 1186
    },
@@ -354,5 +354,5 @@
   }
  ],
  "retired": [],
- "n_evaluated": 2585913
+ "n_evaluated": 2602739
 }
