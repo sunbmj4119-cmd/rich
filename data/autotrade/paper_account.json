@@ -26,16 +26,7 @@
    "avg": 22583.825
   }
  },
- "pending": [
-  {
-   "side": "buy",
-   "code": "402340",
-   "qty": 1,
-   "kind": "limit",
-   "limit": 720000,
-   "date": "2026-12-18"
-  }
- ],
+ "pending": [],
  "fills": [
   {
    "side": "buy",
@@ -540,6 +531,16 @@
    "status": "체결",
    "fill": 22550.0,
    "fill_date": "2026-12-18"
+  },
+  {
+   "side": "buy",
+   "code": "402340",
+   "qty": 1,
+   "kind": "limit",
+   "limit": 720000,
+   "date": "2026-12-18",
+   "status": "미체결(지정가 초과)",
+   "fill": null
   }
  ]
 }
