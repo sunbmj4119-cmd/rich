@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-22",
+ "created": "2026-12-23T01:21:25+09:00",
+ "broker": "paper",
+ "equity": 9756517.454999998,
+ "cash": 4347337.454999997,
+ "orders": [],
+ "dropped": 0,
+ "issues": [],
+ "approval": "auto",
+ "status": "자동"
+}

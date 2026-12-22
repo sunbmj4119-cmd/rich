@@ -1,37 +1,8 @@
 {
- "made": "2026-12-21",
+ "made": "2026-12-22",
  "model": "S:MOM:10:BAND:none",
- "orders": [
-  {
-   "side": "sell",
-   "code": "TGT",
-   "qty": 3.2131,
-   "est_price": 159.28,
-   "sleeve": "us"
-  },
-  {
-   "side": "sell",
-   "code": "GILD",
-   "qty": 4.4614,
-   "est_price": 154.56,
-   "sleeve": "us"
-  },
-  {
-   "side": "buy",
-   "code": "AMT",
-   "usd": 694.38,
-   "est_price": 197.7,
-   "sleeve": "us"
-  },
-  {
-   "side": "buy",
-   "code": "PLTR",
-   "usd": 694.38,
-   "est_price": 206.8,
-   "sleeve": "us"
-  }
- ],
- "equity_usd": 6943.84,
+ "orders": [],
+ "equity_usd": 7042.95,
  "target": [
   "ABBV",
   "AMGN",
@@ -51,40 +22,40 @@
   ],
   "sleeves": {
    "us": {
-    "days": 37,
-    "sr_star": 0.508,
+    "days": 38,
+    "sr_star": 0.509,
     "vol_star": 0.1848,
     "review": false,
     "action": "ACTIVE",
     "size": 1.0,
     "why": [
-     "정상 — 감쇠 누적 23% (100% 면 경보) · 낙폭 -9.1% (경고선 -12.8%)"
+     "정상 — 감쇠 누적 19% (100% 면 경보) · 낙폭 -9.1% (경고선 -13.0%)"
     ],
     "cusum": {
-     "S": 0.2438,
-     "h": 1.0622,
-     "level": 0.229,
+     "S": 0.2055,
+     "h": 1.0639,
+     "level": 0.193,
      "alarms": 0,
      "last_alarm_idx": null,
-     "detect_days_if_zero": 844,
+     "detect_days_if_zero": 843,
      "false_alarm_years": 7.0
     },
     "dd": {
      "now": -0.0914,
-     "p95": -0.128,
-     "p99": -0.1688
+     "p95": -0.1297,
+     "p99": -0.1663
     },
     "expect": {
-     "sr_bt": 1.016,
+     "sr_bt": 1.019,
      "vol": 0.1848,
      "src": "미국 추세 상위 10 2016~",
-     "sr_star": 0.508
+     "sr_star": 0.509
     }
    }
   },
   "log": [],
-  "orders_before": 4,
-  "orders_after": 4,
+  "orders_before": 0,
+  "orders_after": 0,
   "limits": {
    "decay_action": "alert",
    "drawdown_action": "alert",
