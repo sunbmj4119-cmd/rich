@@ -1,19 +1,48 @@
 {
- "made": "2026-12-22",
+ "made": "2026-12-24",
  "model": "S:MOM:10:BAND:none",
- "orders": [],
- "equity_usd": 7042.95,
+ "orders": [
+  {
+   "side": "sell",
+   "code": "PG",
+   "qty": 4.1489,
+   "est_price": 175.63,
+   "sleeve": "us"
+  },
+  {
+   "side": "sell",
+   "code": "LLY",
+   "qty": 0.5074,
+   "est_price": 1346.27,
+   "sleeve": "us"
+  },
+  {
+   "side": "buy",
+   "code": "DHR",
+   "usd": 715.03,
+   "est_price": 238.03,
+   "sleeve": "us"
+  },
+  {
+   "side": "buy",
+   "code": "VZ",
+   "usd": 715.03,
+   "est_price": 51.25,
+   "sleeve": "us"
+  }
+ ],
+ "equity_usd": 7150.27,
  "target": [
   "ABBV",
   "AMGN",
   "AMT",
+  "DHR",
   "DIS",
-  "LLY",
   "MA",
-  "PG",
   "PLTR",
   "TMO",
-  "V"
+  "V",
+  "VZ"
  ],
  "risk": {
   "state": "ACTIVE",
@@ -22,19 +51,19 @@
   ],
   "sleeves": {
    "us": {
-    "days": 38,
+    "days": 40,
     "sr_star": 0.511,
     "vol_star": 0.1847,
     "review": false,
     "action": "ACTIVE",
     "size": 1.0,
     "why": [
-     "정상 — 감쇠 누적 19% (100% 면 경보) · 낙폭 -9.1% (경고선 -13.0%)"
+     "정상 — 감쇠 누적 16% (100% 면 경보) · 낙폭 -9.1% (경고선 -13.2%)"
     ],
     "cusum": {
-     "S": 0.2065,
+     "S": 0.1655,
      "h": 1.0673,
-     "level": 0.193,
+     "level": 0.155,
      "alarms": 0,
      "last_alarm_idx": null,
      "detect_days_if_zero": 841,
@@ -42,8 +71,8 @@
     },
     "dd": {
      "now": -0.0914,
-     "p95": -0.1297,
-     "p99": -0.1662
+     "p95": -0.132,
+     "p99": -0.1752
     },
     "expect": {
      "sr_bt": 1.023,
@@ -54,8 +83,8 @@
    }
   },
   "log": [],
-  "orders_before": 0,
-  "orders_after": 0,
+  "orders_before": 4,
+  "orders_after": 4,
   "limits": {
    "decay_action": "alert",
    "drawdown_action": "alert",

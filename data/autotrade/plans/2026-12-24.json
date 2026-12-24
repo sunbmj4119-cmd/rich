@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-24",
+ "created": "2026-12-25T01:11:16+09:00",
+ "broker": "paper",
+ "equity": 9905537.454999998,
+ "cash": 4347337.454999997,
+ "orders": [
+  {
+   "side": "buy",
+   "code": "357780",
+   "name": "솔브레인",
+   "qty": 4,
+   "kind": "limit",
+   "price": 233500,
+   "ref_price": 231500.0,
+   "reason": "10위 · 모든 조건 통과 · 손절가 208,350원"
+  }
+ ],
+ "dropped": 0,
+ "issues": [],
+ "approval": "auto",
+ "status": "자동"
+}

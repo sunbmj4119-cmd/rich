@@ -26,7 +26,16 @@
    "avg": 22583.825
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "side": "buy",
+   "code": "357780",
+   "qty": 4,
+   "kind": "limit",
+   "limit": 233500,
+   "date": "2026-12-24"
+  }
+ ],
  "fills": [
   {
    "side": "buy",
