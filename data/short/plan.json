@@ -126,7 +126,7 @@
   "sleeves": {
    "live": {
     "days": 43,
-    "sr_star": 0.43,
+    "sr_star": 0.426,
     "vol_star": 0.2864,
     "review": false,
     "action": "ACTIVE",
@@ -135,29 +135,29 @@
      "정상 — 감쇠 누적 1% (100% 면 경보) · 낙폭 -4.2% (경고선 -21.1%)"
     ],
     "cusum": {
-     "S": 0.0119,
-     "h": 0.9256,
+     "S": 0.0118,
+     "h": 0.9184,
      "level": 0.013,
      "alarms": 0,
      "last_alarm_idx": null,
-     "detect_days_if_zero": 929,
+     "detect_days_if_zero": 934,
      "false_alarm_years": 7.0
     },
     "dd": {
      "now": -0.042,
-     "p95": -0.2113,
-     "p99": -0.2538
+     "p95": -0.2114,
+     "p99": -0.2539
     },
     "expect": {
-     "sr_bt": 0.861,
+     "sr_bt": 0.853,
      "vol": 0.2864,
      "src": "short_lab 채택 규칙 2019~",
-     "sr_star": 0.43
+     "sr_star": 0.426
     }
    },
    "aw": {
     "days": 43,
-    "sr_star": 0.559,
+    "sr_star": 0.562,
     "vol_star": 0.0585,
     "review": false,
     "action": "ACTIVE",
@@ -166,12 +166,12 @@
      "정상 — 감쇠 누적 13% (100% 면 경보) · 낙폭 -2.1% (경고선 -4.5%)"
     ],
     "cusum": {
-     "S": 0.1503,
-     "h": 1.1475,
+     "S": 0.1513,
+     "h": 1.1524,
      "level": 0.131,
      "alarms": 0,
      "last_alarm_idx": null,
-     "detect_days_if_zero": 795,
+     "detect_days_if_zero": 792,
      "false_alarm_years": 7.0
     },
     "dd": {
@@ -180,11 +180,11 @@
      "p99": -0.0565
     },
     "expect": {
-     "sr_bt": 1.118,
+     "sr_bt": 1.124,
      "vol": 0.0585,
      "src": "전천후 혼합 2016~",
      "sr_oos": 0.985,
-     "sr_star": 0.559
+     "sr_star": 0.562
     }
    }
   },

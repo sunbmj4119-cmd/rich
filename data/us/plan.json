@@ -4,41 +4,27 @@
  "orders": [
   {
    "side": "sell",
-   "code": "PG",
-   "qty": 4.1489,
-   "est_price": 175.63,
-   "sleeve": "us"
-  },
-  {
-   "side": "sell",
    "code": "LLY",
    "qty": 0.5074,
-   "est_price": 1346.27,
-   "sleeve": "us"
-  },
-  {
-   "side": "buy",
-   "code": "DHR",
-   "usd": 715.03,
-   "est_price": 238.03,
+   "est_price": 1349.81,
    "sleeve": "us"
   },
   {
    "side": "buy",
    "code": "VZ",
-   "usd": 715.03,
-   "est_price": 51.25,
+   "usd": 717.64,
+   "est_price": 51.29,
    "sleeve": "us"
   }
  ],
- "equity_usd": 7150.27,
+ "equity_usd": 7176.4,
  "target": [
   "ABBV",
   "AMGN",
   "AMT",
-  "DHR",
   "DIS",
   "MA",
+  "PG",
   "PLTR",
   "TMO",
   "V",
@@ -52,7 +38,7 @@
   "sleeves": {
    "us": {
     "days": 40,
-    "sr_star": 0.511,
+    "sr_star": 0.515,
     "vol_star": 0.1847,
     "review": false,
     "action": "ACTIVE",
@@ -61,30 +47,30 @@
      "정상 — 감쇠 누적 16% (100% 면 경보) · 낙폭 -9.1% (경고선 -13.2%)"
     ],
     "cusum": {
-     "S": 0.1655,
-     "h": 1.0673,
+     "S": 0.167,
+     "h": 1.0741,
      "level": 0.155,
      "alarms": 0,
      "last_alarm_idx": null,
-     "detect_days_if_zero": 841,
+     "detect_days_if_zero": 837,
      "false_alarm_years": 7.0
     },
     "dd": {
      "now": -0.0914,
-     "p95": -0.132,
-     "p99": -0.1752
+     "p95": -0.1319,
+     "p99": -0.1751
     },
     "expect": {
-     "sr_bt": 1.023,
+     "sr_bt": 1.03,
      "vol": 0.1847,
      "src": "미국 추세 상위 10 2016~",
-     "sr_star": 0.511
+     "sr_star": 0.515
     }
    }
   },
   "log": [],
-  "orders_before": 4,
-  "orders_after": 4,
+  "orders_before": 2,
+  "orders_after": 2,
   "limits": {
    "decay_action": "alert",
    "drawdown_action": "alert",

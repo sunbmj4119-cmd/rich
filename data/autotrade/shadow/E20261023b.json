@@ -42,6 +42,14 @@
    "kind": "limit",
    "limit": 214000,
    "date": "2026-12-24"
+  },
+  {
+   "side": "buy",
+   "code": "068270",
+   "qty": 1,
+   "kind": "limit",
+   "limit": 214000,
+   "date": "2026-12-24"
   }
  ],
  "fills": [
