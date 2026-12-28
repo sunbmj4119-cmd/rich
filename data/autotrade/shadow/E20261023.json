@@ -26,7 +26,48 @@
    "avg": 3865.7900000000004
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "side": "sell",
+   "code": "180640",
+   "qty": 15,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-28"
+  },
+  {
+   "side": "buy",
+   "code": "005830",
+   "qty": 4,
+   "kind": "limit",
+   "limit": 179600,
+   "date": "2026-12-28"
+  },
+  {
+   "side": "buy",
+   "code": "192820",
+   "qty": 2,
+   "kind": "limit",
+   "limit": 335500,
+   "date": "2026-12-28"
+  },
+  {
+   "side": "buy",
+   "code": "028050",
+   "qty": 12,
+   "kind": "limit",
+   "limit": 68900,
+   "date": "2026-12-28"
+  },
+  {
+   "side": "buy",
+   "code": "010060",
+   "qty": 1,
+   "kind": "limit",
+   "limit": 199200,
+   "date": "2026-12-28"
+  }
+ ],
  "fills": [
   {
    "side": "buy",
@@ -1646,6 +1687,10 @@
   {
    "date": "2026-12-24",
    "equity": 9151750
+  },
+  {
+   "date": "2026-12-28",
+   "equity": 8840905
   }
  ]
 }
