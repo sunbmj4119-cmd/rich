@@ -155,7 +155,8 @@ tr.pick td:first-child { box-shadow: inset 3px 0 0 var(--green) }
   const eok = (v) => (ok(v) ? (v >= 1e8 ? `${num(v / 1e8, v >= 1e10 ? 0 : 1)}억` : `${num(v / 1e4, 0)}만`) : "—");
   const md = (s) => { if (!s) return "—"; const d = new Date(s + "T00:00:00"); return `${d.getMonth() + 1}월 ${d.getDate()}일 (${"일월화수목금토"[d.getDay()]})`; };
   const load = async (f) => { try { return await U.j(f); } catch { return null; } };
-  const [isa, toss, res, goal] = await Promise.all([load("isa.json"), load("toss.json"), load("research_all.json"), load("income_goal.json")]);
+  const [isa, toss, res, goal, edv] = await Promise.all([load("isa.json"), load("toss.json"), load("research_all.json"), load("income_goal.json"), load("div_hub.json")]);
+  const DV = {}; ((edv && edv.items) || []).forEach((e) => (DV[e.c] = e));
   $("#sub").textContent = `ISA 는 내가 따라 하고, 토스는 시스템이 자동으로 · 자료 ${isa?.data_until || "—"} 장 마감 기준 · 매일 갱신`;
 
   /* ── 맨 위 한눈에 ── */
@@ -247,15 +248,17 @@ tr.pick td:first-child { box-shadow: inset 3px 0 0 var(--green) }
 
     // ETF 표
     const et = isa.etfs || [];
+    const dvy = (e) => { const d = DV[e.code]; return d && d.y != null ? `${(100 * d.y).toFixed(2)}%` : "—"; };
+    const dvf = (e) => { const d = DV[e.code]; return d && d.fee != null ? `${d.fee}%` : "—"; };
     const row = (e) => `<tr><td><b>${esc(e.name)}</b><div class="mut small">${esc(e.code)} · ${esc(e.note || e.group || "")}</div></td>
-      ${e.have ? `<td class="num">${num(e.price)}</td><td class="num ${C(e.r1m)}">${P(e.r1m)}</td><td class="num ${C(e.r6m)}">${P(e.r6m)}</td><td class="num ${C(e.r12m)}">${P(e.r12m)}</td>
+      ${e.have ? `<td class="num">${num(e.price)}</td><td class="num">${dvy(e)}</td><td class="num">${dvf(e)}</td><td class="num ${C(e.r1m)}">${P(e.r1m)}</td><td class="num ${C(e.r6m)}">${P(e.r6m)}</td><td class="num ${C(e.r12m)}">${P(e.r12m)}</td>
       <td class="num neg">${P(e.mdd1y, 0)}</td><td class="num">${P(e.vol1y, 0, false)}</td><td class="num">${eok(e.value20)}</td><td>${e.above200 === null ? "—" : e.above200 ? "위" : "아래"}</td>`
-        : `<td colspan="8" class="mut">자료 없음 — 다음 수집 때 채워집니다 (코드가 바뀌었으면 여기 이름이 다르게 나옵니다)</td>`}</tr>`;
-    const grp = (t, list) => list.length ? `<tr><td colspan="9" style="background:var(--soft);font-weight:700">${t}</td></tr>${list.map(row).join("")}` : "";
+        : `<td colspan="10" class="mut">자료 없음 — 다음 수집 때 채워집니다 (코드가 바뀌었으면 여기 이름이 다르게 나옵니다)</td>`}</tr>`;
+    const grp = (t, list) => list.length ? `<tr><td colspan="11" style="background:var(--soft);font-weight:700">${t}</td></tr>${list.map(row).join("")}` : "";
     $("#isa-etf").innerHTML = `<header><h2>ETF 고르는 법 · 지금 지표</h2><span class="mut small">${esc(isa.data_until)}</span></header>
       <div class="note">고배당이면서 비용이 적고 오래 들고 가기 좋은 것: ① 같은 지수라면 <b>총보수가 낮고</b> (앱의 '총보수'·'실부담비용') ② <b>하루 거래대금이 큰</b> 것 (사고팔 때 손해가 적음)
-        ③ 분배금은 꺼내지 않고 다시 사기 ④ 상장 3년 이상. 분배금 수익률과 총보수는 이 화면 자료로 잴 수 없어 앱에서 확인합니다.</div>
-      <div class="scroll"><table><thead><tr><th>ETF</th><th class="num">종가</th><th class="num">1달</th><th class="num">6달</th><th class="num">1년</th><th class="num">1년 최대낙폭</th><th class="num">변동성</th><th class="num">거래대금/일</th><th>200일선</th></tr></thead>
+        ③ 분배금은 꺼내지 않고 다시 사기 ④ 상장 3년 이상. 분배율 = 지난 1년 1주당 분배금 ÷ 종가 (세전) · 금액별로 1년에 얼마 받는지는 <a href="dividend.html">배당 모음 화면</a>에서 계산해 볼 수 있습니다.</div>
+      <div class="scroll"><table><thead><tr><th>ETF</th><th class="num">종가</th><th class="num">분배율</th><th class="num">총보수</th><th class="num">1달</th><th class="num">6달</th><th class="num">1년</th><th class="num">1년 최대낙폭</th><th class="num">변동성</th><th class="num">거래대금/일</th><th>200일선</th></tr></thead>
       <tbody>${grp("핵심 후보 · 고배당", et.filter((e) => /고배당|배당/.test(e.group || "")))}${grp("회전 후보 6개 + 피난처", et.filter((e) => e.rot || e.safe))}${grp("그 밖에", et.filter((e) => !/배당/.test(e.group || "") && !e.rot && !e.safe))}</tbody></table></div>
       <p class="guide">거래대금 = 최근 20일 평균 (종가 × 거래량). 미국 배당 ETF(SOL·TIGER 미국배당다우존스)는 상장이 짧아(2022~2023) 계획의 핵심으로는 넣지 않고 '다른 후보'로만 봅니다.</p>`;
 

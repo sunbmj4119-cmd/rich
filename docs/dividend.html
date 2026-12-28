@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>배당 모음 — ETF·주식</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="ui.css">
+<style>
+.hhead { display: flex; flex-direction: column; gap: 8px; padding: 6px 4px 4px }
+.hhead h1 { font-size: 24px; line-height: 1.32 }
+.hhead .lead { color: var(--mut); font-size: 14.5px; line-height: 1.6; margin: 0 }
+.field { display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: var(--mut); font-weight: 600 }
+.field input { font: inherit; font-weight: 700; padding: 10px 14px; border-radius: 12px; border: 0; background: var(--soft); color: var(--fg);
+  font-variant-numeric: tabular-nums; width: 100%; font-size: 16px }
+.field input.big { font-size: 22px; font-weight: 800 }
+.field input:focus-visible { outline: 2px solid var(--blue); outline-offset: 1px }
+.lab { font-size: 13px; color: var(--mut); font-weight: 600 }
+.grp { display: flex; flex-direction: column; gap: 7px }
+.chips { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 2px; scrollbar-width: none }
+.chips::-webkit-scrollbar { display: none }
+.chips button { flex: none; font: inherit; font-size: 13px; font-weight: 600; border: 0; border-radius: 999px; padding: 6px 12px; background: var(--soft);
+  color: var(--mut); cursor: pointer; white-space: nowrap }
+.chips button.on { background: var(--fg); color: var(--card) }
+.chips button small { font-weight: 500; opacity: .75; margin-left: 3px }
+.chips button:focus-visible { outline: 2px solid var(--blue); outline-offset: 1px }
+.stat { font-size: 13px; color: var(--mut); font-variant-numeric: tabular-nums }
+.it { border-bottom: 1px solid var(--line) }
+.it:last-child { border-bottom: 0 }
+.it > summary { list-style: none; display: flex; align-items: center; gap: 12px; padding-block: 12px; cursor: pointer; min-height: 60px; color: var(--fg); font-size: inherit }
+.it > summary::-webkit-details-marker { display: none }
+.it > summary:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; border-radius: 8px }
+.it .main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px }
+.it .t { font-weight: 700; font-size: 15px; letter-spacing: -0.02em; overflow-wrap: anywhere }
+.it .tags { display: flex; gap: 4px; flex-wrap: wrap }
+.it .s { font-size: 12.5px; color: var(--mut); font-variant-numeric: tabular-nums }
+.it .r { text-align: right; flex-shrink: 0; display: flex; flex-direction: column; align-items: flex-end; gap: 1px; font-variant-numeric: tabular-nums }
+.it .r .y { font-size: 16px; font-weight: 800 }
+.it .r span { font-size: 12px; color: var(--mut) }
+.tg { font-size: 11px; font-weight: 700; border-radius: 5px; padding: 1px 6px; background: var(--soft); color: var(--mut); white-space: nowrap }
+.tg.etf { background: var(--down-bg); color: var(--blue) }
+.tg.stk { background: var(--pos-bg); color: var(--green) }
+.tg.m { color: var(--green) }
+.tg.warn { color: var(--orange) }
+.detail { display: flex; flex-direction: column; gap: 12px; padding: 2px 0 16px }
+.steps { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; counter-reset: st }
+.steps li { display: grid; grid-template-columns: 22px 1fr; gap: 8px; padding: 8px 0; border-top: 1px dashed var(--line); font-size: 14px; line-height: 1.55 }
+.steps li:first-child { border-top: 0 }
+.steps li::before { counter-increment: st; content: counter(st); width: 20px; height: 20px; border-radius: 50%; background: var(--soft); color: var(--mut);
+  font-size: 11.5px; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-top: 1px }
+.steps .eq { display: block; font-variant-numeric: tabular-nums; color: var(--mut); font-size: 13px }
+.kv { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: var(--line); border-radius: 12px; overflow: hidden }
+.kv div { background: var(--card); padding: 8px 10px; display: flex; flex-direction: column; gap: 1px; min-width: 0 }
+.kv span { font-size: 11.5px; color: var(--mut) }
+.kv b { font-size: 14px; font-variant-numeric: tabular-nums; overflow-wrap: anywhere }
+.kv .wide { grid-column: span 2 }
+h3.sub { font-size: 14px; margin: 0 0 4px }
+.pays td:first-child, .pays th:first-child { text-align: left }
+.tot td:first-child, .tot th:first-child { text-align: left; position: sticky; left: 0; background: var(--card); max-width: 180px }
+.more { font: inherit; font-weight: 700; width: 100%; padding: 12px; border: 0; border-radius: 12px; background: var(--soft); color: var(--fg); cursor: pointer }
+.more:focus-visible { outline: 2px solid var(--blue) }
+.skeleton { height: 120px; border-radius: 20px; background: var(--soft); opacity: .6 }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="nav" id="topnav" aria-label="페이지"></nav>
+  <header class="hhead">
+    <span class="eyebrow" id="asof">불러오는 중…</span>
+    <h1>배당 모음 — ETF·주식 한곳에</h1>
+    <p class="lead">분배금·배당이 나오는 ETF 와 대형주를 모았습니다. <b>지난 1년 실제로 나온 배당</b>을 오늘 가격으로 나눈 분배율, 들고 있는 동안의 비용, 흔들림·규모 같은 특성으로 고르고 정렬할 수 있습니다. 줄을 누르면 내 금액으로 계산한 과정과 날짜별 기록이 열립니다.</p>
+  </header>
+
+  <section class="card">
+    <label class="field" for="amt">넣을 금액 (원)<input id="amt" class="big" inputmode="numeric" autocomplete="off" value="10,000,000"></label>
+    <div class="chips" id="presets" role="group" aria-label="금액 빠르게 고르기"></div>
+    <div class="grp"><span class="lab">계좌 (배당 세금)</span><div class="chips" id="acct" role="group" aria-label="계좌"></div>
+      <p class="guide" id="acct-note" style="margin:0"></p></div>
+  </section>
+
+  <section class="card">
+    <header><h2>고르기</h2></header>
+    <label class="field" for="q">이름·코드 찾기<input id="q" type="search" autocomplete="off" placeholder="예: 고배당, 미국배당, 커버드콜, 금융, 005930"></label>
+    <div class="grp"><span class="lab">종류</span><div class="chips" id="kind" role="group" aria-label="종류"></div></div>
+    <div class="grp"><span class="lab" id="cat-lab">분류</span><div class="chips" id="cat" role="group" aria-label="분류"></div></div>
+    <div class="grp"><span class="lab">주기</span><div class="chips" id="freq" role="group" aria-label="주기"></div></div>
+    <div class="grp"><span class="lab">조건</span><div class="chips" id="flags" role="group" aria-label="조건"></div></div>
+    <div class="grp"><span class="lab">정렬</span><div class="chips" id="sort" role="group" aria-label="정렬"></div></div>
+  </section>
+
+  <section class="card">
+    <header><h2 id="list-h">목록</h2></header>
+    <p class="stat" id="stat" style="margin:0"></p>
+    <div id="list"><div class="skeleton"></div></div>
+    <button class="more" id="more" type="button" hidden></button>
+  </section>
+
+  <details class="fold">
+    <summary><div class="sum"><b>표로 한 번에 보기</b><span>지금 고른 것 · 금액·계좌 기준 (위에서부터 200개)</span></div></summary>
+    <div class="body"><div class="scroll" id="table"></div></div>
+  </details>
+
+  <section class="card">
+    <header><h2>읽을 때 알아둘 것</h2></header>
+    <ol class="steps" id="notes"></ol>
+  </section>
+</div>
+<script src="ui.js"></script>
+<script>
+(async () => {
+  const { $, esc, ok, num, won } = U;
+  U.nav("");
+  let D;
+  try { D = await U.j("div_hub.json"); }
+  catch (e) { $("#list").innerHTML = `<p class="mut">배당 자료를 아직 못 불러왔습니다 (${esc(e.message)}). 다음 매일 실행(17시 전후) 뒤에 채워집니다.</p>`; $("#asof").textContent = ""; return; }
+
+  const TAX = D.tax || { "일반": 0.154, "ISA": 0.099, "연금": 0.055 };
+  const TAXN = D.tax_note || {};
+  const SELL = D.sell_tax || { "ETF": 0, "주식": 0.002 };
+  const ALL = (D.items || []).filter((e) => ok(e.p) && e.dps > 0);
+  const LS = "rich.divhub.v1";
+  const DEF = { amt: 10_000_000, acct: "일반", kind: "전체", cat: "전체", freq: "전체", sort: "y", flags: ["old"], q: "" };
+  let st = { ...DEF };
+  try { st = { ...st, ...JSON.parse(localStorage.getItem(LS) || "{}") }; } catch { /* 기억 못 해도 동작은 같다 */ }
+  st.q = "";
+  const save = () => { try { const { q, ...rest } = st; localStorage.setItem(LS, JSON.stringify(rest)); } catch { /* 무시 */ } };
+
+  const P = (v, d = 2) => (ok(v) ? `${(100 * v).toFixed(d)}%` : "—");
+  const PS = (v, d = 1) => (ok(v) ? `${v > 0 ? "+" : ""}${(100 * v).toFixed(d)}%` : "—");
+  const man = (v) => {
+    if (!ok(v)) return "—";
+    const a = Math.abs(v);
+    if (a >= 100_000_000) return `${(v / 100_000_000).toFixed(2).replace(/\.?0+$/, "")}억 원`;
+    if (a >= 10_000) return `${(v / 10_000).toFixed(a >= 1_000_000 ? 0 : 1).replace(/\.0$/, "")}만 원`;
+    return won(v);
+  };
+  const eok = (v) => (!ok(v) ? "—" : v >= 10_000 ? `${(v / 10_000).toFixed(v >= 100_000 ? 0 : 1).replace(/\.0$/, "")}조 원` : `${num(Math.round(v))}억 원`);
+  const ymd = (d) => (d ? `${d.slice(2, 4)}.${d.slice(5, 7)}.${d.slice(8, 10)}` : "");
+  const ym = (s) => (s ? `${s.slice(2, 4)}.${s.slice(5, 7)}` : "");
+
+  const nE = ALL.filter((e) => e.k === "ETF").length, nS = ALL.length - nE;
+  const pd = ALL.map((e) => e.pd).filter(Boolean).sort().pop() || "";
+  $("#asof").textContent = `ETF ${nE}개 · 주식 ${nS}개 · 가격 ${pd} · ${D.generated || ""} 갱신`;
+
+  // ── 고르기 항목 ──
+  const PRE = [[1_000_000, "100만"], [5_000_000, "500만"], [10_000_000, "1,000만"], [50_000_000, "5,000만"], [100_000_000, "1억"]];
+  const KINDS = ["전체", "ETF", "주식"];
+  const FREQS = [["전체", "전체"], ["매달", "매달"], ["분기", "분기"], ["반년·1년", "반년·1년"]];
+  const FLAGS = [["old", "상장 1년 넘은 것"], ["plus", "1년 총수익 플러스"], ["calm", "덜 흔들림 (변동성 20% 아래)"], ["liq", "거래 많음 (하루 10억 원↑)"],
+                 ["nospec", "특별배당 빼기"], ["dash", "대시보드 ETF·종목만"]];
+  const SORTS = [["y", "분배율 높은"], ["net", "받는 돈 많은"], ["tr", "1년 총수익 높은"], ["fee", "비용 낮은"], ["g", "배당 많이 는"],
+                 ["vol", "덜 흔들리는"], ["aum", "규모 큰"]];
+  const btns = (arr) => arr.map(([v, l, n]) => `<button type="button" data-v="${esc(v)}">${esc(l)}${n != null ? `<small>${n}</small>` : ""}</button>`).join("");
+  $("#presets").innerHTML = btns(PRE.map(([v, l]) => [v, l]));
+  $("#acct").innerHTML = btns(Object.keys(TAX).map((k) => [k, `${k} ${(100 * TAX[k]).toFixed(1)}%`]));
+  $("#kind").innerHTML = btns(KINDS.map((k) => [k, k, k === "전체" ? ALL.length : k === "ETF" ? nE : nS]));
+  $("#freq").innerHTML = btns(FREQS);
+  $("#flags").innerHTML = btns(FLAGS);
+  $("#sort").innerHTML = btns(SORTS);
+
+  const amtEl = $("#amt");
+  const fmtAmt = () => { amtEl.value = st.amt ? st.amt.toLocaleString("ko-KR") : ""; };
+  fmtAmt();
+  amtEl.addEventListener("input", () => {
+    const pos = amtEl.value.length - amtEl.selectionStart;
+    st.amt = Math.min(+String(amtEl.value).replace(/[^0-9]/g, "") || 0, 1e12);
+    fmtAmt();
+    try { const p = Math.max(0, amtEl.value.length - pos); amtEl.setSelectionRange(p, p); } catch { /* 일부 브라우저 */ }
+    save(); render();
+  });
+  let qT;
+  $("#q").addEventListener("input", (ev) => { clearTimeout(qT); qT = setTimeout(() => { st.q = ev.target.value.trim(); shown = PAGE; render(); }, 150); });
+  const on = (id, key, multi) => $(id).addEventListener("click", (ev) => {
+    const b = ev.target.closest("button[data-v]"); if (!b) return;
+    const v = key === "amt" ? +b.dataset.v : b.dataset.v;
+    if (multi) { const s = new Set(st[key]); s.has(v) ? s.delete(v) : s.add(v); st[key] = [...s]; }
+    else st[key] = v;
+    if (key === "amt") fmtAmt();
+    if (key === "kind") st.cat = "전체";
+    if (key !== "amt" && key !== "acct") shown = PAGE;
+    save(); render();
+  });
+  on("#presets", "amt"); on("#acct", "acct"); on("#kind", "kind"); on("#cat", "cat"); on("#freq", "freq"); on("#flags", "flags", true); on("#sort", "sort");
+
+  // ── 계산 ──
+  const calc = (e) => {
+    const rate = TAX[st.acct] ?? 0.154;
+    const shares = e.p > 0 ? Math.floor(st.amt / e.p) : 0;
+    const spent = shares * e.p;
+    const gross = shares * e.dps;
+    const tax = gross * rate;
+    const net = gross - tax;
+    const feeCost = e.k === "ETF" && ok(e.fee) ? spent * e.fee / 100 : 0;
+    const sellCost = spent * (SELL[e.k] ?? 0);
+    return { rate, shares, spent, left: st.amt - spent, gross, tax, net, month: net / 12, feeCost, sellCost };
+  };
+  const costPct = (e) => (e.k === "ETF" ? (ok(e.fee) ? e.fee / 100 : null) : 0);   // 들고 있는 동안 1년 비용
+
+  const filtered = () => {
+    const q = st.q.toLowerCase();
+    const fl = new Set(st.flags);
+    return ALL.filter((e) => {
+      if (st.kind !== "전체" && e.k !== st.kind) return false;
+      const catOf = st.kind === "주식" ? e.sec : e.cat;
+      if (st.cat !== "전체" && catOf !== st.cat) return false;
+      if (st.freq === "매달" && e.freq !== "매달") return false;
+      if (st.freq === "분기" && e.freq !== "분기") return false;
+      if (st.freq === "반년·1년" && !["반년", "1년 1번"].includes(e.freq)) return false;
+      if (fl.has("old") && (e.young || !ok(e.r1y))) return false;
+      if (fl.has("plus") && !(e.tr > 0)) return false;
+      if (fl.has("calm") && !(e.vol < 0.2)) return false;
+      if (fl.has("liq") && !(e.tv >= 10)) return false;
+      if (fl.has("nospec") && e.spec) return false;
+      if (fl.has("dash") && !(e.dash || e.k === "주식")) return false;
+      if (q && !(`${e.n} ${e.c} ${e.cat} ${e.sec || ""} ${e.idx || ""} ${e.iss || ""}`.toLowerCase().includes(q))) return false;
+      return true;
+    });
+  };
+  const SORTF = {
+    y: (a, b) => b.y - a.y,
+    net: (a, b) => calc(b).net - calc(a).net || b.y - a.y,
+    tr: (a, b) => (b.tr ?? -9) - (a.tr ?? -9),
+    fee: (a, b) => (costPct(a) ?? 9) - (costPct(b) ?? 9) || b.y - a.y,
+    g: (a, b) => (b.g ?? -9) - (a.g ?? -9),
+    vol: (a, b) => (a.vol ?? 9) - (b.vol ?? 9),
+    aum: (a, b) => (b.aum ?? 0) - (a.aum ?? 0),
+  };
+
+  const tagsOf = (e) => {
+    const t = [`<span class="tg ${e.k === "ETF" ? "etf" : "stk"}">${e.k}</span>`, `<span class="tg">${esc(e.k === "주식" ? e.sec || "주식" : e.cat)}</span>`];
+    if (e.freq) t.push(`<span class="tg ${e.freq === "매달" ? "m" : ""}">${esc(e.freq)}</span>`);
+    if (e.hedge) t.push(`<span class="tg">환헤지</span>`);
+    if (e.spec) t.push(`<span class="tg warn">특별배당 포함</span>`);
+    if (e.young) t.push(`<span class="tg warn">상장 1년 미만</span>`);
+    if (e.stale) t.push(`<span class="tg warn">지난 자료</span>`);
+    return t.join("");
+  };
+
+  const traits = (e) => {
+    const out = [];
+    if (e.cat === "커버드콜·인컴") out.push("커버드콜: 오를 몫 일부를 팔아 분배금을 만듭니다. 분배율이 높아도 오르는 장에서 덜 오르고, 내릴 땐 거의 같이 내립니다. '가격+배당' 총수익을 꼭 같이 보세요.");
+    if (e.cat === "채권·금리") out.push("채권·금리: 덜 흔들리지만 분배금이 금리를 따라 움직입니다. 금리가 오르면 가격이 내립니다(만기가 길수록 더).");
+    if (e.cat === "리츠·인프라") out.push("리츠·인프라: 임대료·이용료로 배당을 줍니다. 금리가 오르면 가격이 약한 편입니다.");
+    if (e.cat === "해외 배당주" || e.reg === "해외") out.push(e.hedge ? "해외 자산이지만 환헤지(H)라 환율 영향을 줄였습니다." : "해외 자산이라 원·달러 환율이 오르면(원화 약세) 원화 분배금과 가격이 함께 오르고, 내리면 함께 줄어듭니다.");
+    if (e.cat === "레버리지·인버스") out.push("레버리지·인버스: 분배금은 우연히 남은 이자 몫일 뿐 배당 목적 상품이 아닙니다. 오래 들면 손해 보기 쉽습니다.");
+    if (e.spec) out.push(`이번 1년에 평소의 5배가 넘는 1회 배당(${num(e.spec)}원)이 들어 있습니다. 특별배당이면 다음 1년에는 그만큼 줄 수 있습니다.`);
+    if (e.young) out.push("상장 1년이 안 돼 1년치 분배가 다 쌓이지 않았습니다. 분배율이 실제보다 낮거나 들쭉날쭉할 수 있습니다.");
+    if (ok(e.g) && e.g >= 0.3) out.push(`그 전 1년보다 배당이 ${PS(e.g, 0)} 늘었습니다.`);
+    if (ok(e.g) && e.g <= -0.2) out.push(`그 전 1년보다 배당이 ${PS(e.g, 0)} 줄었습니다.`);
+    if (e.k === "주식" && ok(e.payout) && e.payout > 0.8) out.push(`배당성향 ${P(e.payout, 0)}: 번 돈 대부분을 배당으로 줘서 이익이 줄면 배당이 깎이기 쉽습니다.`);
+    return out;
+  };
+
+  const detail = (e, c) => {
+    const pays = (e.pays || []).slice().reverse();
+    const key = e.win ? e.win[0] : "";
+    const inWin = (d) => key && d.slice(0, 7) >= key;
+    const last = pays.filter((p) => inWin(p[0])), prev = pays.filter((p) => !inWin(p[0]));
+    const nm = e.k === "ETF" ? "분배금" : "배당금";
+    const steps = [];
+    if (!c.shares) steps.push(`<b>${won(st.amt)}로는 1주도 못 삽니다.</b> 1주 ${won(e.p)} (${esc(e.pd || "")}) — 금액을 늘려 보세요.`);
+    else steps.push(`<b>몇 주를 사나</b><span class="eq">${num(st.amt)}원 ÷ 1주 ${num(e.p)}원 = <b>${num(c.shares)}주</b> (실제로 쓰는 돈 ${num(c.spent)}원 · 남는 돈 ${num(c.left)}원)</span>`);
+    steps.push(`<b>1주당 1년 ${nm} ${num(e.dps)}원</b><span class="eq">${e.win ? `${ym(e.win[0])} ~ ${ym(e.win[1])} ` : ""}${e.n12}번 나온 금액의 합 (아래 기록)${ok(e.gap) ? ` · 네이버 ${e.k === "주식" ? "최근 결산 주당배당금" : "1년 분배금"} ${num(e.dpsN)}원` : ""}</span>`);
+    steps.push(`<b>분배율 ${P(e.y)}</b><span class="eq">${num(e.dps)}원 ÷ 오늘 가격 ${num(e.p)}원 · 앞으로도 지난 1년만큼 나온다고 가정한 연 수익률(세전)</span>`);
+    if (c.shares) {
+      steps.push(`<b>1년 ${nm} 세전 ${won(c.gross)}</b><span class="eq">${num(c.shares)}주 × ${num(e.dps)}원</span>`);
+      steps.push(`<b>세금 ${(100 * c.rate).toFixed(1)}% → 세후 ${won(c.net)}</b><span class="eq">${esc(st.acct)} 계좌: − ${num(Math.round(c.tax))}원 · ${e.n12 >= 10 ? `매달 평균 ${won(c.month)}` : `${e.n12}번에 나눠 받음 · 한 달로 치면 ${won(c.month)}`}</span>`);
+    }
+    if (e.k === "ETF") {
+      steps.push(`<b>비용: 총보수 연 ${ok(e.fee) ? e.fee + "%" : "—"}</b><span class="eq">${c.shares && ok(e.fee) ? `${num(c.spent)}원 × ${e.fee}% = 1년 약 ${won(c.feeCost)}. ` : ""}통장에서 따로 빠지지 않고 기준가에서 매일 조금씩 빠집니다(분배금은 보수를 뗀 뒤 금액). 팔 때 증권거래세 없음 · 매매 수수료는 증권사마다 다름.</span>`);
+    } else {
+      steps.push(`<b>비용: 들고 있는 동안 0원</b><span class="eq">주식은 보수가 없습니다. 대신 팔 때 증권거래세 ${(100 * (SELL["주식"] ?? 0.002)).toFixed(2)}%${c.shares ? ` (지금 금액이면 약 ${won(c.sellCost)})` : ""} · 매매 수수료는 증권사마다 다름. 연금계좌에서는 개별 주식을 살 수 없습니다.</span>`);
+    }
+    if (ok(e.tr)) steps.push(`<b>지난 1년 실제로 남은 것 ≈ ${PS(e.tr)}</b><span class="eq">가격 ${PS(e.r1y)} + ${nm} ${PS(e.tr - e.r1y)} (1년 전 가격 ${num(Math.round(e.p1y))}원 기준, 세전) — 배당락일에 가격이 그만큼 내려가므로 둘을 함께 봐야 합니다.</span>`);
+
+    const kv = [
+      ["종류 · 분류", `${e.k} · ${e.k === "주식" ? e.sec || "" : e.cat}`],
+      ["지역", `${e.reg || "국내"}${e.hedge ? " · 환헤지" : ""}`],
+      ["주기 · 나오는 달", `${e.freq} · ${(e.mon || []).join(", ")}월`],
+      ["그 전 1년 대비", ok(e.g) ? `${PS(e.g)} (${num(e.prev)} → ${num(e.dps)}원)` : "비교 자료 없음"],
+      ["1년 비용", e.k === "ETF" ? (ok(e.fee) ? `총보수 ${e.fee}%` : "—") : `보수 없음 · 팔 때 ${(100 * (SELL["주식"] ?? 0.002)).toFixed(2)}%`],
+      ["가격+배당 1년", ok(e.tr) ? PS(e.tr) : "—"],
+      ["변동성 (연)", ok(e.vol) ? P(e.vol, 0) : "—"],
+      ["1년 최대 낙폭", ok(e.mdd) ? P(e.mdd, 0) : "—"],
+      ["시가총액", eok(e.aum)],
+      ["하루 거래대금", ok(e.tv) ? `${num(e.tv)}억 원` : "—"],
+    ];
+    if (e.k === "ETF") kv.push(["운용사", e.iss || "—"], ["상장일", e.lst || "—"], ["기초지수", e.idx || "—", 1]);
+    else kv.push(["PER · PBR", `${ok(e.per) ? e.per + "배" : "—"} · ${ok(e.pbr) ? e.pbr + "배" : "—"}`], ["배당성향", ok(e.payout) ? `${P(e.payout, 0)} (1년 배당 ÷ EPS)` : "—"]);
+    const tr = traits(e);
+    const rows = last.map((p) => `<tr><td>${ymd(p[0])}</td><td class="num">${num(p[1])}원</td><td class="num">${c.shares ? num(Math.round(c.shares * p[1])) + "원" : "—"}</td><td class="num">${c.shares ? num(Math.round(c.shares * p[1] * (1 - c.rate))) + "원" : "—"}</td></tr>`).join("");
+    const prevSum = prev.reduce((s, p) => s + p[1], 0);
+    return `<div class="detail">
+      <ol class="steps">${steps.map((s) => `<li><div>${s}</div></li>`).join("")}</ol>
+      ${tr.length ? `<div><h3 class="sub">특성</h3><ul class="guide" style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:4px">${tr.map((s) => `<li>${esc(s)}</li>`).join("")}</ul></div>` : ""}
+      <div class="kv">${kv.map(([k, v, w]) => `<div class="${w ? "wide" : ""}"><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join("")}</div>
+      ${rows ? `<div><h3 class="sub">지난 1년 ${nm} 기록 <span class="mut" style="font-weight:400">· 날짜 = 배당락일</span></h3>
+        <div class="scroll"><table class="pays"><thead><tr><th>배당락일</th><th class="num">1주당</th><th class="num">${c.shares ? num(c.shares) + "주 세전" : "세전"}</th><th class="num">세후</th></tr></thead>
+        <tbody>${rows}<tr><td><b>합계</b></td><td class="num"><b>${num(e.dps)}원</b></td><td class="num"><b>${c.shares ? won(c.gross) : "—"}</b></td><td class="num"><b>${c.shares ? won(c.net) : "—"}</b></td></tr></tbody></table></div>
+        <p class="guide" style="margin:4px 0 0">배당락일 전 거래일 장 마감까지 갖고 있어야 받습니다. 돈은 며칠~몇 주 뒤 들어옵니다(주식은 주주총회 뒤라 더 늦을 수 있음).${prev.length ? ` 그 전 1년(${prev.length}번)은 1주당 ${num(prevSum)}원.` : ""}</p></div>` : ""}
+    </div>`;
+  };
+
+  const PAGE = 60;
+  let shown = PAGE;
+  const opened = new Set();
+  function render() {
+    for (const [id, key] of [["#presets", "amt"], ["#acct", "acct"], ["#kind", "kind"], ["#freq", "freq"], ["#sort", "sort"]])
+      $(id).querySelectorAll("button").forEach((b) => b.classList.toggle("on", String(st[key]) === b.dataset.v));
+    $("#flags").querySelectorAll("button").forEach((b) => b.classList.toggle("on", st.flags.includes(b.dataset.v)));
+    $("#acct-note").textContent = TAXN[st.acct] || "";
+    // 분류 버튼 (종류에 따라: ETF 분류 / 주식 섹터)
+    const base = ALL.filter((e) => st.kind === "전체" || e.k === st.kind);
+    const cnt = {};
+    base.forEach((e) => { const k = st.kind === "주식" ? e.sec || "기타" : e.cat; cnt[k] = (cnt[k] || 0) + 1; });
+    const cats = Object.entries(cnt).sort((a, b) => b[1] - a[1]);
+    $("#cat-lab").textContent = st.kind === "주식" ? "업종" : "분류";
+    $("#cat").innerHTML = btns([["전체", "전체", base.length], ...cats.map(([k, n]) => [k, k, n])]);
+    $("#cat").querySelectorAll("button").forEach((b) => b.classList.toggle("on", st.cat === b.dataset.v));
+
+    document.querySelectorAll("#list details[open]").forEach((d) => opened.add(d.dataset.c));
+    const list = filtered().sort(SORTF[st.sort] || SORTF.y);
+    const ys = list.map((e) => e.y).sort((a, b) => a - b);
+    const med = ys.length ? ys[Math.floor(ys.length / 2)] : null;
+    $("#stat").innerHTML = list.length
+      ? `${list.length}개 · 분배율 가운데 값 ${P(med)} · ${won(st.amt)}을 하나에 모두 넣었을 때 ${esc(st.acct)} 계좌 세후 기준`
+      : "조건에 맞는 것이 없습니다. 조건을 줄여 보세요.";
+    $("#list").innerHTML = list.slice(0, shown).map((e) => {
+      const c = calc(e);
+      const cost = e.k === "ETF" ? `보수 ${ok(e.fee) ? e.fee + "%" : "—"}` : "보수 없음";
+      return `<details class="it" data-c="${esc(e.c)}" ${opened.has(e.c) ? "open" : ""}>
+        <summary><div class="main"><span class="t">${esc(e.n)}</span><span class="tags">${tagsOf(e)}</span>
+          <span class="s">${cost} · 1년 총수익 ${PS(e.tr)} · 변동성 ${ok(e.vol) ? P(e.vol, 0) : "—"}</span></div>
+          <div class="r"><span class="y">${P(e.y)}</span><span>${c.shares ? `세후 ${man(c.net)}/년` : "1주 미만"}</span></div></summary>${detail(e, c)}</details>`;
+    }).join("");
+    const rest = list.length - shown;
+    $("#more").hidden = rest <= 0;
+    $("#more").textContent = `더 보기 (${num(rest)}개 남음)`;
+
+    $("#table").innerHTML = `<table class="tot"><thead><tr><th>이름</th><th>종류</th><th>분류</th><th>주기</th><th class="num">가격</th><th class="num">1주 1년 배당</th><th class="num">분배율</th>
+      <th class="num">1년 비용</th><th class="num">주수</th><th class="num">1년 세후</th><th class="num">월 평균</th><th class="num">1년 총수익</th><th class="num">변동성</th><th class="num">최대 낙폭</th><th class="num">배당 변화</th><th class="num">시가총액</th></tr></thead><tbody>
+      ${list.slice(0, 200).map((e) => { const c = calc(e); return `<tr><td><b>${esc(e.n)}</b> <span class="mut">${esc(e.c)}</span></td><td>${e.k}</td><td>${esc(e.k === "주식" ? e.sec || "" : e.cat)}</td><td>${esc(e.freq)}</td>
+        <td class="num">${num(e.p)}</td><td class="num">${num(e.dps)}</td><td class="num"><b>${P(e.y)}</b></td><td class="num">${e.k === "ETF" ? (ok(e.fee) ? e.fee + "%" : "—") : "0%"}</td>
+        <td class="num">${num(c.shares)}</td><td class="num">${num(Math.round(c.net))}</td><td class="num">${num(Math.round(c.month))}</td><td class="num ${U.cls(e.tr)}">${PS(e.tr)}</td>
+        <td class="num">${ok(e.vol) ? P(e.vol, 0) : "—"}</td><td class="num">${ok(e.mdd) ? P(e.mdd, 0) : "—"}</td><td class="num ${U.cls(e.g)}">${PS(e.g, 0)}</td><td class="num">${eok(e.aum)}</td></tr>`; }).join("")}</tbody></table>`;
+  }
+  $("#more").addEventListener("click", () => { shown += PAGE; render(); });
+  render();
+
+  $("#notes").innerHTML = [
+    `<b>대상</b>: ${esc(D.scope?.etf || "")}, 그리고 ${esc(D.scope?.stock || "")}. 매일 17시 전후 다시 받습니다.`,
+    `<b>분배율 = 지난 1년 1주당 배당 ÷ 오늘 가격.</b> '지난 1년'은 마지막 배당이 나온 달까지 12개월입니다. 가격이 떨어지면 분배율이 올라 보이고, 회사가 배당을 줄이면 다음 1년 배당은 줄어듭니다.`,
+    `<b>분배율이 높다고 남는 게 많은 건 아닙니다.</b> 배당락일에 그만큼 가격이 내려가고, 커버드콜은 오를 몫을 팔아 분배금을 만듭니다. 각 줄의 '1년 총수익(가격+배당)'을 같이 보세요. '상장 1년 넘은 것'은 기본으로 켜 두었습니다.`,
+    `<b>비용</b>: ETF 는 총보수가 기준가에 매일 녹아 있어 따로 내지 않고, 팔 때 증권거래세가 없습니다. 주식은 들고 있는 비용이 없고 팔 때 증권거래세 ${(100 * (SELL["주식"] ?? 0.002)).toFixed(2)}% 를 냅니다. 매매 수수료는 증권사마다 다릅니다.`,
+    `<b>세금</b>: 배당·분배금은 배당소득입니다. 일반 계좌 15.4% · ISA 는 순이익 200만 원(서민형 400만 원)까지 세금 없고 넘는 몫 9.9% (여기서는 전부 9.9% 로 보수적) · 연금저축·IRP 는 55~69세에 연금으로 꺼낼 때 5.5% (개별 주식은 연금계좌에서 못 삼). 한 해 금융소득이 2천만 원을 넘으면 종합과세로 더 낼 수 있습니다.`,
+    `<b>자료</b>: 날짜별 배당·종가는 Yahoo Finance, 총보수·운용사·PER·PBR·시가총액은 네이버 증권입니다. 1년 합이 네이버 값과 1원 넘게 다르면 펼친 화면에 둘 다 적습니다(주식의 네이버 값은 최근 결산 기준이라 다를 수 있음).`,
+  ].map((s) => `<li><div>${s}</div></li>`).join("");
+})();
+</script>
+</body>
+</html>
