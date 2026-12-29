@@ -21,17 +21,13 @@
   "316140": "2026-12-16",
   "005830": "2026-12-16",
   "088350": "2026-12-16",
-  "005930": "2026-12-16"
+  "005930": "2026-12-16",
+  "180640": "2026-12-29"
  },
  "120110": {
   "entry_date": "2026-11-23",
   "partial_done": false,
   "last_shares": 25
- },
- "180640": {
-  "entry_date": "2026-12-15",
-  "partial_done": false,
-  "last_shares": 15
  },
  "006360": {
   "entry_date": "2026-12-16",
@@ -52,5 +48,15 @@
   "entry_date": "2026-12-18",
   "partial_done": false,
   "last_shares": 21
+ },
+ "005830": {
+  "entry_date": "2026-12-29",
+  "partial_done": false,
+  "last_shares": 4
+ },
+ "192820": {
+  "entry_date": "2026-12-29",
+  "partial_done": false,
+  "last_shares": 2
  }
 }

@@ -30,7 +30,16 @@
    "avg": 225838.25
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "side": "sell",
+   "code": "001450",
+   "qty": 18,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-29"
+  }
+ ],
  "fills": [
   {
    "side": "buy",

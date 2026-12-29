@@ -1,10 +1,21 @@
 {
- "date": "2026-12-28",
- "created": "2026-12-29T04:38:28+09:00",
+ "date": "2026-12-29",
+ "created": "2026-12-30T02:03:11+09:00",
  "broker": "paper",
- "equity": 9879879.454999998,
+ "equity": 10151814.454999998,
  "cash": 3443984.4549999973,
- "orders": [],
+ "orders": [
+  {
+   "side": "sell",
+   "code": "001450",
+   "name": "현대해상",
+   "qty": 18,
+   "kind": "market",
+   "price": null,
+   "ref_price": 44500.0,
+   "reason": "트레일 고점대비 -5.4% (폭 -3%, 고점수익 +33%)"
+  }
+ ],
  "dropped": 0,
  "issues": [],
  "approval": "auto",
