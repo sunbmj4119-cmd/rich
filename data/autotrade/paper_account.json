@@ -1,10 +1,6 @@
 {
- "cash": 3443984.4549999973,
+ "cash": 4241087.004999997,
  "positions": {
-  "001450": {
-   "shares": 18,
-   "avg": 35403.025
-  },
   "375500": {
    "shares": 20,
    "avg": 45768.55
@@ -30,16 +26,7 @@
    "avg": 225838.25
   }
  },
- "pending": [
-  {
-   "side": "sell",
-   "code": "001450",
-   "qty": 18,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-29"
-  }
- ],
+ "pending": [],
  "fills": [
   {
    "side": "buy",
@@ -565,6 +552,18 @@
    "status": "체결",
    "fill": 225500.0,
    "fill_date": "2026-12-28"
+  },
+  {
+   "side": "sell",
+   "code": "001450",
+   "qty": 18,
+   "kind": "market",
+   "limit": null,
+   "date": "2026-12-29",
+   "status": "체결",
+   "fill": 44350.0,
+   "fill_date": "2026-12-30",
+   "pnl": 159848.1000000001
   }
  ]
 }

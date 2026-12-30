@@ -1,30 +1,15 @@
 {
  "made": "2026-12-29",
  "model": "S:MOM:10:BAND:none",
- "orders": [
-  {
-   "side": "sell",
-   "code": "PG",
-   "qty": 4.1489,
-   "est_price": 174.95,
-   "sleeve": "us"
-  },
-  {
-   "side": "buy",
-   "code": "DHR",
-   "usd": 715.13,
-   "est_price": 239.06,
-   "sleeve": "us"
-  }
- ],
- "equity_usd": 7151.29,
+ "orders": [],
+ "equity_usd": 7158.54,
  "target": [
   "ABBV",
   "AMGN",
   "AMT",
-  "DHR",
   "DIS",
   "MA",
+  "PG",
   "PLTR",
   "TMO",
   "V",
@@ -39,7 +24,7 @@
    "us": {
     "days": 42,
     "sr_star": 0.515,
-    "vol_star": 0.1847,
+    "vol_star": 0.1846,
     "review": false,
     "action": "ACTIVE",
     "size": 1.0,
@@ -47,7 +32,7 @@
      "정상 — 감쇠 누적 16% (100% 면 경보) · 낙폭 -9.1% (경고선 -13.3%)"
     ],
     "cusum": {
-     "S": 0.1676,
+     "S": 0.1677,
      "h": 1.0741,
      "level": 0.156,
      "alarms": 0,
@@ -58,19 +43,19 @@
     "dd": {
      "now": -0.0914,
      "p95": -0.1333,
-     "p99": -0.1733
+     "p99": -0.1732
     },
     "expect": {
-     "sr_bt": 1.031,
-     "vol": 0.1847,
+     "sr_bt": 1.03,
+     "vol": 0.1846,
      "src": "미국 추세 상위 10 2016~",
      "sr_star": 0.515
     }
    }
   },
   "log": [],
-  "orders_before": 2,
-  "orders_after": 2,
+  "orders_before": 0,
+  "orders_after": 0,
   "limits": {
    "decay_action": "alert",
    "drawdown_action": "alert",

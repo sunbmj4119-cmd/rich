@@ -58,5 +58,15 @@
   "entry_date": "2026-12-29",
   "partial_done": false,
   "last_shares": 2
+ },
+ "028050": {
+  "entry_date": "2026-12-30",
+  "partial_done": false,
+  "last_shares": 12
+ },
+ "010060": {
+  "entry_date": "2026-12-30",
+  "partial_done": false,
+  "last_shares": 1
  }
 }
