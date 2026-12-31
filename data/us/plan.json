@@ -1,8 +1,8 @@
 {
- "made": "2026-12-29",
+ "made": "2026-12-30",
  "model": "S:MOM:10:BAND:none",
  "orders": [],
- "equity_usd": 7158.54,
+ "equity_usd": 7112.05,
  "target": [
   "ABBV",
   "AMGN",
@@ -22,34 +22,34 @@
   ],
   "sleeves": {
    "us": {
-    "days": 42,
-    "sr_star": 0.515,
-    "vol_star": 0.1846,
+    "days": 43,
+    "sr_star": 0.514,
+    "vol_star": 0.1847,
     "review": false,
     "action": "ACTIVE",
     "size": 1.0,
     "why": [
-     "정상 — 감쇠 누적 16% (100% 면 경보) · 낙폭 -9.1% (경고선 -13.3%)"
+     "정상 — 감쇠 누적 17% (100% 면 경보) · 낙폭 -9.1% (경고선 -13.9%)"
     ],
     "cusum": {
-     "S": 0.1677,
-     "h": 1.0741,
-     "level": 0.156,
+     "S": 0.183,
+     "h": 1.0724,
+     "level": 0.171,
      "alarms": 0,
      "last_alarm_idx": null,
-     "detect_days_if_zero": 837,
+     "detect_days_if_zero": 838,
      "false_alarm_years": 7.0
     },
     "dd": {
      "now": -0.0914,
-     "p95": -0.1333,
-     "p99": -0.1732
+     "p95": -0.1391,
+     "p99": -0.1698
     },
     "expect": {
-     "sr_bt": 1.03,
-     "vol": 0.1846,
+     "sr_bt": 1.028,
+     "vol": 0.1847,
      "src": "미국 추세 상위 10 2016~",
-     "sr_star": 0.515
+     "sr_star": 0.514
     }
    }
   },

@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-30",
- "generated": "2026-12-30T23:23:07+09:00",
+ "generated": "2026-12-31T21:20:18+09:00",
  "broker": "paper",
  "live": false,
  "approval": "auto",
@@ -3069,20 +3069,7 @@
   }
  ],
  "orders": [],
- "fills": [
-  {
-   "side": "sell",
-   "code": "001450",
-   "qty": 18,
-   "kind": "market",
-   "limit": null,
-   "date": "2026-12-29",
-   "status": "체결",
-   "fill": 44350.0,
-   "fill_date": "2026-12-30",
-   "pnl": 159848.1000000001
-  }
- ],
+ "fills": [],
  "sent": [],
  "equity_curve": [
   {
@@ -3351,36 +3338,7 @@
     }
    ],
    "orders": [],
-   "fills": [
-    {
-     "side": "sell",
-     "code": "010060",
-     "qty": 1,
-     "fill": 234000.0,
-     "status": "체결"
-    },
-    {
-     "side": "sell",
-     "code": "001450",
-     "qty": 18,
-     "fill": 44350.0,
-     "status": "체결"
-    },
-    {
-     "side": "buy",
-     "code": "192820",
-     "qty": 2,
-     "fill": 329000.0,
-     "status": "체결"
-    },
-    {
-     "side": "buy",
-     "code": "006360",
-     "qty": 15,
-     "fill": 31800.0,
-     "status": "체결"
-    }
-   ],
+   "fills": [],
    "watch": [
     {
      "name": "한진칼",
@@ -3664,22 +3622,7 @@
     }
    ],
    "orders": [],
-   "fills": [
-    {
-     "side": "buy",
-     "code": "028050",
-     "qty": 12,
-     "fill": 68200.0,
-     "status": "체결"
-    },
-    {
-     "side": "buy",
-     "code": "010060",
-     "qty": 1,
-     "fill": 234000.0,
-     "status": "체결"
-    }
-   ],
+   "fills": [],
    "watch": [
     {
      "name": "한진칼",
@@ -3964,29 +3907,7 @@
     }
    ],
    "orders": [],
-   "fills": [
-    {
-     "side": "sell",
-     "code": "010060",
-     "qty": 1,
-     "fill": 234000.0,
-     "status": "체결"
-    },
-    {
-     "side": "buy",
-     "code": "192820",
-     "qty": 1,
-     "fill": 329000.0,
-     "status": "체결"
-    },
-    {
-     "side": "buy",
-     "code": "006360",
-     "qty": 6,
-     "fill": 31800.0,
-     "status": "체결"
-    }
-   ],
+   "fills": [],
    "watch": [
     {
      "name": "한진칼",
@@ -4270,22 +4191,7 @@
     }
    ],
    "orders": [],
-   "fills": [
-    {
-     "side": "sell",
-     "code": "010060",
-     "qty": 1,
-     "fill": 234000.0,
-     "status": "체결"
-    },
-    {
-     "side": "buy",
-     "code": "192820",
-     "qty": 1,
-     "fill": 329000.0,
-     "status": "체결"
-    }
-   ],
+   "fills": [],
    "watch": [
     {
      "name": "셀트리온",
