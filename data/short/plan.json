@@ -214,7 +214,7 @@
    "mode": "paper",
    "state": "REDUCING",
    "why": [
-    "증권사 잔고 대사 기록이 39영업일 묵음 — 서버 저녁 대사(evening.sh) 확인 전까지 새 매수 금지"
+    "증권사 잔고 대사 기록이 40영업일 묵음 — 서버 저녁 대사(evening.sh) 확인 전까지 새 매수 금지"
    ],
    "blocked": [],
    "slippage_med_bp": null
